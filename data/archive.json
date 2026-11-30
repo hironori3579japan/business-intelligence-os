@@ -1,6 +1,256 @@
 {
   "days": [
     {
+      "date": "2026-11-29",
+      "generated_at": "2026-11-29T10:46:48.583928+09:00",
+      "items": [
+        {
+          "tabs": [
+            "today",
+            "market",
+            "ai"
+          ],
+          "tier": "MUST READ",
+          "score": 90,
+          "cat": "MARKET",
+          "title": "Mercor、AI専門家ネットワークを基盤に7.5億ドル調達",
+          "fact": "Mercorは11月10日、評価額200億ドルで7.5億ドルのシリーズDを発表。AI評価・追加学習と、AIエージェントが業務を練習する環境の構築に投資する。発表では、専門家ネットワークは500万人超としている。 ([mercor.com](https://www.mercor.com/blog/series-d/?trk=public_post_comment-text&utm_source=openai))",
+          "read": "採用仲介から、専門人材の知識をAI学習・評価に提供する事業へ展開する動き。日本の人材会社にも、専門家・副業人材の供給先を採用企業だけでなくAI開発企業へ広げる余地がある。",
+          "action": "専門職人材の登録・稼働データを、AI学習・評価用途にも適法に活用できるか検討。本人同意、用途制限、報酬・知財条件を整理する。",
+          "source": "Mercor（会社発表）",
+          "url": "https://www.mercor.com/blog/series-d/"
+        },
+        {
+          "tabs": [
+            "today",
+            "market",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 86,
+          "cat": "MARKET",
+          "title": "Hudson Talent Solutions、Cornerstone RPOを買収",
+          "fact": "Hudson Talent Solutionsは11月2日にCornerstone RPOの事業資産を取得し、同社従業員を引き継いだ。対象はRPO事業と関連サービス。発表では、北米の顧客基盤・採用戦略支援能力を取り込み、既存の人材アドバイザリー、エグゼクティブサーチ、採用テクノロジー等と合わせて提供範囲を広げるとしている。 ([starequity.com](https://www.starequity.com/static-files/d73d5764-21cd-4ba6-a55c-6b91bd2e2a83?utm_source=openai))",
+          "read": "RPOの規模拡大に加え、採用戦略・顧客開拓人材を統合する案件。日本のRPO事業者にとっても、単なる採用実務受託から、タレントアドバイザリーや採用テックを束ねる競争への示唆がある。",
+          "action": "M&A候補を検討する際、契約顧客、デリバリー人員、業界特化知見、採用テクノロジーを分けて評価する。",
+          "source": "Star Equity Holdings（会社発表・SEC提出書類）",
+          "url": "https://starequityholdings.gcs-web.com/news-releases/news-release-details/stars-hudson-talent-solutions-business-acquires-cornerstone-rpo"
+        },
+        {
+          "tabs": [
+            "today",
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "MARKET",
+          "title": "Archer、両面型AI採用エージェント拡大へ1,000万ドル調達",
+          "fact": "旧hackajobのArcherは11月20日、Volition Capital主導で1,000万ドルを調達した。採用企業向けと候補者向けのAIエージェント開発に投資し、採用チーム向け製品Archer OSの一般提供を2027年第1四半期に予定する。シリーズ名・評価額は公表されていない。 ([startupsraised.com](https://www.startupsraised.com/news/archer-raises-series-c?utm_source=openai))",
+          "read": "採用企業の業務自動化だけでなく、候補者側の求人探索も同じ基盤で扱う構想。日本では候補者の同意・本人確認、求人推薦の説明可能性、ATS連携が導入の焦点になる。",
+          "action": "候補者向けAIと企業向け採用支援を一体提供する場合の、推薦責任・データ利用・紹介業許可の論点を先に棚卸しする。",
+          "source": "signal/raise、Startup.eu（報道・会社発表参照）",
+          "url": "https://www.startupsraised.com/news/archer-raises-series-c"
+        },
+        {
+          "tabs": [
+            "today",
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "MARKET",
+          "title": "Adecco、2027年からRPO・専門職採用を人材ソリューション部門へ集約",
+          "fact": "Adecco Groupは第3四半期決算資料で、2027年1月1日から専門職採用とRPOをLHHからWorkforce Solutionsへ移し、派遣、技術者派遣、MSP、アウトソーシングと同じ事業ラインに置く方針を示した。 ([adeccogroup.com](https://www.adeccogroup.com/-/media/Project/Adecco-Group/AdeccoGroup/PDF-Files/2026-Nov/Q3-2026-Result.pdf?utm_source=openai))",
+          "read": "グローバル大手が採用・派遣・MSP・外部委託を一つの供給体制に束ねる動き。日本でも大企業の調達窓口が統合されるほど、複数サービスを横断できる営業・運用設計が有利になりうる。",
+          "action": "既存顧客へのRPO、派遣、MSP、採用コンサルのクロスセル余地と、サービス間の採算・責任分界を確認する。",
+          "source": "Adecco Group（2026年Q3決算資料）",
+          "url": "https://www.adeccogroup.com/-/media/Project/Adecco-Group/AdeccoGroup/PDF-Files/2026-Nov/Q3-2026-Result.pdf"
+        },
+        {
+          "tabs": [
+            "today",
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 76,
+          "cat": "MARKET",
+          "title": "Metaview、採用エージェント拡大に6,000万ドルのシリーズC",
+          "fact": "採用AI企業Metaviewは9月30日、Insight Partners主導で6,000万ドルのシリーズCを発表した。同社は7,000社超が利用すると説明し、資金を採用プロセス全体を支援するAIエージェントの拡充などに充てるとしている。 ([metaview.ai](https://www.metaview.ai/resources/blog/metaview-raised-an-additional-60m-to-lead-the-shift-to-agentic-recruiting?trk=public_post_comment-text&utm_source=openai))",
+          "read": "面接記録・分析にとどまらず、候補者探索、連絡、日程調整などへ自動化範囲を広げる投資。日本の採用支援会社には、面接データの管理と人による評価判断を両立する設計が重要になる。",
+          "action": "面接データの保存期間、候補者への説明・同意、採用判断への利用範囲を含め、AI導入時の運用基準を整備する。",
+          "source": "Metaview（会社発表）",
+          "url": "https://www.metaview.ai/resources/blog/metaview-raised-an-additional-60m-to-lead-the-shift-to-agentic-recruiting"
+        },
+        {
+          "tabs": [
+            "today",
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 74,
+          "cat": "MARKET",
+          "title": "HiBob、Salesforce主導の1.66億ドル投資を受け「組織インテリジェンス」を強化",
+          "fact": "HiBobは9月1日、Salesforce主導、Farallon参加の投資を発表した。同社は調達額を公表していないが、Bloomberg報道では1億6,600万ドルとされる。HiBobは人材・組織データをAIエージェントが使える基盤と位置づけ、Slackとの連携強化にも言及した。 ([hibob.com](https://www.hibob.com/news/salesforce-hibob-166m-investment/?utm_source=openai))",
+          "read": "HRISを記録システムから、役割・スキル・組織構造などのコンテキストをAIに渡す基盤へ発展させる構想。日本企業では、従業員データの品質・権限管理がAI活用の前提になる。",
+          "action": "人事データの正本、アクセス権限、更新責任を整理し、社内AI・業務エージェントへ接続する範囲を定義する。",
+          "source": "HiBob（会社発表）、Bloomberg Law（調達額）",
+          "url": "https://www.hibob.com/news/salesforce-hibob-166m-investment/"
+        },
+        {
+          "tabs": [
+            "today",
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 72,
+          "cat": "MARKET",
+          "title": "Valeria、離職率の高い業種向けAI給与・人員管理で550万ユーロ調達",
+          "fact": "バルセロナのValeriaは11月16日、BlackFin主導の550万ユーロのシード調達を発表した。高離職率業種向けに給与計算・人員管理を提供し、同社出資者GoHub Venturesによると、同社は100社超・従業員2万人超を扱う。 ([gohub.vc](https://gohub.vc/valeria-funding-round/?utm_source=openai))",
+          "read": "給与・シフト等の定型業務を抱える現場産業向けに、HR SaaSへの投資が続く。日本では小売、物流、宿泊・飲食などの人手不足業種で、勤怠・給与・採用データの連携が差別化要因になりうる。",
+          "action": "現場向けHR SaaSの提携・競合調査では、給与処理だけでなく、導入負荷、複数拠点運用、欠員対応まで評価する。",
+          "source": "GoHub Ventures（投資家発表）",
+          "url": "https://gohub.vc/valeria-funding-round/"
+        },
+        {
+          "tabs": [
+            "today",
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 72,
+          "cat": "MARKET",
+          "title": "パトスロゴス、シリーズB総額31億円で大企業向けHR基盤を強化",
+          "fact": "パトスロゴスは4月28日、シリーズB総額31億円を発表した。内訳は2026年3月末の第三者割当増資約16億円と、2025年5月のJ-KISS約15億円の転換分。資金はHR共創プラットフォームのAIエージェント拡充や人事給与機能の強化に充てるとしている。 ([pathoslogos.jp](https://www.pathoslogos.jp/news/press-release/seriesb.html?utm_source=openai))",
+          "read": "大企業の複雑な人事データ連携・給与業務を押さえる国内HR SaaSへの大型資金流入。海外汎用型サービスとの競争では、日本固有の人事制度・給与実務への適合が重要になる。",
+          "action": "大企業向けHRシステムの更新計画では、データ標準化、既存システム連携、AIエージェントの権限・監査機能を比較する。",
+          "source": "パトスロゴス（会社発表）",
+          "url": "https://www.pathoslogos.jp/news/press-release/seriesb.html"
+        },
+        {
+          "tabs": [
+            "today",
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "WATCH",
+          "score": 63,
+          "cat": "MARKET",
+          "title": "【WILD CARD】Bites、現場従業員向けAI研修で4,000万ドル調達",
+          "fact": "AIネイティブの現場向け研修プラットフォームBitesは10月29日、PeakSpan Capital主導で4,000万ドルのシリーズAを発表した。PDFや手順書から短尺の研修動画等を作るAI Studioを提供し、資金を米国展開と製品開発に充てるとしている。 ([globenewswire.com](https://www.globenewswire.com/de/news-release/2026/10/29/3391083/0/en/bites-raises-40m-series-a-to-turn-frontline-training-into-a-business-performance-engine.html?utm_source=openai))",
+          "read": "採用後の教育・定着までを支援する隣接市場の資金調達。人材会社やHRコンサルは、現場教育の設計・効果測定を派遣・採用後サービスに組み込めるかが論点。",
+          "action": "派遣先・顧客の研修課題を確認し、既存LMSや安全教育との連携を含む小規模な実証候補を探す。",
+          "source": "Bites（会社発表、GlobeNewswire配信）",
+          "url": "https://www.globenewswire.com/de/news-release/2026/10/29/3391083/0/en/bites-raises-40m-series-a-to-turn-frontline-training-into-a-business-performance-engine.html"
+        },
+        {
+          "tabs": [
+            "today",
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 70,
+          "cat": "MARKET",
+          "title": "採用・人事・給与領域、2026年のベンチャー投資は約40億ドルに",
+          "fact": "Crunchbase Newsは11月19日、同社データに基づき、採用、求職、HR・給与関連企業への2026年投資額が約40億ドルに達したと報じた。同記事は、投資額は前年並みかやや上回るペースだが、案件数は減少していると分析している。 ([news.crunchbase.com](https://news.crunchbase.com/venture/data-recruiting-job-hunting-hr-ai-startups-mercor/?utm_source=openai))",
+          "read": "市場全体では資金が残る一方、投資先は絞られている可能性がある。日本企業にとっては、AI機能の有無だけでなく、顧客獲得効率・継続率・業務成果を示せるHRテックが選別されやすい。",
+          "action": "投資・提携案件の比較では、資金調達額と同時に顧客数、継続率、導入後の工数・採用成果を確認する。",
+          "source": "Crunchbase News（Crunchbaseデータ分析）",
+          "url": "https://news.crunchbase.com/venture/data-recruiting-job-hunting-hr-ai-startups-mercor/"
+        },
+        {
+          "tabs": [
+            "today",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 77,
+          "cat": "AI",
+          "title": "Eightfold、採用目標から工程を調整するAI Recruiting Teammateをプレビュー",
+          "fact": "Eightfoldは11月12日、採用目標に沿って候補者探索、連絡、面接調整などを連携するAI Recruiting Teammateを発表した。製品はプレビュー段階で、一般提供前。最終判断は採用担当者・現場責任者が担う設計としている。 ([eightfold.ai](https://eightfold.ai/company/press/press-releases/eightfold-ai-introduces-ai-recruiting-teammate-to-help-recruiting-teams-achieve-hiring-outcomes/?utm_source=openai))",
+          "read": "個別タスクの自動化から、複数の採用工程を横断して進めるエージェントへ競争軸が移る。日本での導入では、求人要件や候補者データの精度、判断根拠の記録、人の介入点を確認したい。",
+          "action": "採用AIの評価指標を送信数・処理速度だけでなく、適格候補者の進捗、選考遅延、説明可能性で設計する。",
+          "source": "Eightfold（会社発表）",
+          "url": "https://eightfold.ai/company/press/press-releases/eightfold-ai-introduces-ai-recruiting-teammate-to-help-recruiting-teams-achieve-hiring-outcomes/"
+        },
+        {
+          "tabs": [
+            "today",
+            "hr",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 70,
+          "cat": "HR",
+          "title": "WorkdayとJosh Bersin Company、人事リサーチを参照するGalileoエージェントを連携",
+          "fact": "WorkdayとThe Josh Bersin Companyは11月12日、HR向けAIリサーチ・アドバイザリーエージェント「Galileo」をWorkday顧客向けにSanaで提供すると発表した。発表によると、Galileoは採用、人材開発、要員計画、リーダーシップ等に関する5万ページ超の調査資料を活用する。 ([newsroom.workday.com](https://newsroom.workday.com/2026-11-12-Workday-and-The-Josh-Bersin-Company-Bring-Galileo-Agent-to-Workday-Customers-in-Sana%2C-Giving-HR-Leaders-Instant-Access-to-Trusted-Expertise?asPDF=1&utm_source=openai))",
+          "read": "HR SaaSの価値が人事データ処理に加え、専門知識・調査知見へのアクセスへ広がる。日本の人事コンサルや研修事業者には、独自知見を検索可能なデータとAI支援に変える余地がある。",
+          "action": "社内規程・人事ナレッジをAI検索に載せる場合、参照元表示、更新責任者、機密区分、誤回答時のエスカレーションを定める。",
+          "source": "Workday（会社発表）",
+          "url": "https://newsroom.workday.com/2026-11-12-Workday-and-The-Josh-Bersin-Company-Bring-Galileo-Agent-to-Workday-Customers-in-Sana%2C-Giving-HR-Leaders-Instant-Access-to-Trusted-Expertise?asPDF=1"
+        },
+        {
+          "tabs": [
+            "today",
+            "policy",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 76,
+          "cat": "POLICY",
+          "title": "10月1日施行：求職者へのセクハラ防止措置が全事業主の義務に",
+          "fact": "厚生労働省によると、2026年10月1日から、事業主には求職者等へのセクシュアルハラスメント防止に必要な雇用管理上の措置が義務付けられた。対象には応募者・面接参加者のほか、就職説明会やインターンシップ等の参加者も含まれる。 ([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_76324.html?utm_source=openai))",
+          "read": "採用面談・説明会・インターンを運営する企業と人材会社は、社内従業員だけでなく候補者向けの行動ルール・相談窓口も整備対象。委託先や面接官を含む運用設計が必要になる。",
+          "action": "候補者への事前周知、相談窓口、面談ルール、プライバシー保護、発生後の調査・対応フローを採用プロセスごとに点検する。",
+          "source": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/newpage_76324.html"
+        },
+        {
+          "tabs": [
+            "today",
+            "policy",
+            "ai",
+            "hr"
+          ],
+          "tier": "WATCH",
+          "score": 61,
+          "cat": "POLICY",
+          "title": "厚労省、AI採用代行の職業紹介許可要否を明確化する方針",
+          "fact": "2026年7月21日閣議決定の規制改革実施計画では、厚生労働省に対し、AIによるスカウト送信・面接・問い合わせ対応等について、職業紹介該当性と有料職業紹介許可の要否を検討し、基準を明確化するよう求めている。計画は、当面の判断統一措置と実態調査も掲げる。 ([mhlw.go.jp](https://www.mhlw.go.jp/content/11601000/001752233.pdf?utm_source=openai))",
+          "read": "AI採用代行の提供範囲によって、情報提供と職業紹介の境界が問題になりうる。現時点で個別機能の法的扱いが確定したという発表ではないため、サービス設計と許可要否の確認を継続する必要がある。",
+          "action": "候補者の申込み受領、求人との個別あっせん、意思疎通の加工、スカウト送信を機能単位で整理し、所管労働局への事前相談を記録する。",
+          "source": "厚生労働省（規制改革実施計画・抜粋）",
+          "url": "https://www.mhlw.go.jp/content/11601000/001752233.pdf"
+        },
+        {
+          "tabs": [
+            "today",
+            "policy",
+            "hr",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 73,
+          "cat": "POLICY",
+          "title": "厚労省、労働経済白書でAI影響と人材育成を分析",
+          "fact": "厚生労働省は9月29日、令和8年版労働経済白書を公表した。テーマは「AI等技術革新が進む中での労働市場の現状と課題」で、AI利用の経済成長・労働市場への影響と、AI時代の人材育成を分析している。 ([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_75700.html?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))",
+          "read": "職種によってAIの雇用・労働需要への影響が異なるとの政策認識を、厚労省の白書が扱う。企業の要員計画・研修設計では、職種名より業務タスクと必要スキル単位で影響を把握することが有用。",
+          "action": "職務ごとにAIで代替・補完されるタスクと必要スキルを棚卸しし、配置転換・リスキリング計画に反映する。",
+          "source": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/newpage_75700.html"
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "generated_at": "2026-11-28T12:00:59.844481+09:00",
       "items": [
