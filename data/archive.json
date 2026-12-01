@@ -1,6 +1,202 @@
 {
   "days": [
     {
+      "date": "2026-11-30",
+      "generated_at": "2026-11-30T11:20:56.851828+09:00",
+      "items": [
+        {
+          "tabs": [
+            "today",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 76,
+          "cat": "HR",
+          "title": "【11/20公表】27年卒の大学生内定率73.0%、前年同期比0.4ポイント低下",
+          "fact": "厚生労働省・文部科学省によると、2027年3月卒業予定の大学生の就職内定率は2026年10月1日時点で73.0％。前年同期比0.4ポイント低下し、大学等全体では71.0％（同0.1ポイント上昇）だった。",
+          "read": "新卒採用の充足度を前年の単純比較だけで判断せず、大学・短大・専修学校など対象層別に進捗を確認したい。",
+          "action": "採用企業は、内定承諾・辞退の推移を学校種別・職種別に点検し、年明け以降の母集団形成策を見直す。",
+          "source": "厚生労働省・文部科学省 ([mhlw.go.jp](https://www.mhlw.go.jp/stf/houdou/0000184815_00068.html))",
+          "url": "https://www.mhlw.go.jp/stf/houdou/0000184815_00068.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "MUST READ",
+          "score": 84,
+          "cat": "MARKET",
+          "title": "PERSOL上期は増収増益、仕事紹介AIを全国展開へ",
+          "fact": "PERSOLの2027年3月期上期売上収益は8,424億円（前年同期比11.9％増）、調整後EBITDAは518億円（同16.9％増）。会社資料によると、10月に仕事紹介AIをリリースし、2026年度中に全国全オフィスへ展開予定。工数30％以上削減・紹介数最大10％増は会社試算。",
+          "read": "日本の大手人材会社が、登録・案件獲得から仕事紹介まで派遣業務の複数工程にAIを配置。人手不足下での営業時間外対応とコーディネーター生産性向上を競う動きとして注目。効果数値は実績ではなく会社試算。",
+          "action": "派遣・紹介事業者は、問い合わせ応答時間、紹介から就業までの所要時間、スタッフ満足度を導入前後で比較し、AI適用工程を選別する。",
+          "source": "PERSOLホールディングス 決算説明資料 ([persol-group.co.jp](https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Transcript.pdf?utm_source=openai))",
+          "url": "https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 75,
+          "cat": "MARKET",
+          "title": "Recruit、Study Sapuriなど教育事業をOrix系ファンドへ譲渡へ",
+          "fact": "Recruit Holdingsは11月18日、Study Sapuriを含む学習支援・高等教育進路支援事業を、Orixがサービス提供するOQCI Fund傘下のOQI02 Corporationへ譲渡する契約を締結。株式譲渡は2027年4月1日予定で、譲渡価格は非開示。",
+          "read": "教育事業を切り離し、事業ポートフォリオを再編する動き。学習・進路支援の顧客基盤やサービスは新会社に承継予定で、HR・教育企業にとっては人材育成市場の競争環境にも関係する。",
+          "action": "教育・人材育成事業者は、譲渡後のサービス継続、顧客・学校との関係、法人向け学習サービスの戦略を確認する。",
+          "source": "Recruit Holdings ([recruit-holdings.com](https://recruit-holdings.com/en/newsroom/20261118_0001/))",
+          "url": "https://recruit-holdings.com/en/newsroom/20261118_0001/"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 74,
+          "cat": "MARKET",
+          "title": "Hudson Talent Solutions、Cornerstone RPOの事業・従業員を取得",
+          "fact": "Star Equity Holdings傘下のHudson Talent Solutionsは11月2日にCornerstone RPOの資産取得を完了。対象は米バージニア州リッチモンドのRPO事業で、Cornerstoneの従業員もHudsonへ移籍した。取得金額は現金50万ドルと3年間の固定繰延払い25万ドル。",
+          "read": "HudsonはRPOに加え、タレントアドバイザリー、ワークフォース、エグゼクティブサーチ、雇用主ブランディング、ソーシング、採用テクノロジーを掲げる。今回の取得は米国RPOの顧客・人材・運用能力の補強。",
+          "action": "RPO・採用支援会社は、専門人材と既存顧客を取り込む小型買収の採算性、統合後のサービス範囲を比較する。",
+          "source": "Star Equity Holdings 発表・SEC提出資料 ([starequityholdings.gcs-web.com](https://starequityholdings.gcs-web.com/node/28666/pdf?utm_source=openai))",
+          "url": "https://starequityholdings.gcs-web.com/node/28666/pdf"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "MARKET",
+          "title": "DayforceがRibbon AI買収を完了、音声・動画面接AIを取り込み",
+          "fact": "Dayforceは10月23日に採用AI企業Ribbonの買収契約を発表し、Ribbonは11月3日に買収完了を告知。Ribbonは音声・動画によるAI面接、候補者ソーシング・再発掘、SMS・WhatsApp・メールでのアウトリーチを提供する。",
+          "read": "HRプラットフォームが採用初期工程のAI機能を取得し、高頻度採用の面接・候補者接点を自社製品群へ接続する動き。日本でも、ATS・人事基幹との統合性と候補者体験が競争要因になり得る。",
+          "action": "採用支援・HR SaaS各社は、候補者データの取り扱い、既存ATSとの連携、AI面接結果の説明可能性を含めて競合機能を評価する。",
+          "source": "Dayforce・Ribbon ([dayforce.com](https://www.dayforce.com/who-we-are/newsroom/dayforce-to-acquire-ribbon-ai-inc-to-advance-agentic-recruiting?utm_source=openai))",
+          "url": "https://www.dayforce.com/who-we-are/newsroom/dayforce-to-acquire-ribbon-ai-inc-to-advance-agentic-recruiting"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 73,
+          "cat": "MARKET",
+          "title": "AI採用プラットフォームArcher、1,000万ドル調達",
+          "fact": "英国のArcher（旧hackajob）は11月20日、Volition Capital主導で1,000万ドルを調達したと報じられた。候補者と採用企業双方を支援するAI採用プラットフォームで、調達ラウンドの段階・評価額は公表されていない。",
+          "read": "企業側の候補者探索だけでなく、求職者側のマッチングも担う「両面型AIエージェント」への資金流入。日本展開・国内導入の発表は確認できていないが、候補者獲得と企業への送客を一体化する競争の参考となる。",
+          "action": "採用事業者は、AIによる候補者推薦の精度だけでなく、本人確認、応募意思、既存ATSへの連携を評価軸に加える。",
+          "source": "Tech.eu報道の二次確認 ([startup.eu](https://www.startup.eu/investments/archer-10-m-11-2026?utm_source=openai))",
+          "url": "https://www.startup.eu/investments/archer-10-m-11-2026"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "WATCH",
+          "score": 66,
+          "cat": "MARKET",
+          "title": "Roleo、欧州テック人材向けAIキャリアエージェントで290万ユーロ調達",
+          "fact": "エストニアのRoleoは11月2日、Practica Capital主導で290万ユーロを調達したと発表。テック人材向けに求人探索や企業への紹介を行う個人向けAIキャリアエージェントを欧州で展開する。",
+          "read": "採用企業向けSaaSではなく、求職者側のキャリア支援から企業とのマッチングを仲介するモデル。人材会社にとって候補者接点の獲得競争を考える材料となるが、事業規模や日本市場への進出は未公表。",
+          "action": "転職支援・人材紹介会社は、求職者がAIエージェントに委ねる求人探索・応募・企業紹介の範囲を注視する。",
+          "source": "Roleo公式発表 ([roleo.com](https://roleo.com/blog/roleo-raises-funding-europe?utm_source=openai))",
+          "url": "https://roleo.com/blog/roleo-raises-funding-europe"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 75,
+          "cat": "MARKET",
+          "title": "Adecco Group、Q3有機売上3.7％増・柔軟雇用と正社員紹介が回復",
+          "fact": "Adecco Groupの2026年第3四半期は、取引日調整後の有機売上が前年同期比3.7％増。Adecco事業は4.7％増、Americas 9％増、EMEA（フランス除く）8％増、APAC 5％増。柔軟雇用の成長が続き、正社員紹介は増加に転じた。",
+          "read": "世界大手の人材サービスで、派遣・柔軟雇用だけでなく正社員紹介にも回復が出たと会社が報告。日本企業はグローバル人材需要の地域差や、専門人材・紹介領域の競争環境を読む参考にできる。",
+          "action": "海外展開企業・人材会社は、地域別の採用需要と派遣／紹介／専門職の売上動向を分けて確認する。",
+          "source": "Adecco Group 2026年Q3決算 ([adeccogroup.com](https://www.adeccogroup.com/our-group/media/press-releases/q3-2026-results?utm_source=openai))",
+          "url": "https://www.adeccogroup.com/our-group/media/press-releases/q3-2026-results"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 74,
+          "cat": "MARKET",
+          "title": "Randstad、Q3有機売上3.9％増、75％の事業領域で成長と発表",
+          "fact": "Randstadは2026年第3四半期の売上高を61億1,500万ユーロ、有機売上成長率を3.9％、基礎EBITAを2億1,100万ユーロと発表。会社によると、事業の75％で成長し、デジタルマーケットプレイスとエージェント型AIを活用している。",
+          "read": "大手人材会社は専門化とデジタル・AI活用を、成長と収益性向上の両面で訴求。日本の人材会社にとって、業務効率化と人による専門支援をどう組み合わせるかが比較論点となる。",
+          "action": "人材サービス企業は、AI導入効果を売上成長だけでなくコスト・マージン・顧客対応品質で追跡する。",
+          "source": "Randstad 2026年Q3決算 ([randstad.com](https://www.randstad.com/press/2026/q3-2026-continued-top-line-momentum-drives-double-digit-profit-growth/?utm_source=openai))",
+          "url": "https://www.randstad.com/press/2026/q3-2026-continued-top-line-momentum-drives-double-digit-profit-growth/"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "WATCH",
+          "score": 62,
+          "cat": "MARKET",
+          "title": "ManpowerGroup、Q3売上48億ドル、米国ManpowerとExperisが改善",
+          "fact": "ManpowerGroupは2026年第3四半期売上高48億ドル（報告値で前年同期比4％増、為替一定ベース5％増）を発表。会社はManpowerブランドの米国での伸長と、米Experisの売上が成長に転じたことを報告した。",
+          "read": "国際大手の業績改善は、職種・地域ごとに需要回復の濃淡があることを示す企業発表。日本市場への直接的な需要予測ではないため、国内採用計画へは職種・顧客業界を照合して活用したい。",
+          "action": "国内人材会社は、専門職・IT人材・一般派遣を分けて自社の受注・稼働データと比較する。",
+          "source": "ManpowerGroup 2026年Q3決算 ([investor.manpowergroup.com](https://investor.manpowergroup.com/news-releases/news-release-details/manpowergroup-reports-3rd-quarter-2026-results?utm_source=openai))",
+          "url": "https://investor.manpowergroup.com/news-releases/news-release-details/manpowergroup-reports-3rd-quarter-2026-results"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "WATCH",
+          "score": 61,
+          "cat": "MARKET",
+          "title": "【WILD CARD】米ホワイトカラー雇用の減少、AIだけでは説明できず",
+          "fact": "Axiosは11月23日、米国のホワイトカラー雇用が2023年4月以降約70万人減少したとの分析を紹介し、AIの影響として採用鈍化の可能性を報じた。同記事は、減少をAIだけで説明できないとの研究者の留保も伝えている。",
+          "read": "解雇増ではなく採用抑制としてAI影響が表れる可能性は、採用市場と人材紹介の需要見通しに関係する。ただし米国データであり、AIとの因果関係も確定していないため、日本へ直接当てはめるべきではない。",
+          "action": "経営・人事は、採用人数の変化をAI導入、事業環境、コスト削減などに分解し、職種別の求人・採用データを継続観測する。",
+          "source": "Axios ([axios.com](https://www.axios.com/2026/11/23/jobs-hiring-decline-ai?utm_source=openai))",
+          "url": "https://www.axios.com/2026/11/23/jobs-hiring-decline-ai"
+        },
+        {
+          "tabs": [
+            "policy",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 72,
+          "cat": "POLICY",
+          "title": "厚労省審議会、男女雇用機会均等方針の改定などを諮問・議論",
+          "fact": "11月27日の労働政策審議会・雇用環境・均等分科会では、男女雇用機会均等対策基本方針の改定が諮問され、仕事と育児の両立支援、坑内労働における女性の就業制限も議題となった。",
+          "read": "現時点で新たな規則の確定ではなく審議段階。雇用機会均等や育児との両立に関する今後の政策論点として、企業の人事制度・採用運用に関連する。",
+          "action": "人事・労務は審議資料と今後の答申・改正の有無を確認し、確定前の論点と現行義務を区別して管理する。",
+          "source": "厚生労働省 労働政策審議会 ([mhlw.go.jp](https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126989.html))",
+          "url": "https://www.mhlw.go.jp/stf/shingi/shingi-rousei_126989.html"
+        },
+        {
+          "tabs": [
+            "policy",
+            "hr"
+          ],
+          "tier": "WATCH",
+          "score": 59,
+          "cat": "POLICY",
+          "title": "厚労省、派遣元事業主への労働者派遣事業改善命令を公表",
+          "fact": "厚生労働省は11月19日、東京労働局が派遣元事業主に対して労働者派遣事業の改善命令を実施したと公表。処分の詳細は添付資料に記載されている。",
+          "read": "個別事業者への行政処分であり、業界全体に新たな規制が導入されたという発表ではない。派遣事業者にとって許認可・法令順守の重要性を再確認する材料。",
+          "action": "派遣事業者は、原資料で処分理由を確認し、契約・派遣先管理・苦情対応など該当する社内統制を点検する。",
+          "source": "厚生労働省 ([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_77462.html))",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77462.html"
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "generated_at": "2026-11-29T10:46:48.583928+09:00",
       "items": [
