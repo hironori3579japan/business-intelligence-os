@@ -1,6 +1,199 @@
 {
   "days": [
     {
+      "date": "2026-12-03",
+      "generated_at": "2026-12-03T01:32:37.987532+09:00",
+      "items": [
+        {
+          "tabs": [
+            "today",
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "MUST READ",
+          "score": 94,
+          "cat": "M&A",
+          "title": "リクルート、HR向けAIスタートアップBAKUTANを完全子会社化",
+          "fact": "BAKUTANは2026年12月1日、インディードリクルートテクノロジーズによる全発行済株式の取得に伴い、リクルートホールディングスの連結子会社になった。BAKUTANは人材獲得から配置・登用・育成までを支援するグローバルソリューションの実現を掲げている。買収額は発表資料に記載なし。",
+          "read": "採用市場側のデータ・顧客接点と、社内の人材配置・育成に関わる技術をつなぐ狙いが見える。買収対象の能力はHRデータ統合と組織・人材情報の活用。日本の大企業向けには、ATSや採用支援を人員計画・社内異動まで拡張する競争につながりうる。",
+          "action": "既存顧客の採用課題を、社内人材データ・配置・育成まで含む提案へ拡張できるか検討。買収後の製品統合、顧客移行、価格体系を追跡する。",
+          "source": "BAKUTAN発表（2026-12-01） ([prtimes.jp](https://prtimes.jp/main/html/rd/p/000000020.000154056.html?utm_source=openai))",
+          "url": "https://prtimes.jp/main/html/rd/p/000000020.000154056.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "MUST READ",
+          "score": 90,
+          "cat": "業績・市場構造",
+          "title": "リクルートHRテクノロジー、FY2026 Q2売上高は米ドルベースで前年比27.5%増",
+          "fact": "リクルートのFY2026 Q2（2026年7〜9月）HRテクノロジー売上高は米ドルベースで前年比27.5%増。米国は同36.6%増で、同社は通期の同セグメント売上見通しを前年比23.2%増の119億米ドルへ引き上げた。",
+          "read": "採用需要全体の強さだけでなく、AI機能や高付加価値サービスを含む求人課金の収益化が成長を支えているかが競争上の焦点。グローバル求人市場の成長を前提にせず、日本の人材会社も掲載・紹介単価と顧客当たり売上の改善余地を分解して見る必要がある。",
+          "action": "自社の求人広告・紹介事業について、求人件数、顧客単価、上位プラン浸透率、採用決定率を分けて比較。AI機能の利用が顧客の支払意思や継続率に結び付いているかを検証する。",
+          "source": "リクルートFY2026 Q2決算資料 ([recruit-holdings.com](https://recruit-holdings.com/en/ir/library/upload/recruit_202703Q2_summary_en.html?utm_source=openai))",
+          "url": "https://recruit-holdings.com/en/ir/library/upload/recruit_202703Q2_summary_en.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 85,
+          "cat": "AI投資",
+          "title": "パーソル、FY2026〜FY2028のAI投資190億円と効果目標を提示",
+          "fact": "パーソルは中期経営計画FY2028の3年間で累計約190億円をAIに投資し、生産性・付加価値向上を通じて累計330〜430億円のリターン創出を目指すと説明。重点領域にAIマッチング、AIソリューション外販、グループ共通のAI・データ基盤、AI人材の増強を挙げた。",
+          "read": "人材サービス大手がAIを社内効率化だけでなく、マッチング事業の改変と外販サービスの成長投資として扱う計画。投資額そのものより、事業別の実装速度・効果測定とデータ基盤、人材獲得の実行力が競争差になりうる。",
+          "action": "自社のAI投資計画を、社内工数削減・売上増・新規サービスの別に分け、導入費用と実現時期を含むROI管理へ落とし込む。",
+          "source": "パーソルFY2026 Q2説明資料 ([persol-group.co.jp](https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf?utm_source=openai#page=9))",
+          "url": "https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 83,
+          "cat": "人材データ",
+          "title": "Revelio Labs、170カ国を対象にした月次グローバル労働市場レポートを開始",
+          "fact": "Revelio Labsは2026年11月30日、雇用、採用、離職、求人掲載、求人広告給与を対象とする月次レポート「RPLS Global」を公開した。同社は対象を170カ国と説明している。",
+          "read": "国ごとに定義・公表頻度が異なる労働統計を横断比較する民間データ商品が増える動き。日本企業にとっても、海外進出先や採用競合地域の人材需給を比較する用途がある一方、各国の公的統計との定義差・推計方法の確認が必要。",
+          "action": "海外採用や拠点計画で使う場合は、国別の指標定義、更新頻度、日本の公的統計との乖離を確認してから意思決定に利用する。",
+          "source": "Revelio Labs公式発表（2026-11-30） ([reveliolabs.com](https://www.reveliolabs.com/blog/rpls-global-release?utm_source=openai))",
+          "url": "https://www.reveliolabs.com/blog/rpls-global-release"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 81,
+          "cat": "M&A・HRデータ",
+          "title": "Revelio Labs、求人データ提供会社SourceStackを買収",
+          "fact": "Revelio Labsは2026年11月17日、企業ATSから求人情報を収集するSourceStackの買収を発表した。買収により求人データの収集技術とグローバルカバレッジを取り込み、SourceStack創業者はSourcing部門のGMとして加わる。金額は非公表。",
+          "read": "買収対象は求人データの収集技術、顧客/API基盤、創業者の専門性。労働市場分析の基盤データを自社保有することで、求人分析・人員計画・採用需要予測の提供価値を高める方向。日本のHRデータ事業者にも、データの鮮度と収集網が差別化要因となる。",
+          "action": "自社が利用・販売する求人データの取得元、更新頻度、利用権、二次利用条件を棚卸しし、外部データ依存のリスクを確認する。",
+          "source": "Revelio Labs発表（PR Newswire、2026-11-17） ([prnewswire.com](https://www.prnewswire.com/news-releases/revelio-labs-acquires-job-posting-data-provider-sourcestack-302942006.html?utm_source=openai))",
+          "url": "https://www.prnewswire.com/news-releases/revelio-labs-acquires-job-posting-data-provider-sourcestack-302942006.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 80,
+          "cat": "M&A・採用AI",
+          "title": "Dayforce、AI面接技術のRibbon買収を発表",
+          "fact": "Dayforceは2026年10月23日、AI採用テクノロジー企業Ribbonの買収契約を発表した。Ribbonの音声・動画による対話型AI面接機能を加え、大量採用での初期スクリーニングを支援する計画。HR Brewは11月5日に買収完了を報じた。",
+          "read": "獲得対象は対話型AI面接の技術とチームで、Dayforceの人事・給与・勤怠・採用プラットフォームに採用初期接点を取り込む動き。グローバルの日本企業でも、店舗・医療・製造など大量採用で、候補者体験と審査品質をどう両立するかが導入判断の軸になる。",
+          "action": "大量採用顧客向けに、AI面接の候補者離脱率、選考時間、評価者間一致度、属性別の誤差を測る評価設計を準備する。",
+          "source": "Dayforce公式発表（2026-10-23） ([dayforce.com](https://www.dayforce.com/uk/who-we-are/newsroom/dayforce-to-acquire-ribbon-ai-inc-to-advance-agentic-recruiting?utm_source=openai))",
+          "url": "https://www.dayforce.com/uk/who-we-are/newsroom/dayforce-to-acquire-ribbon-ai-inc-to-advance-agentic-recruiting"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "M&A・採用マーケティング",
+          "title": "Humanly、採用マーケティング企業CareerArcを買収",
+          "fact": "Humanlyは2026年10月14日、CareerArcの買収を発表した。CareerArcは採用向けソーシャルリクルーティングと、勤務地別に求人を探索できるJob Mapsを提供している。",
+          "read": "買収により、HumanlyのAIスクリーニング・面接機能に候補者の認知獲得、求人探索、応募誘導の機能が加わる。採用ファネルの後半自動化だけでなく、上流の候補者パイプライン形成も統合する動きとして、日本の採用管理・採用広報サービスとの競争に関係する。",
+          "action": "採用支援サービスの提案範囲を、応募後の選考自動化だけでなく、求人発見・候補者獲得・応募転換まで連続して評価する。",
+          "source": "Humanly発表（PR Newswire、2026-10-14） ([prnewswire.com](https://www.prnewswire.com/news-releases/humanly-acquires-careerarc-to-build-an-always-on-candidate-pipeline-for-high-volume-hiring-302907965.html?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))",
+          "url": "https://www.prnewswire.com/news-releases/humanly-acquires-careerarc-to-build-an-always-on-candidate-pipeline-for-high-volume-hiring-302907965.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 76,
+          "cat": "M&A・HRコンサル",
+          "title": "HR Path、豪州のPayroll Experts Australiaを買収",
+          "fact": "HR Pathは2026年10月21日、豪州・ブリスベンを拠点とするPayroll Experts Australiaの買収を発表。同社は給与コンプライアンス、給与是正、ワークフォース管理、HRシステムコンサルティングを提供し、豪州・ニュージーランドで260超の組織にサービスを提供してきた。",
+          "read": "獲得対象は豪州・NZの顧客基盤、給与コンプライアンスとHRシステムの専門人材・実務能力。HRIS導入に給与運用・監査・是正支援を組み合わせ、地域密着のHR変革サービスを広げる戦略。日本企業の豪州進出や多国籍給与統合にも接点がある。",
+          "action": "海外給与・HRIS案件の提案では、製品導入だけでなく各国の給与運用、監査、法令対応まで担える現地パートナー網を点検する。",
+          "source": "HR Path発表（PR Newswire、2026-10-21） ([prnewswire.com](https://www.prnewswire.com/news-releases/hr-path-strengthens-its-australian-presence-with-strategic-acquisition-of-payroll-experts-australia-302915164.html?utm_source=openai))",
+          "url": "https://www.prnewswire.com/news-releases/hr-path-strengthens-its-australian-presence-with-strategic-acquisition-of-payroll-experts-australia-302915164.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 74,
+          "cat": "M&A・RPO",
+          "title": "Hudson Talent Solutions、米国のCornerstone RPOを買収",
+          "fact": "Star Equity Holdingsは2026年11月3日、傘下のHudson Talent SolutionsがCornerstone RPOを買収したと発表。Cornerstoneは米国を拠点に、米国・カナダ・メキシコで30超の稼働顧客を持ち、金融、製造、テクノロジー、宿泊、医療などにRPOを提供してきた。買収対象の従業員もHudsonへ移籍した。",
+          "read": "獲得対象はRPOの運営能力、顧客契約・顧客関係、採用営業人材と北米での実行基盤。買収後は採用代行に加え、タレントアドバイザリーや採用テクノロジーを含む総合人材ソリューションの拡張を狙う。日本企業の北米採用支援では、現地運用力を持つRPOとの提携・競争が焦点。",
+          "action": "北米案件の営業・納品体制を、顧客契約、採用職種、現地採用チーム、バックオフィス統合の観点で比較する。",
+          "source": "Star Equity公式発表（2026-11-03） ([starequityholdings.gcs-web.com](https://starequityholdings.gcs-web.com/news-releases/news-release-details/stars-hudson-talent-solutions-business-acquires-cornerstone-rpo?utm_source=openai))",
+          "url": "https://starequityholdings.gcs-web.com/news-releases/news-release-details/stars-hudson-talent-solutions-business-acquires-cornerstone-rpo"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "WATCH",
+          "score": 69,
+          "cat": "資金調達・採用AI",
+          "title": "Archer、両面型AI採用エージェントの開発・展開に1,000万ドルを調達",
+          "fact": "採用プラットフォームhackajobは2026年11月20日、Archer名義で1,000万ドルを調達したと発表。Volition Capitalが主導し、既存投資家AVPも参加。会社は候補者向けエージェントと採用担当者向けツールの開発に資金を充てるとしている。",
+          "read": "候補者側の求人探索と企業側の候補者発掘を一つのAIエージェントでつなぐ構想への資金流入。AI応募や大量送信への対抗として、双方の適合度・本人性・応募品質を扱う設計が競争軸になりうる。日本では候補者体験と企業側ATS連携の実装が参入障壁になる。",
+          "action": "AIエージェントを採用に使う場合、候補者側の推薦品質と企業側の選考効率を別々に測り、最終判断の責任主体を明確にする。",
+          "source": "Archer公式発表（2026-11-20） ([hackajob.com](https://hackajob.com/en-us/employer/blog/archer-raises-10m-to-make-ai-work-for-both-sides-of-hiring?utm_source=openai))",
+          "url": "https://hackajob.com/en-us/employer/blog/archer-raises-10m-to-make-ai-work-for-both-sides-of-hiring"
+        },
+        {
+          "tabs": [
+            "today",
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 82,
+          "cat": "労働市場データ",
+          "title": "米国10月の求人件数は770万件で横ばい、JOLTSを公表",
+          "fact": "米労働統計局（BLS）が2026年12月1日に公表した10月JOLTSでは、求人件数は770万件、求人率は4.6%で、前月から大きく変わらなかった。採用件数は540万件、離職件数は520万件、自己都合退職は330万件。",
+          "read": "求人と採用が大きく動かないデータは、米国採用市場が一様に加速しているわけではないことを示す。日本企業が米国向け採用やRPO計画を立てる際は、求人件数だけでなく採用・退職の流れと業種差を併せて見るべき。",
+          "action": "米国採用計画の更新では、求人総数の変化だけでなく、採用件数、退職率、業種別指標を用いて顧客需要の見通しを調整する。",
+          "source": "米労働統計局JOLTS（2026-12-01） ([bls.gov](https://www.bls.gov/news.release/jolts.htm?utm_source=openai))",
+          "url": "https://www.bls.gov/news.release/jolts.htm"
+        },
+        {
+          "tabs": [
+            "today",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 73,
+          "cat": "AI採用導入事例",
+          "title": "米Anew Health、Workdayの採用AIエージェント活用を紹介",
+          "fact": "ITProは2026年11月30日、Anew Healthの人事責任者への取材を掲載。同社はWorkdayのCandidate Experience Agentを2025年7月、Recruiting Agentを2026年5月に導入したと説明し、求人要件と履歴書の照合など採用業務での活用を紹介した。",
+          "read": "個別企業の導入事例であり、効果を一般化する材料ではない。一方、HRIS上の候補者データ・採用プロセスとAIエージェントを段階導入し、採用計画の分析にもつなげる実装パターンは、日本の大企業が検討する際の参考になる。",
+          "action": "導入検討では、面接・書類選考の処理時間だけでなく、求人充足日数、候補者離脱、選考品質、採用担当者の業務配分を導入前後で測る。",
+          "source": "ITPro取材（2026-11-30） ([itpro.com](https://www.itpro.com/it-leadership/digital-transformation/this-technology-is-going-to-save-the-recruiters-so-much-time-how-anew-healths-hr-is-cutting-through-the-noise-with-workday-ai-agents?utm_source=openai))",
+          "url": "https://www.itpro.com/it-leadership/digital-transformation/this-technology-is-going-to-save-the-recruiters-so-much-time-how-anew-healths-hr-is-cutting-through-the-noise-with-workday-ai-agents"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "generated_at": "2026-12-01T18:40:44.421372+09:00",
       "items": [
