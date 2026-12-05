@@ -2,134 +2,67 @@
   "days": [
     {
       "date": "2026-12-04",
-      "generated_at": "2026-12-04T05:49:29.907961+09:00",
+      "generated_at": "2026-12-04T19:30:05.353416+09:00",
       "items": [
-        {
-          "tabs": [
-            "today",
-            "market",
-            "ai"
-          ],
-          "tier": "MUST READ",
-          "score": 88,
-          "cat": "M&A",
-          "title": "リクルート、HR領域の垂直AI企業BAKUTANを完全子会社化",
-          "fact": "Indeed Recruit TechnologiesがBAKUTANの全発行済株式を取得し、2026年12月1日付でリクルートHDの連結子会社となった。BAKUTANは人事・ワークフォース領域のAIを開発する。取引金額は公表されていない。",
-          "read": "採用に加え、配置・登用・育成など社内人材データを扱う機能と人材獲得をつなぐ布石。日本企業のHRデータ活用を取り込み、グローバル展開を狙う動きとして、HR SaaS・人材サービス各社の競争軸が「採用単体」から「採用＋ワークフォース」へ広がる可能性がある。",
-          "action": "BAKUTANの機能とリクルートの採用プロダクトとの統合範囲、既存顧客への展開を追跡する。",
-          "source": "BAKUTAN公式発表、2026-12-01",
-          "url": "https://bakutan.com/news/we-are-joining-recruit-group"
-        },
-        {
-          "tabs": [
-            "today",
-            "market",
-            "hr"
-          ],
-          "tier": "MUST READ",
-          "score": 86,
-          "cat": "M&A",
-          "title": "jinjer、HRクラウドの採用ATSをグループに追加",
-          "fact": "jinjerがHRクラウドに資本参加。HRクラウドは応募者情報の媒体横断取り込みや候補者コミュニケーション機能を持つATS「採用一括かんりくん」を提供する。jinjerは同製品を統合型人事システム「ジンジャー」およびATS「Talentio」に加え、採用から入社後の人事・労務管理までの連携とAIによるデータ活用を進める方針を示した。出資比率・金額は発表資料に記載なし。",
-          "read": "採用管理から労務・人事データまでの接続を強める国内HR SaaSの再編案件。顧客基盤や応募者データの統合が進めば、ATS単体ベンダーには製品連携・顧客維持の圧力となり得る。",
-          "action": "出資後の製品ブランド、データ連携の実装時期、顧客契約・サポート体制の変更を確認する。",
-          "source": "J-STAR公式発表、2026-12-01",
-          "url": "https://www.j-star.co.jp/archives/news/5909"
-        },
-        {
-          "tabs": [
-            "today",
-            "market",
-            "ai"
-          ],
-          "tier": "IMPORTANT",
-          "score": 78,
-          "cat": "AI採用",
-          "title": "Joveo、候補者探索から接触まで自動化するAI Sourcingを提供開始",
-          "fact": "Joveoは12月2日、採用・人材派遣向けのAI Sourcingを発表。自然文や求人票から候補者を検索し、マッチ度と根拠を表示、CRM重複を確認したうえで候補者への連絡を支援する。候補者検索は900百万超のプロファイルを対象とし、検索の定期自動実行にも対応する。",
-          "read": "求人広告への応募を待つ集客と、候補者を直接探すソーシングを同一基盤に寄せる動き。人材紹介・RPO・派遣会社では、候補者データのカバレッジ、連絡可能性、同意・プライバシー運用が導入価値を左右しそうだ。",
-          "action": "対象データの出所・更新頻度、各国の個人情報対応、CRM/ATS連携、候補者接触の人間承認設定を確認する。",
-          "source": "Joveo発表（GlobeNewswire）、2026-12-02",
-          "url": "https://www.globenewswire.com/news-release/2026/12/02/3413692/0/en/joveo-launches-ai-sourcing-bringing-always-on-candidate-sourcing-to-its-agentic-recruiting-platform.html"
-        },
-        {
-          "tabs": [
-            "today",
-            "market",
-            "hr",
-            "ai"
-          ],
-          "tier": "IMPORTANT",
-          "score": 76,
-          "cat": "HR SaaS",
-          "title": "ワークス・ジャパン、生成AI標準搭載の中途採用ATSを提供開始",
-          "fact": "ワークス・ジャパンの「e2R Career」は2026年12月1日に提供開始。AIが応募書類を要約し、面接質問や評価の要約を作成する一方、採否の最終判断は人が行う設計としている。求人票・スキルタグのAI生成機能は2027年4月提供予定と発表している。",
-          "read": "国内ATS市場で、生成AIを追加オプションではなく標準機能にする競争が進む。判断支援と人間の最終決定を分ける設計は、導入企業の説明責任や面接品質の標準化に関わる差別化点になり得る。",
-          "action": "既存ATSとの機能・価格差、AI出力の検証手順、個人情報の利用・学習条件を比較する。",
-          "source": "ワークス・ジャパン公式発表、2026-11（12月1日提供開始）",
-          "url": "https://prtimes.jp/main/html/rd/p/000000162.000046760.html"
-        },
-        {
-          "tabs": [
-            "today",
-            "market",
-            "ai"
-          ],
-          "tier": "IMPORTANT",
-          "score": 72,
-          "cat": "採用DX",
-          "title": "L’Oréal、AI検索対応のグローバル採用サイトを公開",
-          "fact": "Radancyは12月1日、L’Oréal向けに同社Talent Acquisition Cloudを使ったグローバル採用サイトを公開した。AI検索・LLMが採用情報を見つけやすいコンテンツ構造、応募・面接・入社案内、AI利用に関する説明、採用判断は人が担うことを示すAI Charterを盛り込んだ。",
-          "read": "候補者の仕事探しが検索エンジンやAIアシスタントにも広がるなか、採用サイトの情報設計と雇用主ブランド管理が一体化する。日本企業にも、AI検索で公式情報が正確に提示されるか、候補者向けAI説明が整っているかが採用広報の論点となる。",
-          "action": "採用サイトの構造化情報、職種・勤務地データの整備、AI利用説明と人の責任範囲を点検する。",
-          "source": "Radancy発表（PR Newswire）、2026-12-01",
-          "url": "https://www.prnewswire.com/news-releases/radancy-launches-ai-ready-global-careers-experience-302944576.html"
-        },
         {
           "tabs": [
             "today",
             "market"
           ],
-          "tier": "WATCH",
-          "score": 61,
-          "cat": "資金調達",
-          "title": "アルジェリアのHR・給与SaaS Talenteo、Seed+資金を調達",
-          "fact": "Talenteoは12月1日、AI機能開発と仏語圏アフリカでの事業拡大に向けたSeed+調達を発表。報道では調達額は非公表の6桁米ドル規模とされ、216 Capital、Madica、FrontEnd Venturesなどが参加した。",
-          "read": "地域特化型のHR・給与業務SaaSに資金が流入している事例。日本市場への直接的影響は限定的だが、新興市場では採用機能だけでなく給与・人事業務の一体化と現地展開が投資テーマになっている。",
-          "action": "金額・投資家構成は二次報道ベースのため、会社または投資家の一次発表で追加確認する。",
-          "source": "Socialnetlink報道、2026-12-01",
-          "url": "https://www.socialnetlink.org/2026/12/01/talenteo-seed-round-hr-payroll-francophone-africa/"
+          "tier": "MUST READ",
+          "score": 88,
+          "cat": "TODAY",
+          "title": "【12/1公表】10月の有効求人倍率は1.19倍、新規求人倍率は低下",
+          "fact": "厚生労働省によると、2026年10月の有効求人倍率（季節調整値）は1.19倍で前月と同水準、新規求人倍率は2.09倍で前月から0.10ポイント低下。新規求人（原数値）は前年同月比0.1％減で、情報通信業は15.5％増、製造業は7.7％増だった。 ([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_77601.html?utm_source=openai))",
+          "read": "求人倍率の高止まりだけでなく、新規求人の産業別・前月比の変化を分けて捉えたい。採用・派遣の営業計画では、需要の強い職種と求人抑制が見える業種を切り分ける材料になる。",
+          "action": "顧客別に10月の採用充足率・求人継続率を確認し、情報通信・製造と求人減少業種で提案人材・採用チャネルを見直す。",
+          "source": "厚生労働省「一般職業紹介状況（令和8年10月分）」 ([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_77601.html?utm_source=openai))",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77601.html"
         },
         {
           "tabs": [
             "market",
+            "ai",
             "hr"
           ],
+          "tier": "MUST READ",
+          "score": 93,
+          "cat": "MARKET",
+          "title": "Indeedリクルートテクノロジーズ、HR AIのBAKUTANを完全子会社化",
+          "fact": "Indeedリクルートテクノロジーズは12月1日、企業人事業務を支援するAIプラットフォームを開発するBAKUTANの全株式を取得し、子会社化した。BAKUTANは、人事情報を関連づける「HRデータオントロジー」を強みとするBAKUTAN OSを展開。取得額は公表資料で確認できない。 ([indeedrecruit-technologies.com](https://www.indeedrecruit-technologies.com/newsroom/pressrelease/2026/1201_337/?utm_source=openai))",
+          "read": "採用マッチングに、社内の配置・登用・育成を支援する人事データ基盤を加える動き。採用から社内人材活用までの接続を強める戦略と読めるが、顧客データの移管や既存製品との統合計画は公表情報からは確認できない。",
+          "action": "国内HR SaaS・人材紹介の競合表に「採用＋社内人材データ基盤」を追加し、連携・競合双方の可能性を評価する。",
+          "source": "Indeed Recruit Technologies／BAKUTAN公式発表 ([indeedrecruit-technologies.com](https://www.indeedrecruit-technologies.com/newsroom/pressrelease/2026/1201_337/?utm_source=openai))",
+          "url": "https://www.indeedrecruit-technologies.com/newsroom/pressrelease/2026/1201_337/"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
           "tier": "IMPORTANT",
-          "score": 69,
-          "cat": "M&A",
-          "title": "Hudson Talent Solutions、米国RPOのCornerstone RPOを買収",
-          "fact": "Star Equity Holdings傘下のHudson Talent Solutionsは11月3日、Cornerstone RPOの買収を発表。Cornerstoneの米国顧客関係、経験あるチーム、営業リーダーを取り込み、HTSのRPO、タレントアドバイザリー、ワークフォースソリューション、エグゼクティブサーチ、雇用主ブランディング、採用テクノロジーを補完する。",
-          "read": "取得対象は米国のRPO顧客基盤・営業人材・デリバリー能力。既存のバックオフィス基盤への統合と、顧客案件をより大型・長期のRPOへ広げる狙いが示されており、国内のRPO事業者にもサービス範囲拡張の競争圧力となり得る。",
-          "action": "買収後の顧客維持、統合後の受注規模、北米以外への展開を追う。",
-          "source": "Star Equity Holdings公式発表、2026-11-03",
-          "url": "https://www.starequity.com/news-releases/news-release-details/stars-hudson-talent-solutions-business-acquires-cornerstone-rpo"
+          "score": 76,
+          "cat": "MARKET",
+          "title": "Hudson Talent Solutions、Cornerstone RPOを買収し北米顧客基盤を拡充",
+          "fact": "Star Equity傘下のHudson Talent Solutionsは11月2日、米国のRPO事業者Cornerstone RPOの一部資産・負債を取得し、従業員もHTSに移籍した。Cornerstoneは米・カナダ・メキシコで30社超のアクティブ顧客を持ち、金融、製造、テクノロジー等でRPO・採用支援を提供していた。 ([starequityholdings.gcs-web.com](https://starequityholdings.gcs-web.com/news-releases/news-release-details/stars-hudson-talent-solutions-business-acquires-cornerstone-rpo?utm_source=openai))",
+          "read": "顧客関係、採用人材、北米の営業・デリバリー力を取り込み、HTSのRPO・タレントアドバイザリーを補強するボルトオン買収。顧客基盤を大型・長期案件へ広げられるかが統合後の焦点。",
+          "action": "国内RPO/MSP各社は北米展開・顧客移管時の人員継続・複数国デリバリー体制を競合ベンチマークに反映する。",
+          "source": "Star Equity公式発表／SEC提出資料 ([starequityholdings.gcs-web.com](https://starequityholdings.gcs-web.com/news-releases/news-release-details/stars-hudson-talent-solutions-business-acquires-cornerstone-rpo?utm_source=openai))",
+          "url": "https://starequityholdings.gcs-web.com/news-releases/news-release-details/stars-hudson-talent-solutions-business-acquires-cornerstone-rpo"
         },
         {
           "tabs": [
             "market",
-            "hr",
             "ai"
           ],
           "tier": "IMPORTANT",
-          "score": 73,
-          "cat": "採用市場",
-          "title": "Greenhouse調査：米雇用主の9割がAI生成に見える応募を理由に実在候補を見落としたと回答",
-          "fact": "Greenhouseが2026年9月24日〜10月12日に米英独豪アイルランドの採用担当者・採用責任者1,347人を調査。米国回答者では90%が、偽またはAI生成に見える応募を理由に実在候補者を退けたと回答し、応募の真偽への懸念から採用プロセスを変更した企業も報告された。",
-          "read": "応募書類の大量生成と偽装対策が、選考工数・候補者体験・誤判定リスクを同時に押し上げている可能性がある。日本でもAI応募の増加を想定し、書類スクリーニングだけでなく本人確認や構造化面接の設計が重要になりそうだ。",
-          "action": "調査対象が米国を中心とするベンダー調査である点を踏まえ、自社の応募データで誤検知率・選考離脱率を測る。",
-          "source": "Greenhouse発表（PR Newswire）、2026-11-23",
-          "url": "https://www.prnewswire.com/news-releases/nine-in-ten-employers-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications-302947413.html"
+          "score": 72,
+          "cat": "MARKET",
+          "title": "採用エージェント企業Archer、1,000万ドル調達",
+          "fact": "英国の採用プラットフォームArcher（旧hackajob）が11月に1,000万ドルを調達し、Volition Capitalが主導したと報じられた。同社は企業と求職者双方を支援する採用エージェントを掲げる。 ([axios.com](https://www.axios.com/newsletters/axios-pro-rata-e6b10245-3998-4091-8b35-96b2de9aebe1))",
+          "read": "調達資金を得た採用AI企業が、候補者・企業双方のワークフローを取り込む方向。日本では人材紹介・求人媒体の既存顧客基盤と、AIによる候補者探索・応募支援の組み合わせが競争軸になり得る。",
+          "action": "AI採用プロダクトの比較表を更新し、候補者側と企業側の双方で自動化する機能・収益モデルを確認する。",
+          "source": "Axios Pro Rata（調達報道）／Archer公式サイト ([axios.com](https://www.axios.com/newsletters/axios-pro-rata-e6b10245-3998-4091-8b35-96b2de9aebe1))",
+          "url": "https://www.axios.com/newsletters/axios-pro-rata-e6b10245-3998-4091-8b35-96b2de9aebe1"
         },
         {
           "tabs": [
@@ -138,44 +71,115 @@
             "hr"
           ],
           "tier": "WATCH",
-          "score": 63,
-          "cat": "HR導入事例",
-          "title": "米Anew Health、採用業務にWorkdayのAIエージェントを段階導入",
-          "fact": "ITProの11月30日報道によると、Anew HealthはWorkdayのCandidate Experience Agentを2025年7月、Recruiting Agentを2026年5月に導入。Recruiting Agentは応募書類を求人要件と照合し、候補者情報の整理を支援するという。",
-          "read": "採用AIを一括導入せず、候補者対応と採用担当者支援を段階展開した事例。日本企業でも、全工程の自動化より、応募受付や書類整理など限定工程で効果・リスクを検証する導入設計が参考になる。",
-          "action": "ベンダー発表ではなく取材記事に基づく導入事例として扱い、定量成果や運用ガバナンスの追加情報を確認する。",
-          "source": "ITPro、2026-11-30",
-          "url": "https://www.itpro.com/it-leadership/digital-transformation/this-technology-is-going-to-save-the-recruiters-so-much-time-how-anew-healths-hr-is-cutting-through-the-noise-with-workday-ai-agents"
+          "score": 62,
+          "cat": "MARKET",
+          "title": "アルジェリアのHR・給与SaaS Talenteo、追加シード調達でAI実装と仏語圏拡大へ",
+          "fact": "Talenteoは12月1日、6桁ドルのシード資金を調達したと発表。累計調達額は100万ドル超で、既存投資家216 CapitalにMadica、FrontEnd Venturesが加わった。HR・給与SaaSへのAI組み込み、アルジェリア・チュニジアでの拡大、2027年初頭からの仏語圏市場進出を計画している。 ([thecondia.com](https://thecondia.com/talenteo-seed-funding-francophone-africa/))",
+          "read": "新興市場でも給与・人事の基幹業務にAI機能を重ねる動き。日本市場への直接的な競争影響は限定的だが、地域特化型HR SaaSの成長・展開モデルとして参考になる。",
+          "action": "海外HR SaaSの競合調査では、AI機能だけでなく給与・勤怠など基幹業務の現地適合と販売パートナー網を比較する。",
+          "source": "The Condia（資金調達・事業計画報道） ([thecondia.com](https://thecondia.com/talenteo-seed-funding-francophone-africa/))",
+          "url": "https://thecondia.com/talenteo-seed-funding-francophone-africa/"
         },
         {
           "tabs": [
-            "policy",
-            "hr"
-          ],
-          "tier": "MUST READ",
-          "score": 84,
-          "cat": "労働政策",
-          "title": "厚労省、AI採用代行と職業紹介許可の区分明確化を検討",
-          "fact": "厚生労働省の労働政策審議会部会議事録では、AIによるスカウトメール作成・送配信、AI面接、問い合わせ対応が職業紹介に該当するか、有料職業紹介事業の許可が必要かを検討し、結論後に区分の具体例をウェブサイトへ追記する方針が記録されている。議事録時点では検討方針であり、最終結論ではない。",
-          "read": "AI採用代行、採用エージェント、RPOを提供する事業者の許認可判断に直結し得る論点。サービスが候補者の意思や求人情報をどこまで仲介・加工するかが、国内事業の設計と販売条件に影響する可能性がある。",
-          "action": "サービスごとの候補者申込受付、求人・候補者情報の加工、意思疎通への介入を棚卸しし、厚労省の最終整理を確認する。",
-          "source": "厚生労働省・第397回労働力需給制度部会議事録",
-          "url": "https://www.mhlw.go.jp/stf/newpage_76371.html"
-        },
-        {
-          "tabs": [
-            "policy",
-            "hr"
+            "market"
           ],
           "tier": "IMPORTANT",
-          "score": 74,
-          "cat": "雇用・人材政策",
-          "title": "厚労省、AIによる雇用変化と労働移動・リスキリングの課題を整理",
-          "fact": "厚生労働省の2026年版労働経済分析は、AIによる雇用の創出・喪失の双方の可能性を示し、労働者の希望に応じた円滑な労働移動とリスキリング支援が重要と記載。マクロで大幅な雇用減少を示す証拠は現時点で確認されていない一方、職種・スキル別の影響差にも触れている。",
-          "read": "人材会社・研修事業者にとって、単純な「AIで雇用減」という訴求より、職種間の需給ミスマッチ、スキル転換、配置転換を支えるサービス設計が重要になる。",
-          "action": "顧客企業に対し、採用需要だけでなく職務・スキル変化と社内移動を含む人材計画の支援機会を検討する。",
-          "source": "厚生労働省「労働経済の分析」2026年版",
-          "url": "https://www.mhlw.go.jp/wp/hakusyo/roudou/26/dl/26-2.pdf"
+          "score": 77,
+          "cat": "MARKET",
+          "title": "リクルートHRテクノロジー、上期売上はドルベース24.2％増で通期見通しを引き上げ",
+          "fact": "リクルートの2026年度上期（2026年4〜9月）HRテクノロジー事業売上はドルベースで前年同期比24.2％増。通期売上見通しは119.22億ドル、同23.2％増へ引き上げられ、8月時点の見通し（18.7％増）を上回った。 ([recruit-holdings.com](https://recruit-holdings.com/en/ir/library/upload/Recruit_202703Q2_summary_en.html?utm_source=openai))",
+          "read": "Indeedを含むグローバル求人・採用プラットフォームの成長が続く一方、日本のHRテクノロジー売上は上期円ベースで9.8％増。グローバル成長を国内市場の伸びと混同せず、地域別に競争力を測る必要がある。",
+          "action": "国内の求人媒体・人材紹介事業の計画では、海外プラットフォームの成長率と日本の売上動向を分けて比較する。",
+          "source": "Recruit Holdings FY2026 Q2決算資料 ([recruit-holdings.com](https://recruit-holdings.com/en/ir/library/upload/Recruit_202703Q2_summary_en.html?utm_source=openai))",
+          "url": "https://recruit-holdings.com/en/ir/library/upload/recruit_202703Q2_summary_en.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 82,
+          "cat": "MARKET",
+          "title": "パーソル、3年間でAIに190億円投資し、330〜430億円のリターンを目標",
+          "fact": "パーソルはFY2026〜FY2028の3年間で累計190億円をAIに投資し、テクノロジー・データ基盤・人材への投資を通じて累計330〜430億円のリターン創出を目指すと説明。人材マッチングの進化、グループ横断データ基盤、AIエージェントによる業務変革などを重点に挙げた。 ([persol-group.co.jp](https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf#page=9))",
+          "read": "人材サービス大手がAIを個別ツール導入ではなく、データ基盤・業務変革・サービス価値向上を含む複数年投資として位置づけている。リターンは会社目標であり、実績ではない点に留意。",
+          "action": "自社のAI投資案件を、工数削減だけでなくマッチング精度・顧客価値・売上寄与まで測れるKPIに組み直す。",
+          "source": "パーソルホールディングス FY2026上期決算説明資料 ([persol-group.co.jp](https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf#page=9))",
+          "url": "https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 75,
+          "cat": "MARKET",
+          "title": "パーソル、豪州・NZのProgrammedを約1,200億円で売却予定",
+          "fact": "パーソルは豪州・NZで施設管理・人材サービスを手がけるProgrammed（傘下60社、約140拠点）をService Stream Holdingsへ譲渡する契約を公表。譲渡価額は約1,200億円見込み、実行予定日は2027年3月1日。 ([persol-group.co.jp](https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf#page=9))",
+          "read": "豪州事業の成長見通し等を踏まえたポートフォリオ見直しで、会社は売却資金を成長事業のM&Aに活用する方針を示している。海外人材サービス事業の選択と集中を示す事例。",
+          "action": "同社の成長投資先・買収領域を継続確認し、国内外の人材サービスM&A候補と競合関係を整理する。",
+          "source": "パーソルホールディングス FY2026上期決算説明資料 ([persol-group.co.jp](https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf#page=9))",
+          "url": "https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 73,
+          "cat": "MARKET",
+          "title": "Adecco、2027年から人材派遣・MSP・RPO・専門職採用を「Workforce Solutions」に集約",
+          "fact": "Adecco Groupは2027年1月1日付で事業をWorkforce Solutions、Talent Transformation Solutions、Technology Solutionsの3本柱に再編する。LHHにあった専門職採用とRPOを、派遣・MSP・アウトソーシング等を含むWorkforce Solutionsへ移す計画。 ([adeccogroup.com](https://www.adeccogroup.com/-/media/Project/Adecco-Group/AdeccoGroup/PDF-Files/2026-Nov/Q3-2026-Result.pdf#page=7))",
+          "read": "採用・派遣・MSP・RPOを同じ事業ラインに集め、顧客提案やデリバリーの連携を強める組織設計。日本企業のグローバル調達案件でも、サービス横断の窓口・運用体制が比較要素になり得る。",
+          "action": "グローバルRPO/MSP入札の競合評価に、2027年以降のAdeccoの統合提案範囲とブランド配置を反映する。",
+          "source": "Adecco Group FY2026 Q3決算資料 ([adeccogroup.com](https://www.adeccogroup.com/-/media/Project/Adecco-Group/AdeccoGroup/PDF-Files/2026-Nov/Q3-2026-Result.pdf#page=7))",
+          "url": "https://www.adeccogroup.com/-/media/Project/Adecco-Group/AdeccoGroup/PDF-Files/2026-Nov/Q3-2026-Result.pdf"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "WATCH",
+          "score": 66,
+          "cat": "MARKET",
+          "title": "リクルート、Study Sapuri等の教育事業をOrix系ファンドへ譲渡予定",
+          "fact": "リクルートは11月18日、Study Sapuriなど学習支援・進学選択支援を含む教育事業を、Orixがサービスを提供するOQCI Fundの子会社へ譲渡する契約を発表。譲渡予定日は2027年4月1日で、譲渡価額は非開示。事業は約2,500校で導入されていると同社は説明した。 ([recruit-holdings.com](https://recruit-holdings.com/en/newsroom/20261118_0001/))",
+          "read": "教育事業の運営・投資を専業側に移し、リクルートは事業ポートフォリオを絞る判断。人材・教育の隣接市場で、PE系資本が既存顧客基盤とブランドを引き継ぐ動きとして注視。",
+          "action": "人材・リスキリング事業の提携候補リストに、譲渡後のStudy Sapuriの運営主体・法人向けサービス方針を追加する。",
+          "source": "Recruit Holdings公式発表 ([recruit-holdings.com](https://recruit-holdings.com/en/newsroom/20261118_0001/))",
+          "url": "https://recruit-holdings.com/en/newsroom/20261118_0001/"
+        },
+        {
+          "tabs": [
+            "hr",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 79,
+          "cat": "HR",
+          "title": "【WILD CARD】採用AIの誤判定を警戒、米英などの雇用主の9割が「本物の応募者を見送った」と回答",
+          "fact": "Greenhouseの2026年調査では、米国・英国・アイルランド・ドイツ・豪州の採用担当者・採用マネージャー1,347人の90％が、AI生成などに見えたため実在候補者を見送ったと回答。86％は偽・AI生成応募への対応で選考プロセスを変更し、57％は人による面接を追加した。 ([greenhouse.com](https://www.greenhouse.com/newsroom/nine-in-ten-employers-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications?utm_source=openai))",
+          "read": "AI応募・応募者選別の双方で誤検知が採用体験と選考工数を損ねるリスクが見える。調査対象に日本は含まれないため国内の発生率を示すものではないが、AI選考導入時の監査・人による再確認設計は日本企業にも参考となる。",
+          "action": "AIスクリーニングの誤判定率、再審査率、候補者離脱率をモニタリングし、見送り判断に人の確認工程を設ける。",
+          "source": "Greenhouse公式調査／発表 ([greenhouse.com](https://www.greenhouse.com/newsroom/nine-in-ten-employers-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications?utm_source=openai))",
+          "url": "https://www.greenhouse.com/newsroom/nine-in-ten-employers-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications"
+        },
+        {
+          "tabs": [
+            "policy",
+            "ai"
+          ],
+          "tier": "WATCH",
+          "score": 68,
+          "cat": "POLICY",
+          "title": "政府計画に「AI採用代行」の職業安定法上の許可要否・要件明確化",
+          "fact": "厚生労働省資料に掲載された2026年7月21日閣議決定の規制改革実施計画には、「AIを活用した採用代行の職業安定法上の許可要否及び許可要件の明確化」が盛り込まれている。資料上は明確化に向けた計画であり、ここでは新たな許可要件の施行を確認できない。 ([mhlw.go.jp](https://www.mhlw.go.jp/content/11601000/001752233.pdf#page=13))",
+          "read": "AIで求人紹介・候補者選定・応募仲介まで担うサービスの設計や契約に影響し得る論点。採用代行・HRテック各社は、単なる業務支援と職業紹介に該当し得る機能の線引きを追う必要がある。",
+          "action": "提供機能、候補者への求人提示、応募意思の確認、選考仲介の各工程を棚卸しし、厚労省の今後の明確化を法務と確認する。",
+          "source": "厚生労働省「規制改革実施計画（令和8年7月21日閣議決定）（抄）」 ([mhlw.go.jp](https://www.mhlw.go.jp/content/11601000/001752233.pdf#page=13))",
+          "url": "https://www.mhlw.go.jp/content/11601000/001752233.pdf"
         }
       ]
     },
