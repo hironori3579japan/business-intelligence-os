@@ -1,6 +1,204 @@
 {
   "days": [
     {
+      "date": "2026-12-05",
+      "generated_at": "2026-12-05T11:44:31.607314+09:00",
+      "items": [
+        {
+          "tabs": [
+            "today",
+            "market",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 92,
+          "cat": "M&A・専門人材派遣",
+          "title": "Airswift、NES Fircroft買収に合意—技術系人材派遣の大型統合へ",
+          "fact": "12月2日、Airswiftの親会社Gemspring Capitalは、AEA InvestorsからNES Fircroftを買収する最終契約を発表。金額非開示、規制当局の承認待ち。NES Fircroftはエネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー分野で、世界80超の拠点と約26,000人の契約人材を持ち、契約・正社員紹介、MSP、グローバルモビリティを提供する。",
+          "read": "専門人材プール、顧客関係、技術分野のサービス能力と国際拠点を束ねる案件。日本でもエネルギー転換・インフラ投資に伴う技術人材需要を取り込む競争力の強化につながり得る。",
+          "action": "完了前の統合効果は未確定。日本のエネルギー・インフラ案件で両社の顧客・職種カバレッジと、取引完了後のサービス統合方針を確認する。",
+          "source": "Gemspring Capital公式発表 ([gemspring.com](https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/))",
+          "url": "https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/"
+        },
+        {
+          "tabs": [
+            "today",
+            "market",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 88,
+          "cat": "HRテック・M&A",
+          "title": "TalentechがJobylonを買収—多国籍採用向け企業機能を獲得",
+          "fact": "12月4日、北欧のHRテック企業Talentechが、複数ブランド・複数国の採用管理に対応するJobylonの買収を発表。Jobylonの企業向け採用プラットフォームと分析機能、欧州企業顧客を取り込み、Talentechは北欧・ベネルクスでの拡販を計画している。",
+          "read": "採用管理の規模拡大だけでなく、国境をまたぐ採用運用と企業顧客基盤の獲得が焦点。日本企業の海外採用・グループ横断ATS選定でも、多言語・多拠点対応の重要性を示す動き。",
+          "action": "国内ATS・採用支援事業者は、多国展開企業向けの連携、分析、候補者体験を含めた機能差を点検する。",
+          "source": "Talentech発表（PR Newswire） ([prnewswire.com](https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html))",
+          "url": "https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html"
+        },
+        {
+          "tabs": [
+            "today",
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 90,
+          "cat": "HR AI・M&A",
+          "title": "リクルート傘下Indeed Recruit TechnologiesがBAKUTANを完全子会社化",
+          "fact": "12月1日、Indeed Recruit TechnologiesがBAKUTANの全発行済株式を取得し、リクルートHDの連結子会社となった。BAKUTANは、人事ERPやHRクラウドに加え、表計算・文書などの非構造データも結び付ける「HRデータオントロジー」と人事AI基盤「BAKUTAN OS」を開発。複数の日経225企業を含む国内大手に導入され、採用・配置・登用・育成を支援している。",
+          "read": "取得対象は社内人材データを連携・分析する技術と人事AIモジュール、国内エンタープライズ顧客基盤。リクルートの外部労働市場・採用マッチング知見との組み合わせを通じ、採用から社内配置までの支援領域を拡張する狙いが発表されている。",
+          "action": "人材紹介・採用SaaS各社は、外部候補者データと社内人材データを接続する製品戦略、個人情報管理、既存HRISとの相互運用性を再評価する。",
+          "source": "BAKUTAN発表 ([prtimes.jp](https://prtimes.jp/main/html/rd/p/000000020.000154056.html))",
+          "url": "https://prtimes.jp/main/html/rd/p/000000020.000154056.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 82,
+          "cat": "MSP・PE投資",
+          "title": "Renovus Capital、公共部門MSPのKnowledge Servicesに過半数投資",
+          "fact": "12月1日、Renovus Capital PartnersがKnowledge Servicesとの過半数投資を発表。Knowledge Servicesは米国の州・地方政府、教育機関向けに、GovRAMP認定VMS「dotStaff」、中立型MSP、EOR、ダイレクトソーシング、労働力管理などを提供。創業者は持分を継続保有する。",
+          "read": "取得対象は公共部門の顧客関係、dotStaff、政府調達・コンプライアンス運用能力。Renovusは追加州・教育市場への展開と専門サービス拡充を掲げており、公共調達に強いMSP/VMSの拡張投資とみられる。",
+          "action": "公共・教育向け人材サービス企業は、VMS認証、入札・調達対応、労働者分類やコンプライアンス支援を競争力として棚卸しする。",
+          "source": "Renovus Capital公式発表 ([renovuscapital.com](https://renovuscapital.com/renovus-capital-partners-announces-majority-investment-in-knowledge-services/))",
+          "url": "https://renovuscapital.com/renovus-capital-partners-announces-majority-investment-in-knowledge-services/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 77,
+          "cat": "人材派遣・事業再編",
+          "title": "Lyneer Staffingの事業資産売却が完了—約1.73億ドルの債務を解消",
+          "fact": "Circle8 GroupのSEC提出書類によると、Lyneer Staffing Solutionsの実質的に全資産を対象とする合意売却が11月27日に完了。資産は担保権者を通じてEmployers HR F1へ移り、Lyneerの事業運営と一部負債を引き継ぐ形となった。取引に伴い約1.73億ドルの担保付き・無担保債務等が消滅する。",
+          "read": "売却対象は派遣事業の資産・運営で、発表内容は通常の成長買収というより債務整理を伴う再編。顧客・従業員の継続性と、譲受先でのサービス維持が注目点。",
+          "action": "北米の派遣・BPO取引を検討する場合、顧客契約、従業員移管、担保・債務処理を一体でデューデリジェンスする。",
+          "source": "Circle8 GroupのSEC提出書類 ([sec.gov](https://www.sec.gov/Archives/edgar/data/1605888/000121390026124626/ea0313817-8k_circle8.htm))",
+          "url": "https://www.sec.gov/Archives/edgar/data/1605888/000121390026124626/ea0313817-8k_circle8.htm"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "採用AI・プロダクト",
+          "title": "JoveoがAI Sourcingを投入—9億超の人材プロフィールを検索対象に",
+          "fact": "Joveoは12月2日、採用・派遣向けAI Sourcingを発表。自然言語や求人票から候補者を検索し、スコアと一致根拠を提示、CRM重複を確認した上で接触を自動化する。発表によると、複数の人材データ提供元を通じ、250超の国・地域にまたがる9億超のプロフィールを検索対象とする。候補者への接触・自動化条件は採用担当者が設定できる。",
+          "read": "候補者ソーシング、重複排除、アウトリーチを一つの採用基盤にまとめる動き。日本での利用可否・データ網羅性は発表だけでは確認できず、海外採用や希少人材の探索における実効性が焦点。",
+          "action": "導入検討時は日本語プロフィールのカバレッジ、候補者データの出所・利用条件、スコア根拠、接触承認の統制を確認する。",
+          "source": "Joveo発表（GlobeNewswire） ([globenewswire.com](https://www.globenewswire.com/news-release/2026/12/02/3413692/0/en/joveo-launches-ai-sourcing-bringing-always-on-candidate-sourcing-to-its-agentic-recruiting-platform.html?utm_source=openai))",
+          "url": "https://www.globenewswire.com/news-release/2026/12/02/3413692/0/en/joveo-launches-ai-sourcing-bringing-always-on-candidate-sourcing-to-its-agentic-recruiting-platform.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 72,
+          "cat": "採用AI・プロダクト",
+          "title": "ATS Mako、候補者対応から面接予約まで担うAIエージェントを公開",
+          "fact": "ATS Makoは12月3日、採用プラットフォーム内でAIエージェント「Mimi」を提供開始したと発表。応募者へのテキスト連絡、追跡連絡、候補者要件の確認、面接枠の提示・予約、リマインダーを担う。発表では、顧客の実運用で候補者確認から面接設定までを実行したとしている。",
+          "read": "応募後の連絡遅延や日程調整を自動化する高ボリューム採用向けの設計。日本企業で使うには、日本語での対話品質、候補者へのAI利用表示、誤判定時の有人対応が導入判断を左右する。",
+          "action": "採用オペレーションの自動化を検討する企業は、候補者体験と人への引き継ぎ条件を含む小規模実証で効果を測る。",
+          "source": "ATS Mako発表（PRWeb） ([prweb.com](https://www.prweb.com/releases/mimi-is-here-ats-mako-launches-ai-recruiting-agent-that-turns-applicant-conversations-into-booked-interviews-302951924.html))",
+          "url": "https://www.prweb.com/releases/mimi-is-here-ats-mako-launches-ai-recruiting-agent-that-turns-applicant-conversations-into-booked-interviews-302951924.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 74,
+          "cat": "HR AI・資金調達",
+          "title": "企業向けAI導入・人材育成基盤のRaison、プレシードで約2.2百万ドル調達",
+          "fact": "資金調達報道によると、フランスのRaisonは12月2日、360 Capital主導で200万ユーロ（約220万ドル）のプレシード調達を実施。企業のAI導入とAIスキル開発を支援するプラットフォームを展開する。",
+          "read": "採用AIだけでなく、全社的なAI導入・人材育成を支援するHR隣接市場にも初期資金が流入。日本の人材会社や研修事業者にとっては、AIリスキリングを診断・研修・業務実装まで結ぶサービスの競争領域が広がる可能性がある。",
+          "action": "日本企業向けAI研修は、受講者数だけでなく業務適用率・生産性指標まで追う商品設計を検討する。",
+          "source": "資金調達トラッカー（発表・報道ベース） ([epta.co](https://epta.co/raises/raison?utm_source=openai))",
+          "url": "https://epta.co/raises/raison"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 70,
+          "cat": "AI採用・資金調達",
+          "title": "ArcherがAI採用エージェント拡大へ1,000万ドル調達",
+          "fact": "Archer（旧hackajob）は11月20日、Volition Capital主導、既存投資家AVP参加で1,000万ドルを調達したと発表。候補者と採用チーム双方を支援するAIエージェントを開発し、候補者側の役職探索と企業側の候補者探索・確認をつなぐ。採用判断は採用担当者に残すとしている。",
+          "read": "候補者と企業の双方にエージェントを置く設計と、候補者ID確認・ATS接続が特徴。海外採用やIT人材紹介を扱う日本企業にとって、応募件数の拡大より適格人材の発見・接続を高める競合になり得る。",
+          "action": "AIエージェント活用の評価軸を、応募・スカウト件数から新規候補者比率、面接化率、候補者確認精度へ移す。",
+          "source": "Archer/hackajob公式発表 ([hackajob.com](https://hackajob.com/employer/blog/archer-raises-10m-to-make-ai-work-for-both-sides-of-hiring?utm_source=openai))",
+          "url": "https://hackajob.com/employer/blog/archer-raises-10m-to-make-ai-work-for-both-sides-of-hiring"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 81,
+          "cat": "人材サービス・AI投資",
+          "title": "パーソル、FY2026–FY2028のAI投資190億円と業務適用計画を提示",
+          "fact": "パーソルHDのFY2026第2四半期説明資料は、中期経営計画の3年間で累計190億円をAIに投資し、累計330～430億円のリターン創出を目指す方針を記載。派遣事業では「仕事紹介AI」を2026年10月にリリースし、FY2026中に全国全オフィスへ展開予定。社内試算として、コーディネーター工数30％以上削減、仕事紹介数最大10％増を掲げる。",
+          "read": "AI投資を社内生産性だけでなく、人材マッチングのサービス価値向上にも振り向ける計画。数値は会社の目標・社内試算であり、実績として確定した効果とは区別が必要。",
+          "action": "人材紹介・派遣会社は、AI投資を案件獲得、候補者応答、就業決定率、担当者工数の各指標に分解して評価する。",
+          "source": "パーソルHD FY2026 Q2説明資料 ([persol-group.co.jp](https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf?utm_source=openai#page=9))",
+          "url": "https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf"
+        },
+        {
+          "tabs": [
+            "today",
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 79,
+          "cat": "労働市場・採用需要",
+          "title": "米11月の人員削減発表は75,321人、AI理由の削減も増加—採用計画は前年比増",
+          "fact": "Challenger, Gray & Christmasが12月4日に公表した米国11月データでは、人員削減発表は75,321人で前年比約6％増。AIを理由とする削減は20,992人で、同社集計上、2026年累計は142,393人。企業の採用計画は11月22,884人、年初来678,188人で前年同期比36％増だが、年初来採用計画の72％は季節雇用としている。",
+          "read": "削減と採用計画が同時に増えており、単純な雇用縮小ではなく職種・スキルの再編が進むシグナル。米国の数値であり日本市場へそのまま外挿できないが、派遣・RPOでは季節採用とAI関連の職務転換を分けて需要を読む必要がある。",
+          "action": "米国採用・人材紹介の見通しでは、純増計画だけでなく季節雇用の比率とAIを理由とする職種再編を分けて確認する。",
+          "source": "Challenger, Gray & Christmas 2026年11月レポート ([challengergray.com](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf#page=4))",
+          "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf"
+        },
+        {
+          "tabs": [
+            "today",
+            "hr",
+            "policy",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 76,
+          "cat": "労働政策・AI",
+          "title": "厚労省の労働政策基本部会でAI導入後の負荷・処遇、リスキリング支援が論点に",
+          "fact": "12月4日付で厚労省サイトに掲載された第43回労働政策基本部会への意見書で、情報産業労働組合連合会は、AIが定型業務を代替する一方、例外対応など難度の高い業務が人に集中して労働強度が上がる可能性を指摘。負荷増に見合う賃金・手当・人員体制や、厚労省と経産省の連携によるリスキリング支援を求めた。これは組合側の意見であり、政府決定や規制改正ではない。",
+          "read": "AI導入時の労務管理では、省力化だけでなく残存業務の難度・負荷、処遇と教育機会の偏りを評価する視点が政策議論に現れている。人事・BPO・AIコンサル各社には、導入効果と業務負荷の両面を可視化する提案余地がある。",
+          "action": "AI導入案件の効果測定に、例外処理件数、業務負荷、教育機会、処遇変更の確認項目を加える。",
+          "source": "厚生労働省掲載・連合意見書 ([mhlw.go.jp](https://www.mhlw.go.jp/content/12602000/001776199.pdf#page=1))",
+          "url": "https://www.mhlw.go.jp/content/12602000/001776199.pdf"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "generated_at": "2026-12-04T19:30:05.353416+09:00",
       "items": [
