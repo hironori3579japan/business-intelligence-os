@@ -1,178 +1,207 @@
 {
-  "generated_at": "2026-12-06T10:59:31.513433+09:00",
+  "generated_at": "2026-12-07T11:11:04.515255+09:00",
   "model": "gpt-6-luna",
   "items": [
     {
       "tabs": [
-        "today",
         "market",
-        "ai"
+        "today"
       ],
       "tier": "MUST READ",
-      "score": 92,
-      "cat": "MARKET",
-      "title": "リクルート、HRデータAIのBAKUTANを完全子会社化",
-      "fact": "インディードリクルートテクノロジーズは12月1日、BAKUTANの全発行済株式を取得。BAKUTANはHRデータを活用し、採用・配置・登用・育成を支援するAIプラットフォーム「BAKUTAN OS」を提供する。取得金額は公表されていない。",
-      "read": "求人マッチングに加えて、社内人材データを用いる人事意思決定領域へ機能を広げる買収。日本企業の既存HRシステムや人材データとの連携を含め、外部採用から社内人材活用までをつなぐ構想がどこまで製品化されるかが焦点。",
-      "action": "BAKUTAN OSの顧客基盤・連携システム・取得後の製品計画を確認し、自社のHRデータ統合や人材配置サービスとの競合・協業可能性を評価する。",
-      "source": "BAKUTAN株式会社（PR TIMES、2026年12月1日）",
-      "url": "https://prtimes.jp/main/html/rd/p/000000020.000154056.html"
-    },
-    {
-      "tabs": [
-        "today",
-        "market"
-      ],
-      "tier": "MUST READ",
-      "score": 90,
-      "cat": "MARKET",
-      "title": "Airswift、NES Fircroft買収に合意—技術系人材ソリューションを統合へ",
-      "fact": "Airswiftの親会社Gemspring Capitalは12月2日、AEA InvestorsからNES Fircroftを買収する最終契約を発表した。NES Fircroftは80超の拠点、約2万6,000人の契約人材を持ち、エネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー分野で契約・正社員採用、マネージドサービス、グローバルモビリティを提供する。金額は非公表で、規制当局の承認待ち。",
-      "read": "技術系専門人材の顧客基盤・契約人材ネットワーク・国際拠点を束ねる大型統合。日本ではエネルギー転換、インフラ、ライフサイエンス等の専門人材調達や海外要員の移動・雇用支援で競争環境に影響しうる。",
-      "action": "対象分野の日本顧客・拠点と統合後のサービス提供範囲を追跡し、専門人材の採用・派遣・海外雇用案件で競合状況を更新する。",
-      "source": "Gemspring Capital（2026年12月2日）",
+      "score": 91,
+      "cat": "M&A",
+      "title": "AirswiftがNES Fircroft買収で合意、技術系人材サービスを統合へ",
+      "fact": "Airswiftの親会社Gemspring Capitalは12月2日、NES Fircroftを買収する最終契約を発表。対象はエネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー分野の契約・正社員採用、マネージドサービス、グローバルモビリティ。NES Fircroftは約80拠点・契約人材約2万6,000人を擁し、取引条件は非公表。規制当局の承認が必要で、完了までは両社独立運営。([gemspring.com](https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/?utm_source=openai))",
+      "read": "専門職派遣・技術者採用のグローバル供給網と顧客基盤が一体化する大型案件。日本のエネルギー・インフラ企業や海外展開する人材会社は、取引完了後の供給地域、契約条件、競争環境の変化を確認したい。",
+      "action": "日本企業向けの技術者採用・派遣案件について、両社の既存拠点・取引先との重複と、統合後の提案余地を棚卸しする。",
+      "source": "Gemspring Capital／NES Fircroft債券開示",
       "url": "https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/"
     },
     {
       "tabs": [
-        "today",
-        "market"
+        "market",
+        "today"
       ],
       "tier": "IMPORTANT",
       "score": 83,
-      "cat": "MARKET",
-      "title": "北欧HRテックTalentech、Jobylonを買収し多国籍採用機能を強化",
-      "fact": "Talentechは12月4日、複数ブランド・複数国で採用する企業向けプラットフォームJobylonの買収を発表した。Jobylonの企業向け採用機能と顧客基盤を加え、Talentechは北欧・ベネルクスでの販売・サポート網を通じた展開を計画。JobylonのCEOはTalentechの経営陣に加わる。取引金額は公表されていない。",
-      "read": "採用管理に候補者関係管理、候補者体験、オンボーディング、学習を加える欧州HR SaaSの製品・地域拡張。日本企業の海外採用では、多国展開型ATSや地域別人事データ運用の選択肢として比較対象になる。",
-      "action": "日本語対応、既存ATS・HRIS連携、導入地域を確認し、海外採用案件の製品候補・競合リストに追加する。",
-      "source": "Talentech（2026年12月4日）",
-      "url": "https://news.cision.com/talentech/r/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux"
+      "cat": "M&A",
+      "title": "Knowledge Services、Renovus Capital傘下へ—政府向けMSP/VMS事業を取得",
+      "fact": "Knowledge Servicesは12月1日、Renovus Capitalによる買収完了を発表。対象には政府機関向けMSP/VMS、医療・福祉・職業リハビリ関連サービス、ワークフォース管理、調査・データ収集の各事業と、独自クラウドVMS「dotStaff」が含まれる。社名・事業責任者・本社所在地は維持すると発表した。([knowledgeservices.com](https://knowledgeservices.com/blog/knowledge-services-joins-the-renovus-family?utm_source=openai))",
+      "read": "公共部門の人材調達とコンプライアンスに強いサービス・ソフトウェアの組み合わせがPE傘下に入った。日本の自治体・公共調達における人材管理DXや、公共分野に強いMSPの競争動向を観察する材料。",
+      "action": "公共・医療福祉領域の人材調達案件で、VMS機能、ベンダー管理、法令・セキュリティ要件を含む提案力を点検する。",
+      "source": "Knowledge Services／Renovus Capital",
+      "url": "https://knowledgeservices.com/blog/knowledge-services-joins-the-renovus-family"
     },
     {
       "tabs": [
-        "today",
-        "market"
-      ],
-      "tier": "IMPORTANT",
-      "score": 81,
-      "cat": "MARKET",
-      "title": "Circle8傘下Lyneerの事業資産、Rynloに移管—約1.73億ドルの負債整理を伴う",
-      "fact": "SEC提出書類によると、Circle8 Groupは11月27日、Lyneer Staffing Solutionsの実質的に全資産を対象とするArticle 9売却を完了し、買い手はLyneerの事業運営と合意済みの負債の一部を引き継いだ。関連取引で約1億7,300万ドルの債務・負債が消滅。Staffing Industry Analystsは買い手をRynlo Staffing Solutionsと報じている。",
-      "read": "人材派遣の顧客関係・事業運営を引き継ぎながら、財務再編を行う資産取引。日本の派遣・BPO事業者にとっても、財務難にある競合の顧客・拠点・人材の承継や事業再建型M&Aの比較事例となる。",
-      "action": "対象資産の地域・顧客継続状況と従業員承継の進展を確認し、米国派遣市場での取引機会・顧客移管リスクを点検する。",
-      "source": "米SEC提出書類（2026年11月27日付取引）／Staffing Industry Analysts（買い手報道）",
-      "url": "https://www.sec.gov/Archives/edgar/data/1605888/000121390026124626/ea0313817-8k_circle8.htm"
-    },
-    {
-      "tabs": [
-        "today",
         "market",
-        "hr"
+        "today"
       ],
       "tier": "IMPORTANT",
-      "score": 76,
-      "cat": "MARKET",
-      "title": "Russell Reynolds、Boardspan買収で取締役会評価のデジタル機能を取得",
-      "fact": "Russell Reynolds Associatesは12月1日、取締役会・委員会・個人取締役の評価、ベンチマーク、分析機能を持つBoardspanを買収したと発表した。BoardspanはCEO評価、取締役会スキル分析、ガバナンス助言も提供する。買収金額は公表されていない。",
-      "read": "エグゼクティブサーチ・組織助言会社が、ボード評価のソフトウェアと分析機能を既存のコンサルティングに統合する動き。日本のHR・経営コンサル会社にとって、評価データを継続的なアドバイザリー契約につなぐサービス設計が参考になる。",
-      "action": "取締役会評価・役員サクセッション案件で、デジタル評価と助言を一体提供する競合の提案・価格体系を調査する。",
-      "source": "Russell Reynolds Associates（2026年12月1日）",
-      "url": "https://www.russellreynolds.com/en/about/newsroom/russell-reynolds-associates-acquires-boardspan"
+      "score": 82,
+      "cat": "M&A",
+      "title": "TalentechがJobylonを買収、複数ブランド・多国籍採用機能を拡充",
+      "fact": "HRテック企業Talentechは12月4日、企業向け採用プラットフォームJobylonの買収を発表した。Jobylonはブランド横断・複数国での採用管理と分析機能を提供し、ベネルクスが近年の成長市場。Jobylonの共同創業者兼CEOはTalentechの経営陣に加わり、エンタープライズ営業を担当する。([prnewswire.com](https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html?utm_source=openai))",
+      "read": "北欧のHRプラットフォームが企業向けATS機能とベネルクスの顧客接点・営業人材を補完。日本企業でも複数ブランド・海外拠点をまたぐ採用一元化ニーズに対し、ATS選定時の多国籍運用・分析機能が重要になる。",
+      "action": "海外拠点を持つ顧客の採用システム要件に、ブランド別管理、国別ワークフロー、横断分析の有無を追加する。",
+      "source": "Talentech（PR Newswire掲載）",
+      "url": "https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html"
     },
     {
       "tabs": [
+        "market",
         "today",
-        "market"
+        "ai"
       ],
-      "tier": "WATCH",
-      "score": 65,
-      "cat": "MARKET",
-      "title": "米Innovative Staff Solutions、Customer Driven Staffing買収で南東部へ拡大",
-      "fact": "Innovative Staff SolutionsはCustomer Driven Staffingを買収し、フロリダ州とノースカロライナ州に進出、テネシー州の拠点も拡大したと発表した。買収後、同社は中西部・米南東部で約40拠点となり、オンサイト人員管理や出張人材プログラム、採用機能を拡張する。取引金額は非公表。",
-      "read": "地域密着型派遣会社が既存顧客関係と拠点網を積み上げるロールアップ事例。グローバル展開する日本企業の米国現場採用では、地域別の供給力と複数拠点を束ねるサービス提供が重要になる。",
-      "action": "米南東部の既存顧客・拠点網と統合後のサービス範囲を確認し、同地域の派遣パートナー選定を更新する。",
-      "source": "Innovative Staff Solutions（会社発表）",
-      "url": "https://www.staffsolutions.com/innovative-staff-solutions-acquires-customer-driven-staffing-expanding-operations-across-the-southeastern-united-states/"
+      "tier": "MUST READ",
+      "score": 92,
+      "cat": "M&A",
+      "title": "リクルート傘下Indeed Recruit Technologies、BAKUTAN全株式を取得",
+      "fact": "Indeed Recruit Technologiesは12月1日、企業人事業務向けAIプラットフォームを開発するBAKUTANの全株式を取得し、連結子会社化した。BAKUTANのAI技術・知見と、リクルートグループの外部労働市場の知見を組み合わせ、採用に加えて人材配置・組織づくりも支援する方針。買収額は発表資料に記載されていない。([indeedrecruit-technologies.com](https://www.indeedrecruit-technologies.com/newsroom/pressrelease/2026/1201_337/?utm_source=openai))",
+      "read": "求人・採用の外部市場データと、社内人材の配置・育成を扱うAI能力を同じグループに取り込む動き。日本のHRテック・人事コンサル各社には、採用後の配置・登用まで含むワークフォース提案の強化圧力となり得る。",
+      "action": "採用サービスと人事コンサルの連携機会を検討し、顧客データの利用範囲・同意・権限設計を明確にする。",
+      "source": "Indeed Recruit Technologies／BAKUTAN",
+      "url": "https://www.indeedrecruit-technologies.com/newsroom/pressrelease/2026/1201_337/"
     },
     {
       "tabs": [
-        "today",
         "market",
         "ai"
       ],
       "tier": "IMPORTANT",
-      "score": 84,
-      "cat": "MARKET",
-      "title": "Joveo、候補者発掘から連絡まで担う「AI Sourcing」を投入",
-      "fact": "Joveoは12月2日、採用・派遣チーム向けのAI Sourcingを発表した。自然文で候補者を検索し、適合度と根拠を示して順位付け、既存CRMとの重複確認、候補者追加、メール・SMSでの連絡を支援する。候補者データは複数の人材データ提供元から取得すると同社は説明し、連絡対象や自動化の設定は採用担当者が制御できるとしている。",
-      "read": "求人広告への応募待ちに加え、潜在候補者の検索・CRM登録・アウトリーチを同一基盤で自動化する製品競争が進む。日本では候補者データの取得根拠、個人情報の取扱い、スカウト送信の適法性・品質管理を含めた実装が差別化要因になる。",
-      "action": "候補者データの出所・国内利用条件、適合スコアの説明可能性、送信前の人手承認、CRM連携を確認し、現行ソーシング工程と比較する。",
-      "source": "Joveo（2026年12月2日、GlobeNewswire掲載）",
-      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413692/0/en/joveo-launches-ai-sourcing-bringing-always-on-candidate-sourcing-to-its-agentic-recruiting-platform.html/"
+      "score": 79,
+      "cat": "M&A",
+      "title": "Workday、C1.ai買収を完了—AIエージェントのID・アクセス統制を内製化",
+      "fact": "Workdayは11月23日、AIエージェントと従業員向けのIDガバナンス基盤を提供するC1.aiの買収完了を発表。Workdayの従業員データとC1.aiのアクセス権限管理を組み合わせ、権限付与、監視、ポリシー適用を支援する。買収金額は発表資料に記載されていない。([newsroom.workday.com](https://newsroom.workday.com/2026-11-23-Workday-Completes-Acquisition-of-C1-ai?asPDF=1&utm_source=openai#page=1))",
+      "read": "HRプラットフォームが従業員IDを起点に、AIエージェントの企業システム権限管理へ範囲を広げる。日本企業が人事・採用業務にエージェントを導入する際も、職務変更・退職時の権限更新や監査証跡が導入要件になりやすい。",
+      "action": "人事・採用AIの導入審査に、エージェントの権限最小化、承認、人による監督、操作ログを含める。",
+      "source": "Workday Newsroom",
+      "url": "https://newsroom.workday.com/2026-11-23-Workday-Completes-Acquisition-of-C1-ai"
     },
     {
       "tabs": [
-        "today",
-        "market"
+        "market",
+        "ai"
       ],
       "tier": "IMPORTANT",
       "score": 80,
-      "cat": "MARKET",
-      "title": "リクルートHRテクノロジー、上期売上高はドルベース24.2%増",
-      "fact": "リクルートの2026年度上期決算では、HRテクノロジー事業の売上高は5,934百万ドルで前年同期比24.2%増、EBITDA+Sマージンは47.5%。日本の売上高は円ベースで1,914億円、前年同期比9.8%増。会社は上期実績を受け、同事業の通期見通しを従来予想より上方修正した。",
-      "read": "求人広告・マッチング事業の成長と高い収益性が続く一方、地域別の伸びは異なる。日本の人材サービス各社は、海外プラットフォームのAI機能・顧客単価上昇と国内事業の成長率を分けてベンチマークしたい。",
-      "action": "次回決算で米国・日本の売上、顧客単価、AI機能の収益寄与を追い、自社の採用広告・紹介の価格設計と照合する。",
-      "source": "Recruit Holdings FY2026 Q2決算資料（2026年11月11日）",
-      "url": "https://recruit-holdings.com/en/ir/library/upload/recruit_202703Q2_summary_en.html"
+      "cat": "M&A",
+      "title": "SAP、TechWolf買収を完了—スキル・業務データをSuccessFactorsに統合",
+      "fact": "SAPは11月16日、AIワーク・インテリジェンス企業TechWolfの買収完了を発表。TechWolfの業務・スキルのコンテキストグラフをSuccessFactorsの人材・ワークインテリジェンスに活用し、スキル計画やタレント管理を支援する。SAPは買収条件を公表していない。([news.sap.com](https://news.sap.com/japan/2026/11/1119_sap-completes-acquisition-of-techwolf/?utm_source=openai))",
+      "read": "HRスイートがスキル可視化・要員計画のデータ基盤を取り込み、採用、社内異動、リスキリングを横断する方向。日本企業では、既存のタレントマネジメントや人材データ基盤との接続性が選定・導入の焦点になる。",
+      "action": "顧客のスキルデータを採用要件・社内公募・育成計画に再利用できるか、既存システムとデータ品質を確認する。",
+      "source": "SAP Japan News Center",
+      "url": "https://news.sap.com/japan/2026/11/1119_sap-completes-acquisition-of-techwolf/"
     },
     {
       "tabs": [
+        "market",
+        "hr"
+      ],
+      "tier": "IMPORTANT",
+      "score": 77,
+      "cat": "M&A",
+      "title": "Upwork傘下Lifted、WorkMotionを約1億2,970万ドルで取得",
+      "fact": "Upworkの開示によると、Liftedは10月30日、ドイツのEOR事業者WorkMotionの全持分を約1億2,970万ドルの現金で取得した。WorkMotionは30か国超で人材を直接雇用する機能を持ち、Upworkは企業向けグローバル雇用ソリューションの強化を説明している。([investors.upwork.com](https://investors.upwork.com/static-files/cae1b70b-b028-4ace-8c5c-559016ae446b?utm_source=openai#page=28))",
+      "read": "フリーランス・人材マーケットプレイスがEOR機能を買収し、国際人材の紹介だけでなく雇用実務まで取り込む。日本企業の海外採用・越境チーム運営でも、EORと人材獲得を一体で提供する競争が強まり得る。",
+      "action": "海外採用提案において、EORの対象国、雇用主責任、手数料、契約終了時の処理を比較できる資料を整備する。",
+      "source": "Upwork Investor Relations／SEC提出資料",
+      "url": "https://investors.upwork.com/static-files/cae1b70b-b028-4ace-8c5c-559016ae446b"
+    },
+    {
+      "tabs": [
+        "market",
         "today",
+        "ai"
+      ],
+      "tier": "IMPORTANT",
+      "score": 75,
+      "cat": "サービス",
+      "title": "ManpowerGroup、新デジタル雇用プラットフォームを公開",
+      "fact": "ManpowerGroupは12月3日、パリのAdopt AI 2026で新しいデジタル雇用プラットフォームを紹介すると発表。発表資料では、スキル・稼働可能性・希望に合う仕事へのアクセスと、企業側の即戦力人材コミュニティへのアクセスを支援するサービスと説明している。([investor.manpowergroup.com](https://investor.manpowergroup.com/news-releases/news-release-details/manpowergroup-brings-human-first-innovation-adopt-ai-2026?utm_source=openai))",
+      "read": "グローバル人材会社が、求人・人材のマッチング体験をデジタル基盤として前面に出す動き。日本の派遣・紹介・RPO事業者にも、候補者の稼働条件やスキルを継続的に把握し、案件へ迅速につなぐ設計が参考になる。",
+      "action": "候補者のスキル・稼働条件・希望を更新し、複数案件へ再マッチングする運用とシステム要件を点検する。",
+      "source": "ManpowerGroup Investor Relations",
+      "url": "https://investor.manpowergroup.com/news-releases/news-release-details/manpowergroup-brings-human-first-innovation-adopt-ai-2026"
+    },
+    {
+      "tabs": [
+        "market",
+        "hr"
+      ],
+      "tier": "IMPORTANT",
+      "score": 78,
+      "cat": "決算",
+      "title": "リクルート、HR Technology上期売上が米ドルベースで24.2％増",
+      "fact": "リクルートの2026年度上期（2026年4〜9月）HR Technology売上は米ドルベースで前年同期比24.2％増の59.34億ドル。通期同事業の売上見通しは119.22億ドル、前年比23.2％増へ引き上げた一方、連結通期見通しは据え置いた。([recruit-holdings.com](https://recruit-holdings.com/en/ir/library/upload/Recruit_202703Q2_earnings_en.html?utm_source=openai))",
+      "read": "求人・採用プラットフォームの成長が、グローバル事業の収益・投資余力を支える状況。日本の人材会社やHRテック企業は、広告・マッチング型サービスの成長と、派遣・人材紹介の市況感を分けて競合分析したい。",
+      "action": "競合モニタリングで、売上成長率だけでなく地域別・事業別の構成と収益性を追う。",
+      "source": "Recruit Holdings FY2026 Q2決算資料",
+      "url": "https://recruit-holdings.com/en/ir/library/upload/Recruit_202703Q2_earnings_en.html"
+    },
+    {
+      "tabs": [
         "market",
         "ai",
         "hr"
       ],
-      "tier": "WATCH",
-      "score": 67,
-      "cat": "MARKET",
-      "title": "AI導入・人材育成のRaison、プレシードで200万ユーロを調達",
-      "fact": "フランスのRaisonは12月2日、360 Capital主導で200万ユーロのプレシード資金を調達したとTech.euが報じた。同社は企業向けAI導入・実務スキル育成プラットフォームを提供し、資金を欧州企業市場への展開に充てるとしている。",
-      "read": "AI研修をコンテンツ提供にとどめず、従業員の実務利用や生産性の把握につなげる領域への初期投資。日本の人材開発・AIコンサル事業者は、研修実施後の現場定着や成果測定を含むサービス設計の参考にできる。",
-      "action": "導入企業、研修後の利用定着指標、成果測定方法を追跡し、既存のAIリスキリング支援との差別化を検討する。",
-      "source": "Tech.eu（2026年12月2日）",
-      "url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value"
-    },
-    {
-      "tabs": [
-        "today",
-        "market"
-      ],
       "tier": "IMPORTANT",
-      "score": 77,
-      "cat": "MARKET",
-      "title": "米11月雇用者数はほぼ横ばい、失業率4.0%—採用需要の地域・業種差に注目",
-      "fact": "米労働統計局が12月4日に公表した2026年11月の雇用統計では、非農業部門雇用者数は前月比6,000人減で「ほぼ変化なし」、失業率も4.0%で大きな変化はなかった。医療は17,000人、製造業は13,000人増加した。9月・10月の雇用増加数は合計78,000人下方修正された。",
-      "read": "全体の雇用は停滞気味でも業種別に動きが異なる。米国に進出する日本企業や人材会社は、総数だけでなく医療・製造など個別セクターの採用需要と前月データの改定を見て人員計画を組む必要がある。",
-      "action": "顧客業種別の求人・受注・充足率を米雇用統計と照合し、採用計画と派遣供給の前提を見直す。",
-      "source": "U.S. Bureau of Labor Statistics（2026年12月4日）",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+      "score": 73,
+      "cat": "人材育成",
+      "title": "パーソル総研、AIエージェントの企画から実装まで支援する研修を開始",
+      "fact": "パーソル総合研究所は11月12日、AICX協会公認研修パートナーとして「AIエージェント・ストラテジスト」対応の研修を開始。資格対策、業務活用を企画するワークショップ、企画・社内承認・実装を支援するプログラムを組み合わせる。([persol-group.co.jp](https://www.persol-group.co.jp/news/20261112_prc01/?utm_source=openai))",
+      "read": "AI研修を知識習得で終わらせず、業務選定から実装までつなぐサービス設計。日本の人材育成・コンサル企業にとって、研修後の業務変革支援や実装支援を含む収益機会の参考となる。",
+      "action": "AI研修の提案を、対象業務の選定、効果測定、現場定着、ガバナンスまで含む段階型メニューにする。",
+      "source": "パーソル総合研究所",
+      "url": "https://www.persol-group.co.jp/news/20261112_prc01/"
     },
     {
       "tabs": [
         "today",
         "policy",
+        "hr"
+      ],
+      "tier": "IMPORTANT",
+      "score": 76,
+      "cat": "労働政策",
+      "title": "厚労省の労働政策基本部会に、AI導入による業務負荷・処遇への意見書",
+      "fact": "12月4日付で厚生労働省が公開した労働政策基本部会向け意見書で、情報産業労働組合連合会は、AIが定型業務を代替する一方、例外処理など高度・複雑な業務が人に集中し、労働強度が上がる可能性を指摘。負担増に応じた賃金・手当・人員体制の検討を求めた。これは同連合会の意見であり、政府決定ではない。([mhlw.go.jp](https://www.mhlw.go.jp/content/12602000/001776199.pdf?utm_source=openai#page=1))",
+      "read": "AI導入の効果測定を工数削減だけで行うと、残る業務の難度・負荷上昇を見落とす可能性がある。HR・BPOでは、業務再設計と処遇・要員計画をセットで扱う必要性を示す論点。",
+      "action": "AI導入前後で、処理件数だけでなく例外案件比率、心理的負荷、必要スキル、要員配置を測定する。",
+      "source": "厚生労働省掲載・情報産業労働組合連合会意見書",
+      "url": "https://www.mhlw.go.jp/content/12602000/001776199.pdf"
+    },
+    {
+      "tabs": [
+        "policy",
+        "ai",
+        "hr"
+      ],
+      "tier": "IMPORTANT",
+      "score": 81,
+      "cat": "労働政策",
+      "title": "AI採用代行の職業紹介許可、厚労省が機能別の整理を検討中",
+      "fact": "7月21日閣議決定の規制改革実施計画は、AIによるスカウトメール作成・送配信、面接、問い合わせ対応について、職業紹介該当性と有料職業紹介許可の要否を厚生労働省が検討し、具体例を公表する方針を示している。許可要否をめぐる整理は、計画書上は検討・措置予定であり、確定済みの新ルールではない。([mhlw.go.jp](https://www.mhlw.go.jp/content/12602000/001753782.pdf?utm_source=openai#page=38))",
+      "read": "AI採用代行・採用エージェントを提供する事業者は、機能や求職者との意思疎通の設計次第で許可要否の確認が必要となる可能性がある。日本でサービスを展開する企業は、行政の具体例公表まで現行の個別相談・法務確認を継続したい。",
+      "action": "スカウト、応募受付、候補者推薦、面接、問い合わせ対応の機能を分解し、許可要否の論点と責任分界を記録する。",
+      "source": "厚生労働省・規制改革実施計画",
+      "url": "https://www.mhlw.go.jp/content/12602000/001753782.pdf"
+    },
+    {
+      "tabs": [
+        "policy",
         "hr",
         "ai"
       ],
       "tier": "IMPORTANT",
-      "score": 78,
-      "cat": "POLICY",
-      "title": "労政審部会への意見書、AI導入後の業務負荷と処遇・訓練機会を論点化",
-      "fact": "情報産業労働組合連合会は12月4日、第43回労働政策基本部会に意見書を提出した。意見書は、AIで定型業務が代替される一方、例外対応など難度の高い業務が人に集中し労働強度が増す可能性を指摘し、負担変化に見合う賃金・手当・人員体制を求めた。また、非正規雇用者や求職者、小規模事業所の従業員に学習機会が届きにくいとして、厚労省と経産省の連携を提案した。これは労組側の意見書であり、政府決定ではない。",
-      "read": "AI導入の効果を工数削減だけで評価すると、残る人の業務負荷や処遇、学習機会が見落とされうるという政策論点。日本のHR・BPO・AI導入支援では、業務再設計とリスキリング、成果還元を一体で説明できるかが問われる。",
-      "action": "AI導入案件の職務・負荷変化を導入前後で記録し、配置・処遇・教育計画を顧客と合意する運用項目に加える。",
-      "source": "厚生労働省掲載「第43回労働政策基本部会への意見書」（情報産業労働組合連合会、2026年12月4日）",
-      "url": "https://www.mhlw.go.jp/content/12602000/001776199.pdf"
+      "score": 74,
+      "cat": "労働市場",
+      "title": "令和8年版労働経済白書、AI時代の人材育成と労働移動を分析",
+      "fact": "厚生労働省は9月29日、AI等技術革新と労働市場をテーマにした令和8年版労働経済白書を公表。経営戦略と人材戦略を連携させたAI投資・人的資本投資、労働者の希望に応じた労働移動とリスキリング支援、論理的・批判的思考力やコミュニケーション能力などの「メタスキル」の重要性を挙げた。([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_75700.html?utm_source=openai))",
+      "read": "AIによる職種別影響の差を踏まえ、採用だけでなく再配置・リスキリングまで含む人材戦略が政策上の主要論点となっている。国内のHRコンサル・教育事業者は、スキル評価から配置・学習につなぐ提案余地を検討できる。",
+      "action": "顧客のAI導入計画と人材計画を接続し、職務・スキル変化の評価、再配置、学習支援を提案に組み込む。",
+      "source": "厚生労働省・令和8年版労働経済白書",
+      "url": "https://www.mhlw.go.jp/stf/newpage_75700.html"
     }
   ]
 }
