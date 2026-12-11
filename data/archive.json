@@ -1,6 +1,198 @@
 {
   "days": [
     {
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T18:08:22.105890+09:00",
+      "items": [
+        {
+          "tabs": [
+            "today",
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 80,
+          "cat": "TODAY",
+          "title": "日本の10月有効求人倍率は1.19倍で横ばい、新規求人倍率は低下",
+          "fact": "厚生労働省が12月1日に公表した2026年10月分では、有効求人倍率（季節調整値）は1.19倍で前月と同水準。新規求人倍率は2.09倍で前月から0.10ポイント低下。新規求人は前年同月比0.1％減で、情報通信業は15.5％増、製造業は7.7％増。",
+          "read": "採用需要は一律に強いというより、業種別の濃淡がある。求人獲得や人材供給の計画は、全体倍率より顧客業界・職種ごとの求人動向を重視したい。",
+          "action": "顧客業界別に新規求人の前年比と自社の求人充足率を照合し、年末・年度末の営業優先領域を見直す。",
+          "source": "厚生労働省「一般職業紹介状況（令和8年10月分）」",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77601.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 88,
+          "cat": "MARKET",
+          "title": "Airswift、NES Fircroft買収で技術系人材サービスを統合へ",
+          "fact": "12月2日、AirswiftがNES Fircroftを買収する最終契約を締結。金額は非公表で、規制当局の承認などが条件。NES Fircroftはエネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー分野を手掛け、80超の拠点と約2万6,000人の契約人材を擁し、契約・正社員採用、マネージドサービス、グローバルモビリティを提供する。",
+          "read": "完了すれば、技術人材の供給力、顧客基盤、業界専門性、拠点網を補完し合う大型統合となる。日本企業にとっても、エネルギー・インフラ等の海外要員調達先やMSP競争の再編要因になり得る。",
+          "action": "日本の海外人材調達案件で両社の契約状況を確認し、統合完了後の窓口・供給地域・サービス範囲を再評価する。",
+          "source": "Gemspring Capital／PR Newswire、NES Fircroft Investor Relations",
+          "url": "https://www.prnewswire.com/news-releases/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift-302954812.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 84,
+          "cat": "MARKET",
+          "title": "Renovus、公共部門MSPのKnowledge Servicesに過半数投資",
+          "fact": "Renovus Capitalは12月1日、Knowledge Servicesとの戦略的提携と過半数投資を発表。Knowledge Servicesは州・地方政府、教育機関向けに、dotStaff VMS、ベンダー中立MSP、EOR、直接調達、労働力管理などを提供。創業者は持分を継続保有する。",
+          "read": "投資後は州・教育市場への拡大と専門サービス拡充を掲げている。日本の公共・教育領域でも、調達管理と人材供給を一体化するMSP/VMS型提案の競争力を測る参考になる。",
+          "action": "国内自治体・教育機関向け案件で、MSP/VMS導入状況と調達・コンプライアンス課題を棚卸しする。",
+          "source": "Renovus Capital Partners（投資発表）",
+          "url": "https://renovuscapital.com/renovus-capital-partners-announces-majority-investment-in-knowledge-services/"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 76,
+          "cat": "MARKET",
+          "title": "Talentech、Jobylon買収で多国・複数ブランド採用の機能を獲得",
+          "fact": "Talentechは12月4日、Jobylonを買収したと発表。Jobylonは複数ブランド・複数国で採用する大企業向けプラットフォームを提供し、採用チーム向け分析機能を持つ。買収金額は発表資料に記載されていない。",
+          "read": "Talentechは北欧・ベネルクスの顧客基盤に、大企業向け採用管理の専門性を加える。日本のグローバル採用でも、多国籍運用やブランド横断の採用データ可視化が差別化要素となる。",
+          "action": "自社のATS/RPO提案について、多国展開、複数ブランド管理、採用分析の対応範囲を競合比較する。",
+          "source": "Talentech発表（STT Info掲載）",
+          "url": "https://api.sttinfo.fi/tiedote/72561604/talentech-ostaa-jobylonin-vahvistaakseen-suuryrityksille-suunnattua-tarjontaansa-ja-vauhdittaakseen-kasvuaan-pohjois-euroopassa?lang=fi&publisherId=69820448"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 72,
+          "cat": "MARKET",
+          "title": "Pioneers AI、米国の旅行看護師派遣会社を4社目として買収",
+          "fact": "買収アドバイザーのConnect Corporate Financeは、Pioneers AIが米国の旅行看護師派遣会社を買収したと発表。対象会社名と取引金額は公表されていない。Pioneers AIは買収した派遣会社の業務に自社AIを導入する方針を掲げ、今回が4件目の買収と説明している。",
+          "read": "人材派遣会社を買収し、AIで業務運営を改善するロールアップ型モデルの事例。日本で同様の展開を検討する場合、技術よりも既存顧客・スタッフの維持と業務統合が成否を左右する。",
+          "action": "派遣会社の買収案件を評価する際、AI導入の効果指標に加え、登録者・稼働人材・顧客の継続率を確認する。",
+          "source": "Connect Corporate Finance（取引アドバイザー発表）",
+          "url": "https://www.connectcf.com/post/connect-corporate-finance-facilitates-pioneers-ai-acquisition-of-a-travel-nurse-staffing-firm"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "WATCH",
+          "score": 63,
+          "cat": "MARKET",
+          "title": "Calviks、ノルウェーのSafe Bemanning株式70％取得を完了",
+          "fact": "Calviksは12月4日、建設・製造・物流・エンジニア領域のノルウェー人材会社Safe Bemanningの株式70％取得を完了。初期対価のうち約3,100万ノルウェークローネを現金で支払い、業績連動の追加対価の可能性もある。Safe Bemanningの2026年売上見込みは約1億5,000万ノルウェークローネ。",
+          "read": "ノルウェーの専門人材会社を傘下に加え、既存の現地事業との連携を進める案件。地域密着型の顧客関係と専門職人材の供給力を取得する、小型の地域集約型M&Aとして注目。",
+          "action": "北欧の建設・製造・物流領域で、専門派遣会社の買収・提携による供給網拡大の余地を調べる。",
+          "source": "Calviks AB／Nasdaq Nordic掲載発表",
+          "url": "https://view.news.eu.nasdaq.com/view?id=b72deb3fbbc57adc897f9540d92fbabef&lang=en&src=listed"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 74,
+          "cat": "MARKET",
+          "title": "医療画像人材プラットフォームradEmploy、200万ドル調達",
+          "fact": "radEmployは12月8日、Lumina Foundation、a16z Speedrun、43North、New York Venturesなどから200万ドルの初期資金を調達したと発表。医療画像分野の専門人材ネットワークは5万人超で、AIマッチング、資格情報に基づく候補者探索、直接雇用・契約・トラベル・単発勤務の採用支援を提供する。",
+          "read": "職種を絞った人材ネットワークに、資格・教育・雇用情報を接続するモデル。日本でも医療技術職の採用難が続く領域では、汎用求人媒体より資格情報と人材プールの質が差別化につながる可能性がある。",
+          "action": "医療技術職の採用支援では、資格データの整備状況、登録人材の稼働意向、雇用形態別の成約率を確認する。",
+          "source": "radEmploy（GlobeNewswire発表）",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417332/0/en/rademploy-raises-2-million-to-transform-medical-imaging-workforce.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 73,
+          "cat": "MARKET",
+          "title": "Lyneer Staffing資産を売却、約1億7,300万ドルの債務を解消",
+          "fact": "Circle8 GroupのSEC提出資料によると、Lyneer Staffing Solutionsのほぼ全資産について、2026年11月27日に合意に基づくArticle 9売却を完了。買い手はEmployers HR F1で、Lyneerの事業運営を引き継ぎ、特定の債務を負担する。関連取引を含め、約1億7,300万ドルの担保付き・無担保債務等が解消された。",
+          "read": "派遣事業の資産・運営移管を伴う財務再編であり、買収成長だけでなく、債務負担や資金繰りが人材サービス事業の継続性を左右する点を示す。取引後の顧客・スタッフ移行状況は資料上明らかでない。",
+          "action": "M&A先の信用調査では、事業価値だけでなく、債務・担保・資産譲渡後の契約承継条件を確認する。",
+          "source": "Circle8 Group SEC Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1605888/000121390026124626/ea0313817-8k_circle8.htm"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 70,
+          "cat": "MARKET",
+          "title": "Findem、地域企業合同のAI採用プログラムを発表",
+          "fact": "Findemは12月9日、商工会議所、地域経済開発組織、職業訓練機関向けの8週間プログラム「Regional Talent Accelerator」を発表。AIによる人材探索と地域求人へのキャンペーンを組み合わせ、複数の地域企業が共同で採用能力を構築する。クリーブランドの試行では、19社・65求人を対象に1万1,000人超を特定し、約2,000人に連絡したと同社は公表した。",
+          "read": "個社単位の採用支援を、地域・複数雇用主単位の人材獲得サービスに広げる動き。日本では自治体・地銀・業界団体とHR事業者が組む地域採用やU/Iターン施策に応用余地がある。公表成果は企業発表ベースで、独立検証は確認できない。",
+          "action": "地域企業向け提案では、共同求人集約、候補者プールの運営主体、個人情報の管理責任を先に設計する。",
+          "source": "Findem（プレスリリース）",
+          "url": "https://www.findem.ai/news/findem-launches-regional-talent-accelerator"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "WATCH",
+          "score": 64,
+          "cat": "MARKET",
+          "title": "WILD CARD：イベント人材のElevate Globalを仏ARMONIAが買収",
+          "fact": "12月2日、イベント・ホスピタリティ人材等を手掛けるARMONIAが、英国・米国・ドイツにチームを持つイベント人材会社Elevate Globalを買収したと発表。Elevateはブランド活性化や大規模イベントの人材提供に加え、観客反応を測定する独自プラットフォームIMPACTを持つ。金額は非公表。",
+          "read": "一般的な人材派遣に、イベント運営・ブランド体験の専門人材と効果測定データを組み合わせる隣接市場の買収。日本の大型イベント・スポーツ・販促領域でも、人材提供と実施効果の可視化を束ねる提案が競争軸になり得る。",
+          "action": "イベント人材案件で、配置人数だけでなく、運営品質・来場者反応・ブランド施策の測定をサービス化できるか検討する。",
+          "source": "ARMONIA発表（EXHIBITOR掲載）",
+          "url": "https://www.exhibitoronline.com/news/article.asp?ID=25539"
+        },
+        {
+          "tabs": [
+            "hr",
+            "ai"
+          ],
+          "tier": "MUST READ",
+          "score": 86,
+          "cat": "AI",
+          "title": "PERSOL、派遣スタッフ向け「仕事紹介AI」を全国展開へ",
+          "fact": "PERSOLのFY2026上期説明資料によると、仕事紹介AIは2026年10月にリリース。夜間・休日も派遣登録スタッフからの問い合わせに自動応答し、求人紹介を行う。FY2026中に全国拠点へ展開する計画で、同社試算ではコーディネーター業務を30％以上削減、仕事紹介数を最大10％増加させる見込み。",
+          "read": "問い合わせ対応の自動化にとどまらず、紹介までの時間短縮と接点拡大を狙う派遣運営の実装例。効果値は会社試算であり、実績値とは区別して評価が必要。",
+          "action": "自社の派遣・紹介プロセスで、問い合わせ応答時間、紹介率、成約率、担当者工数を導入前後で測定する。",
+          "source": "PERSOL Holdings FY2026 Q2 Investor Presentation",
+          "url": "https://www.persol-group.co.jp/en/ir/upload_file/m009-/FY2026Q2presentationE.pdf#page=11"
+        },
+        {
+          "tabs": [
+            "today",
+            "hr",
+            "ai",
+            "policy"
+          ],
+          "tier": "IMPORTANT",
+          "score": 75,
+          "cat": "POLICY",
+          "title": "米OPM、政府システム防御向けサイバー技術者の募集を開始",
+          "fact": "米人事管理局（OPM）は12月、U.S. Tech Forceを通じて政府システムの脆弱性評価とAIを活用した防御策の設計・実装を担うサイバーセキュリティ・ソフトウェア技術者の応募受付を開始。応募・人材ネットワーク登録の期限は12月28日。",
+          "read": "政府もAI・サイバー人材を民間と競合して採用する動き。日本企業にとっても、専門人材の採用競争や公共部門の技術人材確保を考える比較材料となる。",
+          "action": "AI・サイバー職の採用計画で、官民の競合、専門スキル要件、候補者への訴求要素を再点検する。",
+          "source": "U.S. Office of Personnel Management（OPM）",
+          "url": "https://www.opm.gov/news/news-releases/us-tech-force-opens-applications-for-cybersecurity-software-engineers-to-protect-critical-federal-systems/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "generated_at": "2026-12-09T14:14:18.625441+09:00",
       "items": [
