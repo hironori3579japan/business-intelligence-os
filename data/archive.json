@@ -1,6 +1,188 @@
 {
   "days": [
     {
+      "date": "2026-12-11",
+      "generated_at": "2026-12-11T19:44:04.919928+09:00",
+      "items": [
+        {
+          "tabs": [
+            "market",
+            "today",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 88,
+          "cat": "MARKET",
+          "title": "Korn Ferry：AMS買収後、Q2売上23%増　Workforce Solutionsが伸長",
+          "fact": "12月8日発表の2027年度第2四半期（2026年10月31日終了）のフィー売上高は8億8,780万ドル、前年同期比23%増。AMS買収分が1億1,320万ドルを占め、Workforce Solutions売上は79%増だった。AMS買収は9月1日に完了。",
+          "read": "採用アウトソーシング大手AMSの取り込みが業績に寄与し、コンサルティングと採用運用の統合モデルが拡大。日本のRPO/MSP事業者にとって、顧客基盤・運用力・人事コンサルを束ねる競争のベンチマークとなる。",
+          "action": "次回決算でAMSのオーガニック成長、統合コスト、シナジー実現状況を確認する。",
+          "source": "Korn Ferry IR／SEC、2026-12-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000042/kfy-20261031xex991q2fy27seq.htm"
+        },
+        {
+          "tabs": [
+            "market",
+            "today",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "MARKET",
+          "title": "ManpowerGroup調査：2027年Q1の世界採用意欲、純雇用見通し31%",
+          "fact": "12月8日公表の調査で、2027年Q1の季節調整済みNet Employment Outlookは31%。前四半期比2ポイント、前年同期比7ポイント上昇。42か国の雇用主38,261社が対象で、アジア太平洋は前年同期比8ポイント上昇した。",
+          "read": "採用意欲は回復基調だが、地域・業種で需要差がある。グローバル採用や専門人材派遣を担う日本企業は、アジアの採用需要や情報・エネルギー関連の人材需要を営業計画に反映する余地がある。",
+          "action": "日本の調査値と国・業種別データを照合し、2027年Q1の顧客需要・候補者供給計画を更新する。",
+          "source": "ManpowerGroup Investor Relations、2026-12-08",
+          "url": "https://investor.manpowergroup.com/news-releases/news-release-details/global-hiring-optimism-grows-employers-look-ahead-2027"
+        },
+        {
+          "tabs": [
+            "market",
+            "today",
+            "ai",
+            "hr"
+          ],
+          "tier": "WATCH",
+          "score": 67,
+          "cat": "MARKET",
+          "title": "radEmploy、医療画像人材プラットフォーム拡大へ200万ドル調達",
+          "fact": "12月8日、医療画像分野のAI人材テクノロジー企業radEmployが200万ドルの資金調達を発表。出資者としてLumina Foundation、a16z Speedrun、43North、New York Ventures、Esther Dysonを公表した。同社は医療画像専門職5万人超のネットワークを持つと説明している。",
+          "read": "職種を絞った人材ネットワークに、採用マッチングと教育・資格・就業の接続を重ねるモデル。日本でも放射線技師など専門職の採用難が続く領域で、汎用求人媒体との差別化や人材プール形成の参考になる。",
+          "action": "医療専門職の求人・資格・稼働データをつなぐ国内サービスの有無と、医療機関の導入障壁を調べる。",
+          "source": "radEmploy発表（GlobeNewswire）、2026-12-08",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417332/0/en/rademploy-raises-2-million-to-transform-medical-imaging-workforce.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "MUST READ",
+          "score": 84,
+          "cat": "MARKET",
+          "title": "Airswift、NES Fircroft買収で約2.6万人の技術系契約人材を統合へ",
+          "fact": "12月2日、AirswiftがNES Fircroftを買収し統合する最終契約を締結したと投資会社Gemspringが発表。NES Fircroftは80超の拠点と約26,000人の契約人材を持ち、エネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー分野で契約・正社員採用、マネージドサービス、グローバルモビリティを提供。取引額は非公表で、規制当局の承認待ち。",
+          "read": "取得対象は技術系人材の供給網、専門領域、顧客関係、約2.6万人の契約人材と80超の拠点。専門人材派遣の市場で、地理的補完性と業界特化を軸にした大型統合が進む。日本の技術者派遣・海外人材サービスにも、クロスボーダー供給網の競争圧力となり得る。",
+          "action": "クロージング後の顧客維持、拠点統合、契約人材の稼働・定着に注目する。",
+          "source": "Gemspring Capital、2026-12-02",
+          "url": "https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "MUST READ",
+          "score": 85,
+          "cat": "MARKET",
+          "title": "jinjer、HRクラウド全株式取得　ATSを人事労務データ基盤に接続",
+          "fact": "jinjerは11月30日にHRクラウドの全株式を取得し、12月1日に公表した。HRクラウドは採用管理システム「採用一括かんりくん」を提供。jinjerは既存の統合型人事システム「ジンジャー」とATS「Talentio」に同サービスを加え、採用から入社後の人事・労務までの連携、サービス間のデータ連携とAI活用を進める方針。取得額は発表資料に記載なし。",
+          "read": "取得したのは採用業務機能、ATS顧客基盤、応募者データを含む採用領域の事業基盤。jinjerはTalentioに続きATSを追加し、採用から労務までの一体化を強化する。国内HR SaaSの競争軸が単機能からデータ接続・人事業務全体へ移る動きとして注目。",
+          "action": "顧客の既存契約・データ移行・製品連携の具体化と、複数ATSを持つ戦略の運用を追う。",
+          "source": "jinjer、2026-12-01",
+          "url": "https://jinjer.co.jp/news/post-14943/"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 77,
+          "cat": "MARKET",
+          "title": "House of HR、HiringAgentsの採用AIエージェント技術を取得",
+          "fact": "House of HRは12月2日、採用AI企業HiringAgentsの技術を自社のAI・イノベーション活動に取り込むと発表した。両社は過去2年間協業しており、取引条件は公表されていない。発表では、AIエージェントに反復的な採用業務を担わせ、リクルーターが顧客・候補者との関係構築に注力する方針を示した。",
+          "read": "人材サービス企業がAIを内製するより、既存協業先の技術を取り込んで自社の採用業務に展開する事例。日本の人材紹介・派遣会社でも、スカウトや候補者対応の自動化と人の役割分担が競争力を左右しそうだ。",
+          "action": "対象技術の適用業務、導入範囲、候補者データの扱い、リクルーター工数への効果を追跡する。",
+          "source": "House of HR、2026-12-02",
+          "url": "https://houseofhr.com/news/hiringagents-joins-house-of-hr/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 75,
+          "cat": "MARKET",
+          "title": "Talentech、Jobylon買収で多国籍企業向け採用機能を拡張",
+          "fact": "Talentechは12月4日、複数ブランド・複数国で採用する企業向けプラットフォームJobylonを買収したと発表。Jobylonの多国籍採用機能と分析、欧州大手企業の顧客基盤を取り込み、北欧・ベネルクスの営業・サポート網を活用する。金額は非公表。Jobylon共同創業者兼CEOはTalentechのChief Revenue Officerに就任する。",
+          "read": "取得対象はエンタープライズ採用機能、顧客基盤、欧州の多国籍採用ノウハウと経営人材。地域HR Techが製品機能と営業網を組み合わせて規模を拡大しており、日本のATSベンダーが海外展開・多国籍採用を狙う際の競合動向となる。",
+          "action": "既存製品を維持しつつ、クロスセルや製品統合をどう進めるかを確認する。",
+          "source": "Talentech発表、2026-12-04",
+          "url": "https://api.sttinfo.fi/tiedote/72561604/talentech-ostaa-jobylonin-vahvistaakseen-suuryrityksille-suunnattua-tarjontaansa-ja-vauhdittaakseen-kasvuaan-pohjois-euroopassa?lang=fi&publisherId=69820448"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr",
+            "ai",
+            "policy"
+          ],
+          "tier": "IMPORTANT",
+          "score": 77,
+          "cat": "MARKET",
+          "title": "SHRM、DCI Consulting買収で労働力分析・雇用コンプライアンスを強化",
+          "fact": "SHRMは12月1日、雇用コンプライアンス、ワークフォース分析、HRリスク管理を手掛けるDCI Consulting Groupの買収を発表。DCIの能力には報酬・賃金公平性、選考妥当性、AIバイアス評価、規制対応支援と技術ソリューションが含まれる。両社は既存のFedAssureコンプライアンス評価プラットフォームで協業していた。",
+          "read": "取得対象は専門コンサルティング能力、分析・評価ツール、既存顧客関係と専門人材。AI採用の導入拡大とともに、公平性・選考妥当性・雇用法令対応がHR支援市場の商機として束ねられている。日本企業にも、AI採用の監査・説明責任を支援するサービス需要が広がる可能性がある。",
+          "action": "日本の採用AIベンダーや導入企業向けに、選考妥当性・偏り評価を含む支援メニューを棚卸しする。",
+          "source": "SHRM、2026-12-01",
+          "url": "https://www.shrm.org/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "WATCH",
+          "score": 68,
+          "cat": "WILD CARD",
+          "title": "【WILD CARD】Accenture、IAVの70%取得でAIエンジニアリング人材を拡充",
+          "fact": "AccentureとVolkswagen Groupは11月30日、Volkswagen傘下のエンジニアリング企業IAVをAI駆動型エンジニアリングサービス企業へ転換する合意を発表。Accentureが70%を取得し、Volkswagenは30%を保有する。IAVの製品エンジニアリング能力と技術者に、AccentureのAI・データ、ソフトウェア定義製品開発、グローバル顧客網を組み合わせる。",
+          "read": "人材紹介・派遣会社の買収ではないが、取得対象は自動車エンジニアリング能力と専門人材、顧客へのアクセス。AI・ソフトウェア定義製品に関する人材需要と技術コンサル市場の拡大は、日本の自動車・製造業や技術者派遣の需給にも関係する。",
+          "action": "日本の製造業クライアントで、AI・ソフトウェア定義製品人材の需要と供給パートナー構成を点検する。",
+          "source": "Accenture Newsroom、2026-11-30",
+          "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "MARKET",
+          "title": "Upwork、WorkMotion買収完了　30超の国でEOR機能を内製化",
+          "fact": "Upworkの子会社Liftedは10月30日、ドイツ拠点のEmployer of Record事業者WorkMotionの全株式取得を完了。対価は約1億2,970万ドルで、現金で支払ったとUpworkの四半期報告書に記載。Upworkは、30超の国での直接雇用機能により、グローバル企業顧客向けのEOR提供を拡充し、第三者EORへの依存を減らす狙いを示している。",
+          "read": "取得対象は30超の国での雇用・EOR運用能力と、それを使う企業顧客基盤。フリーランス市場に雇用代行を組み合わせることで、プラットフォームが人材紹介から国際雇用インフラへ広がる。日本企業の越境採用・海外人材活用でも、EORの内製化や価格・体験の一貫性が競争論点になる。",
+          "action": "日本企業の海外採用案件で、EORの利用国・費用・雇用責任・既存ベンダーとの置換可能性を比較する。",
+          "source": "Upwork Investor Relations／10-Q、2026-11-02",
+          "url": "https://investors.upwork.com/news-releases/news-release-details/upwork-reports-third-quarter-2026-financial-results"
+        },
+        {
+          "tabs": [
+            "policy",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 76,
+          "cat": "POLICY",
+          "title": "労働政策基本部会にAI導入後の負荷・処遇と学び直しの意見書",
+          "fact": "厚生労働省サイト掲載の12月4日付意見書で、情報産業労働組合連合会は、AIが定型業務を代替する一方で例外処理など難度の高い業務が人に集中し、労働強度が上がる可能性を指摘。負担変化に見合う賃金・手当・人員体制や、非正規雇用者・求職者・小規模事業所の学び直し支援、厚労省と経産省の連携を求めた。",
+          "read": "これは審議会に提出された労組側の意見であり、政府決定や新たな規制ではない。AI導入の成果を工数削減だけで測らず、残る業務の負荷や処遇、訓練機会まで検証する政策議論が続く可能性がある。",
+          "action": "AI導入案件の効果測定に、業務負荷・人員配置・賃金・再訓練の指標を加え、部会の今後の取りまとめを追う。",
+          "source": "厚生労働省掲載・情報産業労働組合連合会意見書、2026-12-04",
+          "url": "https://www.mhlw.go.jp/content/12602000/001776199.pdf"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "generated_at": "2026-12-10T18:08:22.105890+09:00",
       "items": [
