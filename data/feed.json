@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:17:28.517259+09:00",
+  "generated_at": "2026-12-16T00:12:43.451941+09:00",
   "model": "gpt-6-luna",
   "items": [
     {
@@ -9,43 +9,43 @@
       ],
       "tier": "IMPORTANT",
       "score": 78,
-      "cat": "MARKET",
-      "title": "オカモトヤ、wiwiwをグループ化—オフィス環境と人材・組織開発を統合",
-      "fact": "オカモトヤは12月14日、12月7日付の株式譲渡でwiwiwがグループ会社になったと発表。wiwiwの人材・組織開発の知見と、オカモトヤのオフィス環境づくりを組み合わせる。取引金額は発表に記載なし。([prtimes.jp](https://prtimes.jp/main/html/rd/p/000000060.000075876.html?utm_source=openai))",
-      "read": "人材定着・組織開発を、オフィス設計やICT環境と合わせて提案する隣接市場の動き。HRコンサルや職場DX事業者には、提携・サービス連携の余地がある。",
-      "action": "wiwiwの既存サービス、顧客業種、オカモトヤとの共同提案範囲を確認。自社の人材定着・組織開発サービスとの競合／協業を整理する。",
-      "source": "オカモトヤ発表（PR TIMES） ([prtimes.jp](https://prtimes.jp/main/html/rd/p/000000060.000075876.html?utm_source=openai))",
-      "url": "https://prtimes.jp/main/html/rd/p/000000060.000075876.html"
+      "cat": "市場・雇用指標",
+      "title": "米民間雇用の週次増加ペース、4週連続で鈍化",
+      "fact": "ADPが12月15日に公表した速報では、11月28日までの4週間における米民間雇用者数の週平均増加は1,250人。前週公表値の9,000人から低下し、4週連続で鈍化した。ADPは速報値であり、改定の可能性があるとしている。([mediacenter.adp.com](https://mediacenter.adp.com/ADP-National-Employment-Report-Preliminary-Estimate-for-November-28%2C-2026?asPDF=&utm_source=openai#page=1))",
+      "read": "米国の採用需要が年末にかけて弱含む兆候。ただし単一の速報系列であり、求人・派遣需要の変化と直結させず、次回改定と他の雇用指標を確認したい。",
+      "action": "米国案件の採用計画・派遣稼働を見直し、顧客別に求人充足率と受注見通しを点検する。",
+      "source": "ADP Media Center ([mediacenter.adp.com](https://mediacenter.adp.com/ADP-National-Employment-Report-Preliminary-Estimate-for-November-28%2C-2026?asPDF=&utm_source=openai#page=1))",
+      "url": "https://mediacenter.adp.com/ADP-National-Employment-Report-Preliminary-Estimate-for-November-28%2C-2026?asPDF="
     },
     {
       "tabs": [
         "market",
-        "ai"
+        "hr"
       ],
-      "tier": "MUST READ",
-      "score": 86,
-      "cat": "MARKET",
-      "title": "Factorial、KenjoとAgynを買収—前線人材向けHRとAIエージェント基盤を獲得",
-      "fact": "Factorialは12月10日、ドイツのHRソフト企業Kenjoの買収契約と、AIエージェント基盤を開発するAgynの買収を発表。Kenjoは物流・製造など現場人材を抱える約1,100社にサービスを提供し、Factorialはドイツ売上が約25%増える見込みと説明。Agyn創業者は新設AI Labを率いる。取引金額は非公表。([prnewswire.com](https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962441.html?utm_source=openai))",
-      "read": "HRスイートが、現場人材向け顧客基盤とエージェント実装技術を同時に取り込む動き。日本でも、勤怠・シフト・給与をまたぐ業務自動化を狙うHR SaaSの競争に影響し得る。",
-      "action": "日本のHR SaaS各社は、現場従業員向け機能とエージェントの権限・監査設計を競合比較に追加する。",
-      "source": "Factorial発表（PR Newswire） ([prnewswire.com](https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962441.html?utm_source=openai))",
-      "url": "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962441.html"
+      "tier": "IMPORTANT",
+      "score": 77,
+      "cat": "市場・人材需要",
+      "title": "日本の2027年1〜3月期雇用見通しは+8%",
+      "fact": "マンパワーグループの12月8日公表調査では、日本の季節調整後純雇用予測は+8%。前四半期比で1ポイント上昇、前年同期比では8ポイント低下した。東京・大阪・名古屋の企業等1,025社が回答した。([manpowergroup.jp](https://www.manpowergroup.jp/company/press/2026/20261208.html?utm_source=openai))",
+      "read": "短期見通しには小幅な改善がある一方、前年水準を下回る。採用需要は一様な回復というより、職種・業種・企業規模ごとの濃淡を前提に読むべきだ。",
+      "action": "顧客の2027年1〜3月期採用計画を職種別に確認し、増員案件と欠員補充案件を分けて営業優先度を設定する。",
+      "source": "マンパワーグループ ([manpowergroup.jp](https://www.manpowergroup.jp/company/press/2026/20261208.html?utm_source=openai))",
+      "url": "https://www.manpowergroup.jp/company/press/2026/20261208.html"
     },
     {
       "tabs": [
         "market",
-        "ai"
+        "hr"
       ],
-      "tier": "MUST READ",
-      "score": 88,
-      "cat": "MARKET",
-      "title": "Recruit、HR AIのBAKUTANを子会社化—採用から配置・登用までの機能を追加",
-      "fact": "Indeed Recruit Technologiesは12月1日、BAKUTANの全発行済株式取得を完了したと発表。BAKUTANは人事・ワークフォース領域のAIを開発し、採用・配置・登用・育成の業務支援を掲げる。取得金額は公表されていない。([bakutan.com](https://bakutan.com/news/we-are-joining-recruit-group?utm_source=openai))",
-      "read": "求人・求職者マッチングに強いRecruitグループが、企業内部の人材活用AIを加える構図。採用データと社内人材データの接続が進めば、HR SaaSや人材紹介の提案領域にも波及する可能性がある。",
-      "action": "BAKUTANの製品継続・統合方針と、Indeed／Recruitの既存顧客への展開状況を追う。",
-      "source": "BAKUTAN・Indeed Recruit Technologies発表 ([bakutan.com](https://bakutan.com/news/we-are-joining-recruit-group?utm_source=openai))",
-      "url": "https://bakutan.com/news/we-are-joining-recruit-group"
+      "tier": "IMPORTANT",
+      "score": 74,
+      "cat": "市場・人材需要",
+      "title": "米一時雇用サービス、11月は前月比1.13万人増",
+      "fact": "米労働統計局の11月雇用統計では、一時雇用サービスの雇用者数は季節調整済みで前月比1万1,300人増の251万100人。全非農業雇用者数は同月に6,000人減だった。([bls.gov](https://www.bls.gov/news.release/pdf/empsit.pdf?utm_source=openai#page=30))",
+      "read": "全体雇用が横ばい圏でも、派遣・一時雇用の動きは異なる可能性がある。日本の派遣市場を直接予測する数字ではないが、海外同業の需給比較に使える。",
+      "action": "米国の派遣稼働・受注データを総雇用統計と並べ、職種別の差を追う。",
+      "source": "米労働統計局（BLS） ([bls.gov](https://www.bls.gov/news.release/pdf/empsit.pdf?utm_source=openai#page=30))",
+      "url": "https://www.bls.gov/news.release/pdf/empsit.pdf"
     },
     {
       "tabs": [
@@ -53,14 +53,29 @@
         "hr"
       ],
       "tier": "MUST READ",
-      "score": 84,
-      "cat": "MARKET",
-      "title": "jinjer、HRクラウドを完全子会社化—ATS・採用BPOを人事労務スイートへ",
-      "fact": "HRクラウドは12月1日、jinjerが11月30日付で発行済み全株式を取得したと発表。対象にはATS「採用一括かんりくん」のほか、採用代行・AIスカウトのサービスが含まれる。取得金額は公表されていない。([hr-cloud.co.jp](https://hr-cloud.co.jp/archives/news/27549/?utm_source=openai))",
-      "read": "採用管理から入社後の人事労務まで、同一ベンダー内で接続する製品構成が拡大。ATS単体提供や採用BPO事業者は、データ連携・運用支援の差別化が重要になる。",
-      "action": "jinjerの既存顧客への統合提案、製品ブランド・契約・データ連携の扱いを確認する。",
-      "source": "HRクラウド公式発表 ([hr-cloud.co.jp](https://hr-cloud.co.jp/archives/news/27549/?utm_source=openai))",
-      "url": "https://hr-cloud.co.jp/archives/news/27549/"
+      "score": 91,
+      "cat": "M&A・HRTech",
+      "title": "リクルート系、HR AI企業BAKUTANを完全子会社化",
+      "fact": "BAKUTANは12月1日、インディードリクルートテクノロジーズが全発行済株式を取得し、リクルートホールディングスの連結子会社になったと発表。BAKUTAN OSは採用・配置・登用・育成の人事業務を支援し、同社はHRデータオントロジーを強みとしている。取得金額は発表されていない。([bakutan.com](https://bakutan.com/news/we-are-joining-recruit-group))",
+      "read": "買収対象の能力は社内人材データと配置・育成支援。リクルートの外部労働市場・採用接点と組み合わせ、採用から社内ワークフォース運用まで広げる狙いが示されている。",
+      "action": "採用データと入社後人事データの連携、ならびに人事判断の説明可能性を含む競合・提携地図を更新する。",
+      "source": "BAKUTAN発表 ([bakutan.com](https://bakutan.com/news/we-are-joining-recruit-group))",
+      "url": "https://bakutan.com/news/we-are-joining-recruit-group"
+    },
+    {
+      "tabs": [
+        "market",
+        "today"
+      ],
+      "tier": "MUST READ",
+      "score": 88,
+      "cat": "M&A・人材サービス",
+      "title": "Airswift、技術系人材大手NES Fircroftの買収に合意",
+      "fact": "Gemspring Capitalは12月2日、傘下のAirswiftがAEA InvestorsからNES Fircroftを買収する確定契約を締結したと発表。金額は非公表で、規制当局の承認が必要。NES Fircroftは80超の拠点と約2万6,000人の契約人材を持ち、エネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー等で派遣・紹介・マネージドサービス・グローバルモビリティを提供する。([gemspring.com](https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/?utm_source=openai))",
+      "read": "獲得対象は技術系人材供給網、契約人材基盤、顧客接点と国際拠点。両社の統合が進めば、専門領域と地域カバレッジを束ねた大規模プロジェクト人材供給で競争力を高める可能性がある。",
+      "action": "統合完了前の独立運営を前提に、技術者派遣・海外雇用・MSP/RPOの競合状況を案件単位で比較する。",
+      "source": "Gemspring Capital（発表元） ([gemspring.com](https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/?utm_source=openai))",
+      "url": "https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/"
     },
     {
       "tabs": [
@@ -68,132 +83,91 @@
         "ai"
       ],
       "tier": "IMPORTANT",
-      "score": 76,
-      "cat": "MARKET",
-      "title": "House of HR、HiringAgentsの採用AIエージェント技術をグループに導入",
-      "fact": "House of HRは12月2日、採用AI企業HiringAgentsの技術を自社エコシステムに取り込むと発表。対象技術は初期スクリーニングや面接日程調整など反復業務の支援。発表では取引金額や顧客移管の詳細は示されていない。([houseofhr.com](https://houseofhr.com/news/hiringagents-joins-house-of-hr/?utm_source=openai))",
-      "read": "人材サービス大手が外部向けAI商品を買うだけでなく、自社の採用業務へ実装する例。RPO/MSP事業者にとって、AI導入後の品質管理と候補者・顧客対応の設計が差別化要因になる。",
-      "action": "自社の採用工程を棚卸しし、AIで代替する反復業務と人が担う候補者・顧客対応を分けて設計する。",
-      "source": "House of HR公式発表 ([houseofhr.com](https://houseofhr.com/news/hiringagents-joins-house-of-hr/?utm_source=openai))",
+      "score": 81,
+      "cat": "M&A・AI採用",
+      "title": "House of HR、HiringAgentsの採用AI技術を取得",
+      "fact": "House of HRは12月2日、採用AIエージェントを開発するHiringAgentsの技術を自社のAI・イノベーション活動に取り込むと発表。両社は過去2年間協業しており、初期スクリーニングや面接調整などの反復業務を自動化する用途を挙げている。取引金額は公表されていない。([houseofhr.com](https://houseofhr.com/news/hiringagents-joins-house-of-hr/?utm_source=openai))",
+      "read": "人材会社が採用テックを外部調達し、反復業務を自社の採用オペレーションに組み込む事例。差別化はAI導入そのものより、候補者・顧客対応の品質や現場定着に移る可能性がある。",
+      "action": "候補者接点を損なわずに自動化できる業務と、人間の判断を残す業務を分けて自社プロセスを棚卸しする。",
+      "source": "House of HR ([houseofhr.com](https://houseofhr.com/news/hiringagents-joins-house-of-hr/?utm_source=openai))",
       "url": "https://houseofhr.com/news/hiringagents-joins-house-of-hr/"
     },
     {
       "tabs": [
-        "market"
+        "market",
+        "ai"
       ],
       "tier": "IMPORTANT",
-      "score": 74,
-      "cat": "MARKET",
-      "title": "北欧HRテックTalentech、Jobylonを買収—多国籍採用機能を補強",
-      "fact": "Talentechは12月4日、複数ブランド・国にまたがる採用プラットフォームJobylonの買収を発表。Jobylonは北欧企業向けに採用管理と分析を提供し、Talentechは北欧・ベネルクスの販売・サポート網を通じて展開を広げるとしている。金額は非公表。([talentech.com](https://talentech.com/press/talentech-acquires-jobylon/?utm_source=openai))",
-      "read": "地域HR SaaSが、エンタープライズ向け多国籍採用機能を買収で補完。日本企業の欧州採用や、海外ATSとの連携ニーズにも関係する。",
-      "action": "欧州拠点を持つ顧客向けに、国・ブランド横断の採用管理機能と既存ATSとの連携要件を確認する。",
-      "source": "Talentech公式発表 ([talentech.com](https://talentech.com/press/talentech-acquires-jobylon/?utm_source=openai))",
+      "score": 79,
+      "cat": "M&A・HRTech",
+      "title": "Talentech、採用プラットフォームJobylonを買収",
+      "fact": "Talentechは12月4日、複数ブランド・複数国での採用管理に対応するJobylonを買収したと発表。Jobylonは北欧企業顧客と採用分析機能を持ち、Talentechは既存の北欧・ベネルクス市場基盤を用いて企業向け事業を拡大する方針。JobylonのCEOはTalentechの最高売上責任者に就任する。([talentech.com](https://talentech.com/press/talentech-acquires-jobylon/?utm_source=openai))",
+      "read": "取得したのは多国籍採用の製品能力、企業顧客基盤、北欧発の経営人材。中堅・大企業向けHR SaaSの地域統合と、採用からオンボーディング・学習までの製品束ねが進む可能性がある。",
+      "action": "国内ATS/RPO事業者は、多拠点採用・CRM・分析機能を一体提供できるか、顧客の海外採用案件で検証する。",
+      "source": "Talentech ([talentech.com](https://talentech.com/press/talentech-acquires-jobylon/?utm_source=openai))",
       "url": "https://talentech.com/press/talentech-acquires-jobylon/"
     },
     {
       "tabs": [
-        "market"
-      ],
-      "tier": "IMPORTANT",
-      "score": 69,
-      "cat": "MARKET",
-      "title": "米PGI、Stillwater Human Capitalを買収—安全保障分野の採用・人材基盤を取得",
-      "fact": "米国の国家安全保障サービス企業Patriot Group International（PGI）は12月8日、政府契約支援と安全保障分野の人材獲得を行うStillwater Human Capitalの買収を発表。PGIは、セキュリティサービスとクリアランス保有人材の採用機能、顧客関係を広げると説明。金額は非公表。([finance.yahoo.com](https://finance.yahoo.com/small-business/articles/patriot-group-international-acquires-stillwater-130000387.html?utm_source=openai))",
-      "read": "専門資格・身元確認が必要な人材領域では、採用機能と政府顧客基盤を一体化する買収が続く。日本では防衛・重要インフラ関連の専門人材獲得市場に参考となる。",
-      "action": "高度な資格・審査が必要な採用で、顧客基盤と候補者ネットワークを同時に獲得するM&A事例として蓄積する。",
-      "source": "PGI発表（Business Wire配信） ([finance.yahoo.com](https://finance.yahoo.com/small-business/articles/patriot-group-international-acquires-stillwater-130000387.html?utm_source=openai))",
-      "url": "https://finance.yahoo.com/small-business/articles/patriot-group-international-acquires-stillwater-130000387.html"
-    },
-    {
-      "tabs": [
         "market",
+        "hr",
         "ai"
       ],
       "tier": "MUST READ",
-      "score": 83,
-      "cat": "MARKET",
-      "title": "Toptal、Staffing.comを開始—AI選定と雇用・給与管理を一体提供",
-      "fact": "Toptalは12月2日、AIによる人材探索・選考・マッチングと、採用後の雇用設定、オンボーディング、給与・勤怠管理を組み合わせたStaffing.comを発表。臨時雇用、直接雇用、複数拠点型などのモデルを掲げ、AIが候補者を絞り、人の専門家が資格・就業準備を確認するとしている。([toptal.com](https://www.toptal.com/press-center/toptal-launches-staffing?utm_source=openai))",
-      "read": "人材プラットフォームが、紹介・マッチングから雇用管理までを束ね、従来型派遣の顧客領域へ進出する動き。日本で同型を提供するには、職業紹介・派遣・雇用管理の制度設計が別途必要となる。",
-      "action": "派遣・紹介・EOR各社は、AI調達機能だけでなく給与・勤怠・オンサイト運用まで含めた競争範囲を点検する。",
-      "source": "Toptal公式発表 ([toptal.com](https://www.toptal.com/press-center/toptal-launches-staffing?utm_source=openai))",
-      "url": "https://www.toptal.com/press-center/toptal-launches-staffing"
-    },
-    {
-      "tabs": [
-        "market"
-      ],
-      "tier": "IMPORTANT",
-      "score": 77,
-      "cat": "MARKET",
-      "title": "ManpowerGroup調査：2027年Q1の世界採用見通しは31%、前期比で改善",
-      "fact": "ManpowerGroupが12月8日に公表した調査では、42カ国・地域の企業38,261社による2027年第1四半期の世界純雇用見通し（NEO）は季節調整後31%。前四半期比2ポイント、前年同期比7ポイント上昇。アジア太平洋地域は前期比4ポイント、前年比8ポイント改善した。([investor.manpowergroup.com](https://investor.manpowergroup.com/node/69306?utm_source=openai))",
-      "read": "企業調査ベースでは採用意欲が改善する一方、業種・地域ごとの差が大きい。日本企業の海外拠点やAPAC向け人員計画では、地域別の需給確認に使える先行指標。",
-      "action": "自社の採用計画と、調査対象国・業種の見通しを照合し、採用需要の集中分野を確認する。",
-      "source": "ManpowerGroup公式発表 ([investor.manpowergroup.com](https://investor.manpowergroup.com/node/69306?utm_source=openai))",
-      "url": "https://investor.manpowergroup.com/node/69306"
+      "score": 86,
+      "cat": "M&A・HRコンサル",
+      "title": "SHRM、DCI Consultingを買収し人材分析・雇用コンプライアンスを拡充",
+      "fact": "SHRMは12月1日、ワークフォース分析、雇用コンプライアンス、HRリスク管理を手掛けるDCI Consulting Groupの買収を発表。DCIの能力には報酬・賃金公平性分析、採用選考の妥当性検証、AIバイアス評価、雇用訴訟支援、関連テクノロジーが含まれる。金額は発表資料に記載されていない。([shrm.org](https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig?utm_source=openai))",
+      "read": "会員組織SHRMが専門コンサル人材・分析手法・コンプライアンス製品を取り込み、助言から実装・評価まで提供範囲を広げる構図。AI採用の監査・妥当性検証需要にも関わる。",
+      "action": "AI選考ツールの導入企業に対し、バイアス評価・妥当性検証・監査証跡を含む支援メニューの空白を確認する。",
+      "source": "SHRM ([shrm.org](https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig?utm_source=openai))",
+      "url": "https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig"
     },
     {
       "tabs": [
         "market",
+        "hr"
+      ],
+      "tier": "IMPORTANT",
+      "score": 80,
+      "cat": "M&A・HR BPO",
+      "title": "Consero Global、Cultura HRを取得しHR・採用・給与業務へ拡張",
+      "fact": "Consero Globalは12月8日、フラクショナルHR、採用、給与コンサルティングを提供するCultura HRの買収を発表。Cultura HRは中堅企業、PE傘下企業、非営利組織を支援し、コンプライアンス、採用、給与・福利厚生、研修、従業員対応を扱う。取引金額は発表資料に記載されていない。([newswire.com](https://www.newswire.com/newsroom/en/business-and-professional-services/consero-global-acquires-cultura-hr-expanding-back-office-services-into-1550377))",
+      "read": "買収対象のコンサル人材・業務ノウハウ・中堅顧客基盤を、ConseroのAI活用型Finance as a Serviceに加える動き。顧客窓口を束ねたバックオフィスBPOの拡張を示す。",
+      "action": "日本の中堅・PE投資先向けに、給与・採用・人事労務を横断するBPO提案の需要と競合を確認する。",
+      "source": "Consero発表（Newswire掲載） ([newswire.com](https://www.newswire.com/newsroom/en/business-and-professional-services/consero-global-acquires-cultura-hr-expanding-back-office-services-into-1550377))",
+      "url": "https://www.newswire.com/newsroom/en/business-and-professional-services/consero-global-acquires-cultura-hr-expanding-back-office-services-into-1550377"
+    },
+    {
+      "tabs": [
+        "market",
+        "hr"
+      ],
+      "tier": "IMPORTANT",
+      "score": 76,
+      "cat": "市場・人材需要",
+      "title": "ManpowerGroup調査：アジア太平洋・中東のQ1雇用見通しは+38%",
+      "fact": "ManpowerGroupの12月8日公表調査では、2027年1〜3月期のアジア太平洋・中東地域の季節調整後純雇用見通しは+38%で、調査対象地域中最高。日本は+8%で前四半期比1ポイント改善、前年同期比8ポイント低下だった。日本の回答は東京・大阪・名古屋の1,025社。([prnewswire.com](https://www.prnewswire.com/apac/news-releases/apme-employers-enter-2027-with-strong-hiring-plans-as-nearly-half-of-employers-plan-to-increase-headcount-in-q1-2027-manpowergroup-survey-finds-302957509.html?utm_source=openai))",
+      "read": "地域全体の採用意欲と日本の見通しには大きな差がある。海外人材サービス事業者にとって、国内一律の需要想定ではなく、国・職種別の供給計画が重要になる。",
+      "action": "日本・インド・ベトナム等の顧客案件を、拠点別・職種別の採用意欲と照合してクロスボーダー供給を設計する。",
+      "source": "ManpowerGroup／マンパワーグループ ([prnewswire.com](https://www.prnewswire.com/apac/news-releases/apme-employers-enter-2027-with-strong-hiring-plans-as-nearly-half-of-employers-plan-to-increase-headcount-in-q1-2027-manpowergroup-survey-finds-302957509.html?utm_source=openai))",
+      "url": "https://www.manpowergroup.jp/company/press/2026/20261208.html"
+    },
+    {
+      "tabs": [
+        "today",
         "hr",
-        "ai"
-      ],
-      "tier": "IMPORTANT",
-      "score": 72,
-      "cat": "MARKET",
-      "title": "Randstad、2027年の働き方予測を公表—柔軟人材をAIスキル不足対策の軸に",
-      "fact": "Randstad CEOは12月10日、2027年の働き方に関する予測を公表。記事では、AIスキル不足を埋める第一選択として柔軟な人材モデルを挙げる企業が63%、デジタル人材市場を通じて採用する企業が92%と紹介されている。これは同社の調査・分析に基づく会社発表で、独立統計ではない。([randstad.com](https://www.randstad.com/press/2026/workplace-predictions-2027/?utm_source=openai))",
-      "read": "正社員採用だけでなく、外部専門人材・契約人材・社内育成を組み合わせる提案が人材サービス各社に求められる。日本でもAI導入案件の人材調達を、雇用形態横断で設計する論点になる。",
-      "action": "顧客のAI導入計画に対し、採用・業務委託・派遣・リスキリングを組み合わせた人材調達案を準備する。",
-      "source": "Randstad公式発表 ([randstad.com](https://www.randstad.com/press/2026/workplace-predictions-2027/?utm_source=openai))",
-      "url": "https://www.randstad.com/press/2026/workplace-predictions-2027/"
-    },
-    {
-      "tabs": [
-        "market",
-        "ai"
-      ],
-      "tier": "WATCH",
-      "score": 62,
-      "cat": "MARKET",
-      "title": "医療画像人材のAI採用基盤radEmploy、200万ドルを調達",
-      "fact": "radEmployは12月8日、医療画像分野に特化した人材プラットフォームの拡大に向け、200万ドルの資金調達を発表。AIマッチング、資格情報に基づく候補者探索、採用支援を提供し、50,000人超の専門職ネットワークを形成したと同社は説明している。([globenewswire.com](https://www.globenewswire.com/news-release/2026/12/08/3417332/0/en/rademploy-raises-2-million-to-transform-medical-imaging-workforce.html?utm_source=openai))",
-      "read": "職種を絞った資格・候補者データ基盤に投資が集まる例。日本でも診療放射線技師など専門医療職の採用難に対し、職種特化型マッチングの事業機会を示す。",
-      "action": "医療・介護など資格職向けに、候補者データの鮮度、資格確認、紹介・派遣の収益モデルを比較する。",
-      "source": "radEmploy発表（GlobeNewswire） ([globenewswire.com](https://www.globenewswire.com/news-release/2026/12/08/3417332/0/en/rademploy-raises-2-million-to-transform-medical-imaging-workforce.html?utm_source=openai))",
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417332/0/en/rademploy-raises-2-million-to-transform-medical-imaging-workforce.html"
-    },
-    {
-      "tabs": [
-        "market",
-        "ai"
-      ],
-      "tier": "IMPORTANT",
-      "score": 73,
-      "cat": "MARKET",
-      "title": "DHL、米国倉庫職のAI一次面接を試行—高応募数の初期接点を拡張",
-      "fact": "CIOは12月11日、DHLが米国のフォークリフト運転手・倉庫作業員・ピッカー職でAIによる一次面接を試していると報道。人事テクノロジー責任者の説明として、1求人に約2,000人応募する例や、AIの選考提案に採用担当者が常に同意するわけではない点を伝えている。([cio.com](https://www.cio.com/article/4260144/%EC%95%BC%EA%B0%84-%EC%A0%84%ED%99%94-%EB%A9%B4%EC%A0%91%EB%B6%80%ED%84%B0-%EA%B8%89%EC%97%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B2%80%EC%A6%9D%EA%B9%8C%EC%A7%80-dhl%EC%9D%98-%EC%9D%B8%EC%82%AC-ai.html?utm_source=openai))",
-      "read": "大量採用でAI面接を使う際、候補者接点の拡大と、人による推薦結果の確認が併存する実例。日本の小売・物流・製造の採用代行でも、夜間対応と選考品質の検証が論点になる。",
-      "action": "導入検討時は、AIが候補者を落とす基準、異議申立て、担当者の再確認率、応募者体験をKPIに含める。",
-      "source": "CIO報道／関連報道 ([cio.com](https://www.cio.com/article/4260144/%EC%95%BC%EA%B0%84-%EC%A0%84%ED%99%94-%EB%A9%B4%EC%A0%91%EB%B6%80%ED%84%B0-%EA%B8%89%EC%97%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B2%80%EC%A6%9D%EA%B9%8C%EC%A7%80-dhl%EC%9D%98-%EC%9D%B8%EC%82%AC-ai.html?utm_source=openai))",
-      "url": "https://www.cio.com/article/4260144/%EC%95%BC%EA%B0%84-%EC%A0%84%ED%99%94-%EB%A9%B4%EC%A0%91%EB%B6%80%ED%84%B0-%EA%B8%89%EC%97%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B2%80%EC%A6%9D%EA%B9%8C%EC%A7%80-dhl%EC%9D%98-%EC%9D%B8%EC%82%AC-ai.html"
-    },
-    {
-      "tabs": [
-        "hr",
-        "market"
+        "policy"
       ],
       "tier": "IMPORTANT",
       "score": 75,
-      "cat": "HR",
-      "title": "日鉄物産、MyTalent Platformでタレントプール採用を開始",
-      "fact": "TalentXは12月10日、日鉄物産がAIネイティブ採用プラットフォーム「MyTalent Platform」を導入し、候補者・元社員との継続的な接点を活用するタレントプール採用を始めたと発表。導入効果や採用人数は発表に記載されていない。([talentx.co.jp](https://talentx.co.jp/news?utm_source=openai))",
-      "read": "紹介会社や求人広告に加え、企業が候補者との関係を自社CRMで継続する採用モデルの導入例。RPOはシステム運用だけでなく、候補者プールの形成・再接触設計まで担う余地がある。",
-      "action": "既存顧客に対し、休眠候補者・アルムナイの再接触を含む採用CRM運用支援を提案できるか検討する。",
-      "source": "TalentX公式発表 ([talentx.co.jp](https://talentx.co.jp/news?utm_source=openai))",
-      "url": "https://talentx.co.jp/news"
+      "cat": "労働政策",
+      "title": "厚労省審議会、労働時間制度の論点資料を公表",
+      "fact": "厚生労働省は12月15日開催の労働政策審議会・労働条件分科会資料を公表。議題資料は、裁量労働制、変形労働時間制、副業・兼業、テレワーク、フレックスタイム制に関する労働時間法制の課題を扱う。公表ページは会議資料の掲載であり、改正決定を示すものではない。([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_78044.html))",
+      "read": "勤務制度の見直し議論が続く段階。人材派遣・受託・コンサル各社は、制度変更が確定したと扱わず、審議の進展と顧客の就業規則・勤怠運用への影響を追う必要がある。",
+      "action": "審議資料を確認し、副業・兼業や柔軟な勤務制度を含む顧客向け労務情報の更新予定を設定する。",
+      "source": "厚生労働省 ([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_78044.html))",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78044.html"
     },
     {
       "tabs": [
@@ -201,29 +175,29 @@
         "hr"
       ],
       "tier": "WATCH",
-      "score": 61,
-      "cat": "AI",
-      "title": "DYM、採用AI「HRmax Agent」構想を公開—応募者対応・日程調整を自動化",
-      "fact": "DYMは11月30日、開発中の「HRmax Agent」構想を公表。応募者への連絡、希望条件のヒアリング、面接日程調整などをAIエージェントが担うデモを12月11日に人事担当者向けに実施すると発表した。商用提供や導入実績は発表時点で示されていない。([prtimes.jp](https://prtimes.jp/main/html/rd/p/000000569.000027235.html?utm_source=openai))",
-      "read": "国内人材事業者が、候補者対応から採用工程全体を担うエージェント構想を打ち出した段階。実装・販売実績が未公表のため、現時点では競合脅威より機能設計の観察対象。",
-      "action": "提供開始時期、ATS連携、候補者へのAI利用表示、誤案内時の責任分担を確認する。",
-      "source": "DYM公式発表（PR TIMES） ([prtimes.jp](https://prtimes.jp/main/html/rd/p/000000569.000027235.html?utm_source=openai))",
-      "url": "https://prtimes.jp/main/html/rd/p/000000569.000027235.html"
+      "score": 69,
+      "cat": "AI・労働設計",
+      "title": "労働政策審議会宛の意見書、AI導入後の業務負荷に懸念",
+      "fact": "情報産業労働組合連合会は12月4日付の労働政策基本部会宛意見書で、AIが定型業務を代替すると、例外対応など難度の高い仕事が人に集中し、労働強度が高まる場合があると指摘。これは同団体の意見であり、厚労省の決定・公式見解ではない。([mhlw.go.jp](https://www.mhlw.go.jp/content/12602000/001776199.pdf#page=1))",
+      "read": "AI導入の効果測定を処理件数・工数削減だけで行うと、残る人間業務の難度や負荷を見落とす可能性がある。コールセンター等の受託運営や要員設計に関係する論点。",
+      "action": "AI導入前後で例外処理率、難案件の対応時間、要員負荷、処遇・配置を測る指標を運用設計に加える。",
+      "source": "情報産業労働組合連合会の意見書（厚労省掲載） ([mhlw.go.jp](https://www.mhlw.go.jp/content/12602000/001776199.pdf#page=1))",
+      "url": "https://www.mhlw.go.jp/content/12602000/001776199.pdf"
     },
     {
       "tabs": [
         "policy",
-        "hr"
+        "ai"
       ],
       "tier": "IMPORTANT",
-      "score": 70,
-      "cat": "WILD CARD",
-      "title": "厚労省の労働政策基本部会に労組が意見書—AIで難しい業務が人に集中する懸念",
-      "fact": "情報産業労働組合連合会は12月4日、第43回労働政策基本部会に意見書を提出。AIが定型業務を代替する一方、例外対応や複雑な案件が人に集中し、労働強度が高まる可能性を指摘した。これは労組の意見であり、厚生労働省が決定した政策ではない。([mhlw.go.jp](https://www.mhlw.go.jp/content/12602000/001776199.pdf?utm_source=openai#page=1))",
-      "read": "業務自動化の効果を工数削減だけで測ると、残存業務の負荷増を見落とす可能性がある。HR BPO・コンタクトセンター・採用業務の再設計では、業務難度と処遇・要員計画を合わせて見る必要がある。",
-      "action": "AI導入案件の効果測定に、処理時間だけでなく例外業務の件数・負荷・人員配置も含める。",
-      "source": "厚生労働省掲載資料（労組提出意見書） ([mhlw.go.jp](https://www.mhlw.go.jp/content/12602000/001776199.pdf?utm_source=openai#page=1))",
-      "url": "https://www.mhlw.go.jp/content/12602000/001776199.pdf"
+      "score": 82,
+      "cat": "AI・雇用政策",
+      "title": "コロラド州の自動意思決定技術法、雇用判断を対象に2027年1月施行へ",
+      "fact": "コロラド州法SB26-189は、雇用へのアクセス・適格性・報酬に関わる判断を「重大な意思決定」に含める。州議会の法案概要は、対象技術の開発者・導入者に関する文書化、記録保持、通知・データ関連の要件を定め、主要条項の施行日を2027年1月1日としている。([leg.colorado.gov](https://www.leg.colorado.gov/bills/sb26-189?utm_source=openai))",
+      "read": "米国で採用・雇用判断に使う自動化ツールの調達・運用統制に影響し得る。日本企業でも、コロラド州在住者を対象とする採用や現地雇用があれば適用関係の確認が必要だ。",
+      "action": "対象地域、利用ツール、ベンダー文書、記録保持、候補者への説明手順を棚卸しし、現地法務と要件を確認する。",
+      "source": "コロラド州議会 ([leg.colorado.gov](https://www.leg.colorado.gov/bills/sb26-189?utm_source=openai))",
+      "url": "https://www.leg.colorado.gov/bills/sb26-189"
     }
   ]
 }
