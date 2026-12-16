@@ -1,6 +1,209 @@
 {
   "days": [
     {
+      "date": "2026-12-16",
+      "generated_at": "2026-12-16T00:12:43.451941+09:00",
+      "items": [
+        {
+          "tabs": [
+            "today",
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "市場・雇用指標",
+          "title": "米民間雇用の週次増加ペース、4週連続で鈍化",
+          "fact": "ADPが12月15日に公表した速報では、11月28日までの4週間における米民間雇用者数の週平均増加は1,250人。前週公表値の9,000人から低下し、4週連続で鈍化した。ADPは速報値であり、改定の可能性があるとしている。([mediacenter.adp.com](https://mediacenter.adp.com/ADP-National-Employment-Report-Preliminary-Estimate-for-November-28%2C-2026?asPDF=&utm_source=openai#page=1))",
+          "read": "米国の採用需要が年末にかけて弱含む兆候。ただし単一の速報系列であり、求人・派遣需要の変化と直結させず、次回改定と他の雇用指標を確認したい。",
+          "action": "米国案件の採用計画・派遣稼働を見直し、顧客別に求人充足率と受注見通しを点検する。",
+          "source": "ADP Media Center ([mediacenter.adp.com](https://mediacenter.adp.com/ADP-National-Employment-Report-Preliminary-Estimate-for-November-28%2C-2026?asPDF=&utm_source=openai#page=1))",
+          "url": "https://mediacenter.adp.com/ADP-National-Employment-Report-Preliminary-Estimate-for-November-28%2C-2026?asPDF="
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 77,
+          "cat": "市場・人材需要",
+          "title": "日本の2027年1〜3月期雇用見通しは+8%",
+          "fact": "マンパワーグループの12月8日公表調査では、日本の季節調整後純雇用予測は+8%。前四半期比で1ポイント上昇、前年同期比では8ポイント低下した。東京・大阪・名古屋の企業等1,025社が回答した。([manpowergroup.jp](https://www.manpowergroup.jp/company/press/2026/20261208.html?utm_source=openai))",
+          "read": "短期見通しには小幅な改善がある一方、前年水準を下回る。採用需要は一様な回復というより、職種・業種・企業規模ごとの濃淡を前提に読むべきだ。",
+          "action": "顧客の2027年1〜3月期採用計画を職種別に確認し、増員案件と欠員補充案件を分けて営業優先度を設定する。",
+          "source": "マンパワーグループ ([manpowergroup.jp](https://www.manpowergroup.jp/company/press/2026/20261208.html?utm_source=openai))",
+          "url": "https://www.manpowergroup.jp/company/press/2026/20261208.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 74,
+          "cat": "市場・人材需要",
+          "title": "米一時雇用サービス、11月は前月比1.13万人増",
+          "fact": "米労働統計局の11月雇用統計では、一時雇用サービスの雇用者数は季節調整済みで前月比1万1,300人増の251万100人。全非農業雇用者数は同月に6,000人減だった。([bls.gov](https://www.bls.gov/news.release/pdf/empsit.pdf?utm_source=openai#page=30))",
+          "read": "全体雇用が横ばい圏でも、派遣・一時雇用の動きは異なる可能性がある。日本の派遣市場を直接予測する数字ではないが、海外同業の需給比較に使える。",
+          "action": "米国の派遣稼働・受注データを総雇用統計と並べ、職種別の差を追う。",
+          "source": "米労働統計局（BLS） ([bls.gov](https://www.bls.gov/news.release/pdf/empsit.pdf?utm_source=openai#page=30))",
+          "url": "https://www.bls.gov/news.release/pdf/empsit.pdf"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 91,
+          "cat": "M&A・HRTech",
+          "title": "リクルート系、HR AI企業BAKUTANを完全子会社化",
+          "fact": "BAKUTANは12月1日、インディードリクルートテクノロジーズが全発行済株式を取得し、リクルートホールディングスの連結子会社になったと発表。BAKUTAN OSは採用・配置・登用・育成の人事業務を支援し、同社はHRデータオントロジーを強みとしている。取得金額は発表されていない。([bakutan.com](https://bakutan.com/news/we-are-joining-recruit-group))",
+          "read": "買収対象の能力は社内人材データと配置・育成支援。リクルートの外部労働市場・採用接点と組み合わせ、採用から社内ワークフォース運用まで広げる狙いが示されている。",
+          "action": "採用データと入社後人事データの連携、ならびに人事判断の説明可能性を含む競合・提携地図を更新する。",
+          "source": "BAKUTAN発表 ([bakutan.com](https://bakutan.com/news/we-are-joining-recruit-group))",
+          "url": "https://bakutan.com/news/we-are-joining-recruit-group"
+        },
+        {
+          "tabs": [
+            "market",
+            "today"
+          ],
+          "tier": "MUST READ",
+          "score": 88,
+          "cat": "M&A・人材サービス",
+          "title": "Airswift、技術系人材大手NES Fircroftの買収に合意",
+          "fact": "Gemspring Capitalは12月2日、傘下のAirswiftがAEA InvestorsからNES Fircroftを買収する確定契約を締結したと発表。金額は非公表で、規制当局の承認が必要。NES Fircroftは80超の拠点と約2万6,000人の契約人材を持ち、エネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー等で派遣・紹介・マネージドサービス・グローバルモビリティを提供する。([gemspring.com](https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/?utm_source=openai))",
+          "read": "獲得対象は技術系人材供給網、契約人材基盤、顧客接点と国際拠点。両社の統合が進めば、専門領域と地域カバレッジを束ねた大規模プロジェクト人材供給で競争力を高める可能性がある。",
+          "action": "統合完了前の独立運営を前提に、技術者派遣・海外雇用・MSP/RPOの競合状況を案件単位で比較する。",
+          "source": "Gemspring Capital（発表元） ([gemspring.com](https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/?utm_source=openai))",
+          "url": "https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 81,
+          "cat": "M&A・AI採用",
+          "title": "House of HR、HiringAgentsの採用AI技術を取得",
+          "fact": "House of HRは12月2日、採用AIエージェントを開発するHiringAgentsの技術を自社のAI・イノベーション活動に取り込むと発表。両社は過去2年間協業しており、初期スクリーニングや面接調整などの反復業務を自動化する用途を挙げている。取引金額は公表されていない。([houseofhr.com](https://houseofhr.com/news/hiringagents-joins-house-of-hr/?utm_source=openai))",
+          "read": "人材会社が採用テックを外部調達し、反復業務を自社の採用オペレーションに組み込む事例。差別化はAI導入そのものより、候補者・顧客対応の品質や現場定着に移る可能性がある。",
+          "action": "候補者接点を損なわずに自動化できる業務と、人間の判断を残す業務を分けて自社プロセスを棚卸しする。",
+          "source": "House of HR ([houseofhr.com](https://houseofhr.com/news/hiringagents-joins-house-of-hr/?utm_source=openai))",
+          "url": "https://houseofhr.com/news/hiringagents-joins-house-of-hr/"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 79,
+          "cat": "M&A・HRTech",
+          "title": "Talentech、採用プラットフォームJobylonを買収",
+          "fact": "Talentechは12月4日、複数ブランド・複数国での採用管理に対応するJobylonを買収したと発表。Jobylonは北欧企業顧客と採用分析機能を持ち、Talentechは既存の北欧・ベネルクス市場基盤を用いて企業向け事業を拡大する方針。JobylonのCEOはTalentechの最高売上責任者に就任する。([talentech.com](https://talentech.com/press/talentech-acquires-jobylon/?utm_source=openai))",
+          "read": "取得したのは多国籍採用の製品能力、企業顧客基盤、北欧発の経営人材。中堅・大企業向けHR SaaSの地域統合と、採用からオンボーディング・学習までの製品束ねが進む可能性がある。",
+          "action": "国内ATS/RPO事業者は、多拠点採用・CRM・分析機能を一体提供できるか、顧客の海外採用案件で検証する。",
+          "source": "Talentech ([talentech.com](https://talentech.com/press/talentech-acquires-jobylon/?utm_source=openai))",
+          "url": "https://talentech.com/press/talentech-acquires-jobylon/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "MUST READ",
+          "score": 86,
+          "cat": "M&A・HRコンサル",
+          "title": "SHRM、DCI Consultingを買収し人材分析・雇用コンプライアンスを拡充",
+          "fact": "SHRMは12月1日、ワークフォース分析、雇用コンプライアンス、HRリスク管理を手掛けるDCI Consulting Groupの買収を発表。DCIの能力には報酬・賃金公平性分析、採用選考の妥当性検証、AIバイアス評価、雇用訴訟支援、関連テクノロジーが含まれる。金額は発表資料に記載されていない。([shrm.org](https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig?utm_source=openai))",
+          "read": "会員組織SHRMが専門コンサル人材・分析手法・コンプライアンス製品を取り込み、助言から実装・評価まで提供範囲を広げる構図。AI採用の監査・妥当性検証需要にも関わる。",
+          "action": "AI選考ツールの導入企業に対し、バイアス評価・妥当性検証・監査証跡を含む支援メニューの空白を確認する。",
+          "source": "SHRM ([shrm.org](https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig?utm_source=openai))",
+          "url": "https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 80,
+          "cat": "M&A・HR BPO",
+          "title": "Consero Global、Cultura HRを取得しHR・採用・給与業務へ拡張",
+          "fact": "Consero Globalは12月8日、フラクショナルHR、採用、給与コンサルティングを提供するCultura HRの買収を発表。Cultura HRは中堅企業、PE傘下企業、非営利組織を支援し、コンプライアンス、採用、給与・福利厚生、研修、従業員対応を扱う。取引金額は発表資料に記載されていない。([newswire.com](https://www.newswire.com/newsroom/en/business-and-professional-services/consero-global-acquires-cultura-hr-expanding-back-office-services-into-1550377))",
+          "read": "買収対象のコンサル人材・業務ノウハウ・中堅顧客基盤を、ConseroのAI活用型Finance as a Serviceに加える動き。顧客窓口を束ねたバックオフィスBPOの拡張を示す。",
+          "action": "日本の中堅・PE投資先向けに、給与・採用・人事労務を横断するBPO提案の需要と競合を確認する。",
+          "source": "Consero発表（Newswire掲載） ([newswire.com](https://www.newswire.com/newsroom/en/business-and-professional-services/consero-global-acquires-cultura-hr-expanding-back-office-services-into-1550377))",
+          "url": "https://www.newswire.com/newsroom/en/business-and-professional-services/consero-global-acquires-cultura-hr-expanding-back-office-services-into-1550377"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 76,
+          "cat": "市場・人材需要",
+          "title": "ManpowerGroup調査：アジア太平洋・中東のQ1雇用見通しは+38%",
+          "fact": "ManpowerGroupの12月8日公表調査では、2027年1〜3月期のアジア太平洋・中東地域の季節調整後純雇用見通しは+38%で、調査対象地域中最高。日本は+8%で前四半期比1ポイント改善、前年同期比8ポイント低下だった。日本の回答は東京・大阪・名古屋の1,025社。([prnewswire.com](https://www.prnewswire.com/apac/news-releases/apme-employers-enter-2027-with-strong-hiring-plans-as-nearly-half-of-employers-plan-to-increase-headcount-in-q1-2027-manpowergroup-survey-finds-302957509.html?utm_source=openai))",
+          "read": "地域全体の採用意欲と日本の見通しには大きな差がある。海外人材サービス事業者にとって、国内一律の需要想定ではなく、国・職種別の供給計画が重要になる。",
+          "action": "日本・インド・ベトナム等の顧客案件を、拠点別・職種別の採用意欲と照合してクロスボーダー供給を設計する。",
+          "source": "ManpowerGroup／マンパワーグループ ([prnewswire.com](https://www.prnewswire.com/apac/news-releases/apme-employers-enter-2027-with-strong-hiring-plans-as-nearly-half-of-employers-plan-to-increase-headcount-in-q1-2027-manpowergroup-survey-finds-302957509.html?utm_source=openai))",
+          "url": "https://www.manpowergroup.jp/company/press/2026/20261208.html"
+        },
+        {
+          "tabs": [
+            "today",
+            "hr",
+            "policy"
+          ],
+          "tier": "IMPORTANT",
+          "score": 75,
+          "cat": "労働政策",
+          "title": "厚労省審議会、労働時間制度の論点資料を公表",
+          "fact": "厚生労働省は12月15日開催の労働政策審議会・労働条件分科会資料を公表。議題資料は、裁量労働制、変形労働時間制、副業・兼業、テレワーク、フレックスタイム制に関する労働時間法制の課題を扱う。公表ページは会議資料の掲載であり、改正決定を示すものではない。([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_78044.html))",
+          "read": "勤務制度の見直し議論が続く段階。人材派遣・受託・コンサル各社は、制度変更が確定したと扱わず、審議の進展と顧客の就業規則・勤怠運用への影響を追う必要がある。",
+          "action": "審議資料を確認し、副業・兼業や柔軟な勤務制度を含む顧客向け労務情報の更新予定を設定する。",
+          "source": "厚生労働省 ([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_78044.html))",
+          "url": "https://www.mhlw.go.jp/stf/newpage_78044.html"
+        },
+        {
+          "tabs": [
+            "ai",
+            "hr"
+          ],
+          "tier": "WATCH",
+          "score": 69,
+          "cat": "AI・労働設計",
+          "title": "労働政策審議会宛の意見書、AI導入後の業務負荷に懸念",
+          "fact": "情報産業労働組合連合会は12月4日付の労働政策基本部会宛意見書で、AIが定型業務を代替すると、例外対応など難度の高い仕事が人に集中し、労働強度が高まる場合があると指摘。これは同団体の意見であり、厚労省の決定・公式見解ではない。([mhlw.go.jp](https://www.mhlw.go.jp/content/12602000/001776199.pdf#page=1))",
+          "read": "AI導入の効果測定を処理件数・工数削減だけで行うと、残る人間業務の難度や負荷を見落とす可能性がある。コールセンター等の受託運営や要員設計に関係する論点。",
+          "action": "AI導入前後で例外処理率、難案件の対応時間、要員負荷、処遇・配置を測る指標を運用設計に加える。",
+          "source": "情報産業労働組合連合会の意見書（厚労省掲載） ([mhlw.go.jp](https://www.mhlw.go.jp/content/12602000/001776199.pdf#page=1))",
+          "url": "https://www.mhlw.go.jp/content/12602000/001776199.pdf"
+        },
+        {
+          "tabs": [
+            "policy",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 82,
+          "cat": "AI・雇用政策",
+          "title": "コロラド州の自動意思決定技術法、雇用判断を対象に2027年1月施行へ",
+          "fact": "コロラド州法SB26-189は、雇用へのアクセス・適格性・報酬に関わる判断を「重大な意思決定」に含める。州議会の法案概要は、対象技術の開発者・導入者に関する文書化、記録保持、通知・データ関連の要件を定め、主要条項の施行日を2027年1月1日としている。([leg.colorado.gov](https://www.leg.colorado.gov/bills/sb26-189?utm_source=openai))",
+          "read": "米国で採用・雇用判断に使う自動化ツールの調達・運用統制に影響し得る。日本企業でも、コロラド州在住者を対象とする採用や現地雇用があれば適用関係の確認が必要だ。",
+          "action": "対象地域、利用ツール、ベンダー文書、記録保持、候補者への説明手順を棚卸しし、現地法務と要件を確認する。",
+          "source": "コロラド州議会 ([leg.colorado.gov](https://www.leg.colorado.gov/bills/sb26-189?utm_source=openai))",
+          "url": "https://www.leg.colorado.gov/bills/sb26-189"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "generated_at": "2026-12-14T18:17:28.517259+09:00",
       "items": [
