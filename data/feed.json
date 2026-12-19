@@ -1,52 +1,145 @@
 {
-  "generated_at": "2026-12-18T09:01:23.026122+09:00",
+  "generated_at": "2026-12-19T09:01:16.355948+09:00",
   "model": "gpt-6-luna",
   "items": [
     {
       "tabs": [
         "today",
         "market",
-        "ai"
-      ],
-      "tier": "IMPORTANT",
-      "score": 79,
-      "cat": "MARKET",
-      "title": "インドKello、AI採用検索で371万ドルのシード調達",
-      "fact": "Kelloは12月16日、Peak XV主導で371万ドルを調達したと発表。資金は海外展開、候補者検索技術の開発、採用に充てる。候補者データベースは8億3,600万人超と同社は説明している。",
-      "read": "職歴や職種名だけでなく、公開された仕事の実績を候補者検索に使うモデル。日本の採用企業・人材会社にとっては、候補者データの出所、利用許諾、検索精度の検証が導入判断の要点になる。",
-      "action": "国内での利用可能性、データ収集・利用条件、ATS連携、実績の検証状況を確認する。",
-      "source": "Kello（企業情報）／Economic Times報道",
-      "url": "https://kello.ai/about"
-    },
-    {
-      "tabs": [
-        "market",
         "hr"
       ],
-      "tier": "IMPORTANT",
-      "score": 77,
+      "tier": "MUST READ",
+      "score": 91,
       "cat": "MARKET",
-      "title": "米国派遣稼働時間、12月5日終了週に前年比14%増",
-      "fact": "SIA・Bullhornの指標では、米国の派遣稼働時間は12月5日終了週に前年比14%増、前週比14.2%増。職種別では工業系が前年比20%増、ITが6%増、事務・ clericalが7%減だった。",
-      "read": "全体の回復に加え、製造・物流・データセンター関連の工業系需要が強い。日本企業の海外採用・派遣事業では、米国の需要回復を一律に捉えず、職種別の濃淡を見たい。",
-      "action": "米国事業の受注・稼働・粗利を工業系、IT、事務系に分けて確認し、年末季節性と基調変化を区別する。",
-      "source": "Bullhorn／SIA",
-      "url": "https://www.bullhorn.com/insights/staffing-industry-indicator/"
+      "title": "kubell、女性向け人材紹介・RPOのmogを完全子会社化へ",
+      "fact": "kubellは12月18日、mogの全株式を取得し、2027年1月1日付で完全子会社化する方針を発表。mogは「mog career」、HR事業者向けカスタマーサクセス、RPO、研修を展開し、2026年11月末時点で約3.7万人の登録会員を持つ。取得額は非公表。([s3.ap-northeast-1.amazonaws.com](https://s3.ap-northeast-1.amazonaws.com/finance-public-docs.logmi.jp/9dk2d9p9s2f68hx7rz2e5ezs21i2?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIBN24GVZUAK2WOFA%2F20261218%2Fap-northeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261218T085809Z&X-Amz-Expires=300&X-Amz-Signature=c6c9af106cf24cc777ad2c1667460acc7963d1fbb8c2d7237a20984a576ddb8a&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B+filename%3D%2220261217598777_pdf_general.pdf%22%3B+filename%2A%3DUTF-8%27%2720261217598777_pdf_general.pdf&response-content-type=application%2Fpdf&utm_source=openai#page=1))",
+      "read": "採用代行の実行人材・ノウハウに、子育て世代女性を中心とする候補者基盤を組み合わせる取引。kubellの中小企業顧客接点を使った採用支援の拡張が狙いと読める。",
+      "action": "統合後のRPO提供能力、Chatwork顧客へのクロスセル、登録会員の就業・紹介実績を追跡。",
+      "source": "kubell適時開示（原開示・転載）",
+      "url": "https://japanir.jp/en/company/company-4448/ir/4448-20261218-03_wp_m_and_a_alliance/"
     },
     {
       "tabs": [
+        "today",
         "market",
         "hr"
       ],
       "tier": "IMPORTANT",
       "score": 76,
       "cat": "MARKET",
-      "title": "Dutch Staffing Group、造船・ヨット建造に強いRispensを買収",
-      "fact": "Dutch Staffing Groupは12月、オランダの技術系人材派遣・紹介会社Rispens Vakpersoneelを買収した。Rispensは家具職人、機械工、CAD設計者などを造船・ヨット建造・内装分野に紹介し、約5,000人の技術者ネットワークを持つ。価格は非公表で、社名・チーム・拠点は維持する。",
-      "read": "買収で得たものは技術職人材のネットワーク、造船・ヨット建造の顧客関係と専門知識。規制対応・バックオフィス効率化を背景に、地域特化型派遣会社の集約が進む可能性がある。",
-      "action": "専門領域の人材データ、顧客継続率、資格・技能情報を含む買収後の統合計画を確認する。",
-      "source": "FlexNieuws／Dutch Staffing Group",
-      "url": "https://www.flexnieuws.nl/2026/12/dutch-staffing-group-neemt-technisch-uitzendbureau-rispens-over/"
+      "title": "カンリー、HRの2事業を譲渡し店舗集客×AIへ集中",
+      "fact": "カンリーは12月17日、HR領域の「カンリーワーク」と「カンリーAIスカウト」の譲渡を公表。カンリーワークはMatchbox Technologiesへ2026年6月1日付で事業譲渡済み、AIスカウトは譲渡先非公表の事業会社へ2025年12月1日付で資産譲渡済み。([biz.can-ly.com](https://biz.can-ly.com/news/hr-business-transfer?utm_source=openai))",
+      "read": "発表日は直近だが、譲渡実行日は過去。店舗採用領域で、事業会社による選択と集中と、スポットワーク運営基盤へのサービス集約が表面化した。",
+      "action": "譲受先での顧客・サービス移行状況と、カンリーのAI店舗集客事業への投資集中を確認。",
+      "source": "カンリー公式発表／Matchbox Technologies",
+      "url": "https://biz.can-ly.com/news/hr-business-transfer"
+    },
+    {
+      "tabs": [
+        "market",
+        "hr"
+      ],
+      "tier": "IMPORTANT",
+      "score": 72,
+      "cat": "MARKET",
+      "title": "リクルート、Study Sapuriなど教育事業を2027年4月に譲渡予定",
+      "fact": "リクルートHDは11月18日、Study Sapuriを含む学習支援・高等教育進路選択支援事業を、OQCI Fund傘下のOQI02 Corporationへ譲渡する契約を発表。事業承継後、2027年4月1日ごろの株式譲渡を予定し、サービスは継続提供する方針。([recruit-holdings.com](https://recruit-holdings.com/en/newsroom/20261118_0001/?utm_source=openai))",
+      "read": "人材・進路情報と学習サービスの接続を保ちながら、教育事業を専業運営体制へ移す案件。日本の人材企業にとって、教育・リスキリング資産を保有し続けるか、専門運営者と組むかの判断材料となる。",
+      "action": "移管後のサービス継続、学校・学習者との顧客接点、キャリア支援との連携範囲を確認。",
+      "source": "Recruit Holdings公式IR",
+      "url": "https://recruit-holdings.com/en/newsroom/20261118_0001/"
+    },
+    {
+      "tabs": [
+        "market",
+        "today"
+      ],
+      "tier": "IMPORTANT",
+      "score": 75,
+      "cat": "MARKET",
+      "title": "世界の人材派遣求人投稿はQ3に5%増、アジアは34%増—WEC",
+      "fact": "World Employment ConfederationのQ4 2026分析では、派遣会社のオンライン求人投稿は2026年Q3に世界全体で前年比5%増。地域別ではアジア34%増、欧州10%増、北米16%減。派遣就業時間は日本で0.5%増、米国で5.2%増だった。([wecglobal.org](https://wecglobal.org/publication-post/labour-market-intelligence-insights-q4-2026/?utm_source=openai))",
+      "read": "求人投稿と実際の就業時間で地域差がある。アジアの投稿増は需要先行の可能性を示す一方、日本の就業時間は小幅増にとどまるため、投稿増をそのまま成長とみなさない方がよい。",
+      "action": "日本は投稿・求人充足・就業時間を分けて追い、職種別に需要回復の有無を検証。",
+      "source": "World Employment Confederation（WEC）",
+      "url": "https://wecglobal.org/publication-post/labour-market-intelligence-insights-q4-2026/"
+    },
+    {
+      "tabs": [
+        "market",
+        "hr"
+      ],
+      "tier": "IMPORTANT",
+      "score": 68,
+      "cat": "MARKET",
+      "title": "doda登録者データで正社員の平均年収455万円、前年比26万円増",
+      "fact": "dodaは12月14日、2025年9月～2026年8月に登録した20～65歳の正社員約70万人を集計した「平均年収ランキング2026」を公表。平均年収は455万円で前年比26万円増、2017年以降最高額とした。([prtimes.jp](https://prtimes.jp/main/html/rd/p/000001139.000022215.html?utm_source=openai))",
+      "read": "全国の全労働者を対象にした統計ではなく、doda登録者の集計。採用競争力や賃金レンジの参考値として使う場合も、職種・年齢・地域の構成差に留意が必要。",
+      "action": "自社の採用職種・地域別レンジと照合し、登録者全体平均との単純比較は避ける。",
+      "source": "パーソルキャリア／doda",
+      "url": "https://prtimes.jp/main/html/rd/p/000001139.000022215.html"
+    },
+    {
+      "tabs": [
+        "market",
+        "hr",
+        "today"
+      ],
+      "tier": "IMPORTANT",
+      "score": 71,
+      "cat": "MARKET",
+      "title": "パーソルテンプスタッフ、iPSポータルと細胞製造人材の育成・就業支援",
+      "fact": "パーソルテンプスタッフとiPSポータルは12月15日、再生・細胞医療、遺伝子治療分野の細胞製造人材の育成・就業支援を開始。約8週間の専門研修で細胞培養や無菌管理を学び、修了後はメーカーやCDMOなどでの就業につなげる。([prtimes.jp](https://prtimes.jp/main/html/rd/p/000000540.000071141.html?utm_source=openai))",
+      "read": "人材派遣・紹介が専門研修から就業接続まで担う、成長分野向けの供給モデル。医療・製造などの専門人材不足に対する、業界別の育成一体型支援の事例となる。",
+      "action": "研修修了率、就業率、定着率、受入企業数を確認し、他の高度製造・医療領域への横展開可能性を評価。",
+      "source": "パーソルテンプスタッフ／iPSポータル",
+      "url": "https://prtimes.jp/main/html/rd/p/000000540.000071141.html"
+    },
+    {
+      "tabs": [
+        "market",
+        "hr"
+      ],
+      "tier": "IMPORTANT",
+      "score": 66,
+      "cat": "MARKET",
+      "title": "Dutch Staffing Group、技術職派遣のRispensを買収し造船・内装分野へ",
+      "fact": "Dutch Staffing Groupは12月14日、オランダのRispens Vakpersoneel全株式を取得したと発表。Rispensは造船・ヨット建造・内装・木工向けに技術者を紹介・派遣し、約5,000人の技術人材ネットワークを持つ。買収後も既存名称・チーム・拠点を維持する。([dutchstaffinggroup.nl](https://www.dutchstaffinggroup.nl/en/news/acquisition-rispens-vakpersoneel?utm_source=openai))",
+      "read": "買収により、専門人材ネットワーク、既存顧客関係、造船・内装分野の採用能力を獲得。日本でも専門職の人材プールと地域顧客を束ねる小規模ロールアップの参考になる。",
+      "action": "買収後の人材登録維持、既存顧客の継続率、共通バックオフィスによる効率化を追う。",
+      "source": "Dutch Staffing Group公式発表",
+      "url": "https://www.dutchstaffinggroup.nl/en/news/acquisition-rispens-vakpersoneel"
+    },
+    {
+      "tabs": [
+        "market",
+        "hr"
+      ],
+      "tier": "WATCH",
+      "score": 59,
+      "cat": "MARKET",
+      "title": "米Masis Staffing、オハイオ州のArea Tempsを買収",
+      "fact": "Masis Staffing Solutionsは12月10日、1987年創業のArea Tempsを買収したと発表。対象会社はクリーブランド周辺でライトインダストリアル、技能職、事務・専門職の人材サービスを展開し、地域の顧客基盤を持つ。([masisstaffing.com](https://masisstaffing.com/masis-staffing-solutions-acquires-area-temps/?utm_source=openai))",
+      "read": "大手全国網と地域密着型派遣会社の組み合わせ。日本でも地域顧客・採用網を持つ企業の承継や、拠点拡大型M&Aの比較対象になる。",
+      "action": "買収後の地域ブランド維持、顧客離反、全国ネットワークとの相互送客を確認。",
+      "source": "Masis Staffing Solutions公式発表",
+      "url": "https://masisstaffing.com/masis-staffing-solutions-acquires-area-temps/"
+    },
+    {
+      "tabs": [
+        "market",
+        "ai",
+        "hr"
+      ],
+      "tier": "IMPORTANT",
+      "score": 74,
+      "cat": "MARKET",
+      "title": "House of HR、HiringAgentsの採用AIエージェント技術を導入",
+      "fact": "House of HRは12月2日、HiringAgentsの採用AIエージェント技術を自社のイノベーション活動に取り込むと発表。両社は約2年間協業しており、同技術は反復的な採用業務の自動化を目指す。発表は技術導入を示すもので、会社全体の買収とは明記していない。([houseofhr.com](https://houseofhr.com/news/hiringagents-joins-house-of-hr/?utm_source=openai))",
+      "read": "欧州人材サービス大手が、候補者との関係構築を残しながら初期選考などの反復業務をAI化する動き。日本の人材会社でも、複数ブランドへの共通技術展開が競争力を左右しうる。",
+      "action": "導入対象業務、各ブランドへの展開速度、採用品質・候補者体験への影響を追跡。",
+      "source": "House of HR公式発表",
+      "url": "https://houseofhr.com/news/hiringagents-joins-house-of-hr/"
     },
     {
       "tabs": [
@@ -57,12 +150,12 @@
       "tier": "IMPORTANT",
       "score": 75,
       "cat": "MARKET",
-      "title": "House of HR、HiringAgentsの採用AIエージェント技術をグループに導入",
-      "fact": "House of HRは12月2日、HiringAgentsの採用エージェント技術をグループのAI・イノベーション施策に取り込むと発表した。両社は約2年間協業しており、技術は初期スクリーニングや面接調整などの反復業務を対象とする。",
-      "read": "買収・導入の主眼は、採用現場の反復業務を自社グループ内で展開する能力。日本の人材会社にとっても、AIベンダーとの提携から実運用・複数拠点展開へ移る際の生産性と品質の検証が焦点。",
-      "action": "導入前後の選考時間、候補者離脱、採用決定率、採用担当者の工数を測る指標を設定する。",
-      "source": "House of HR",
-      "url": "https://houseofhr.com/news/hiringagents-joins-house-of-hr/"
+      "title": "Dayforce、AI採用のRibbonを買収する契約—音声・動画面接と候補者発掘を追加",
+      "fact": "Dayforceは10月23日、AI採用企業Ribbonの買収契約を発表。Ribbonの機能にはAIソーシング、既存候補者の再発掘、音声・動画による初期面接が含まれ、取引完了後にDayforceの採用体験へ統合する計画。発表時点では契約締結であり、完了とはしていない。([dayforce.com](https://www.dayforce.com/who-we-are/newsroom/dayforce-to-acquire-ribbon-ai-inc-to-advance-agentic-recruiting?utm_source=openai))",
+      "read": "HCM基盤に候補者発掘・初期選考を内包する動き。日本ではATSとの機能競争に加え、面接の公平性、説明可能性、候補者データの取り扱いが導入判断の要点になる。",
+      "action": "取引完了・統合時期と、面接評価の監査性、候補者へのAI利用説明を確認。",
+      "source": "Dayforce公式ニュースルーム",
+      "url": "https://www.dayforce.com/who-we-are/newsroom/dayforce-to-acquire-ribbon-ai-inc-to-advance-agentic-recruiting"
     },
     {
       "tabs": [
@@ -70,140 +163,45 @@
         "hr"
       ],
       "tier": "IMPORTANT",
-      "score": 73,
+      "score": 70,
       "cat": "MARKET",
-      "title": "Masis Staffing、オハイオのArea Tempsを買収し地域基盤を拡大",
-      "fact": "Masis Staffingは12月10日、1987年創業のArea Tempsを買収した。Area Tempsはクリーブランド周辺で軽工業、技能職、事務・専門職の紹介を行い、買収後も現地ブランドを継続。創業者はアドバイザーとして移行に関与する。",
-      "read": "取得したのは北東オハイオの顧客関係、地域採用網、軽工業・技能職の専門性。全国網を持つ事業者が地域ブランドを維持する形の拡張は、日本の地方派遣・紹介会社の事業承継にも参考になる。",
-      "action": "地域買収の統合で、顧客担当者・候補者接点・既存ブランドをどこまで維持するかを検討する。",
-      "source": "Masis Staffing Solutions",
-      "url": "https://masisstaffing.com/masis-staffing-solutions-acquires-area-temps/"
-    },
-    {
-      "tabs": [
-        "market",
-        "hr",
-        "ai"
-      ],
-      "tier": "IMPORTANT",
-      "score": 72,
-      "cat": "MARKET",
-      "title": "WEC集計、世界の人材会社求人掲載は前年比5%増—アジアは3%減",
-      "fact": "World Employment Confederationの2026年第3四半期データでは、人材会社のオンライン求人掲載は世界全体で前年比5%増。地域別では欧州が9%増、アジアが3%減だった。",
-      "read": "世界合計の増加は地域差を覆い隠す。日本の人材会社や海外進出企業は、求人掲載件数をそのまま実需とみなさず、地域・職種・実際の採用決定まで分けて見る必要がある。",
-      "action": "アジアの求人掲載減少が自社の主要職種・顧客業界にも当てはまるか、受注・充足率と照合する。",
-      "source": "World Employment Confederation",
-      "url": "https://wecglobal.org/publication-post/labour-market-intelligence-insights-q3-2026/"
-    },
-    {
-      "tabs": [
-        "market",
-        "hr",
-        "ai"
-      ],
-      "tier": "IMPORTANT",
-      "score": 71,
-      "cat": "MARKET",
-      "title": "yoummdayがLimitlessを買収、柔軟なCX人材網を英国・北米へ拡張",
-      "fact": "CXアウトソーサーのyoummdayは12月10日、英国・北米に基盤を持つLimitless Technology Groupの買収を完了した。Limitlessのオンデマンド人材モデル、企業顧客・CX運用能力と、yoummdayの欧州基盤・AI・多言語人材網を組み合わせる。金額は非公表。Limitlessは独立ブランドを維持する。",
-      "read": "取得した能力は、需要変動に応じたCX人材供給、英国・北米の顧客基盤、多言語人材網。日本のBPO・コンタクトセンター事業でも、AIと人の協働型サービスや成果連動価格の競争が強まる可能性がある。",
-      "action": "日本向けCX/BPO案件で、繁閑対応・多言語対応・成果連動価格を組み合わせた提供余地を評価する。",
-      "source": "yoummday",
-      "url": "https://www.yoummday.com/blog/news/yoummday-acquires-limitless-technology-group/"
-    },
-    {
-      "tabs": [
-        "market",
-        "hr",
-        "ai"
-      ],
-      "tier": "WATCH",
-      "score": 68,
-      "cat": "MARKET",
-      "title": "BearingPoint、英Microsoft専門会社Crimsonを買収—約90人の専門家を獲得",
-      "fact": "経営・技術コンサルティング会社BearingPointは12月、英国のMicrosoft専門会社CrimsonをNash Squaredから買収した。Crimsonは約90人の専門家、Microsoft Cloudの実装力、公共部門・住宅・高等教育分野の顧客基盤を持つ。買収金額は非公表。",
-      "read": "取得したのはMicrosoft導入人材、既存顧客、公共分野の専門知識。AI/DXコンサルティングの拡大では、技術力だけでなく実装人材と既存顧客の組み合わせが重要になっている。",
-      "action": "国内のAI・DXコンサル事業で不足する導入人材や業界顧客を、採用・提携・買収のどれで補うか比較する。",
-      "source": "BearingPoint",
-      "url": "https://www.bearingpoint.com/en/about-us/news-and-media/press-releases/bearingpoint-strengthens-microsoft-capabilities-with-acquisition-of-uk-consultancy-crimson/"
-    },
-    {
-      "tabs": [
-        "market",
-        "hr",
-        "ai"
-      ],
-      "tier": "WATCH",
-      "score": 65,
-      "cat": "MARKET",
-      "title": "HRテックの2026年調達・買収、年間集計は調達22億ドル・買収49件",
-      "fact": "HR Tech Mapの集計では、2026年のHRテック資金調達は金額開示分で約22億ドル、調達126件。買収は49件と記録された。調達額上位には福利厚生、HRプラットフォーム、採用AIなど複数領域が含まれる。",
-      "read": "特定の採用AIだけに資金が集中しているわけではなく、HRソフト全体で資本と買収が動いているという二次情報。集計範囲・重複計上の可能性を踏まえ、個別案件の一次情報と切り分けて読む。",
-      "action": "競合・投資先候補の動向把握には活用し、投資判断では各社の発表・登記情報・顧客実績を個別確認する。",
-      "source": "The HR Tech Map（年間集計）",
-      "url": "https://thehrtechmap.com/deals/2026"
-    },
-    {
-      "tabs": [
-        "market",
-        "hr"
-      ],
-      "tier": "WATCH",
-      "score": 61,
-      "cat": "MARKET",
-      "title": "米国派遣会社の求人掲載、年末商戦ピークは2022年以来の高水準",
-      "fact": "Indeedの集計によると、米国の季節雇用求人掲載は10月30日にピークを迎え、前年のピークを約5%上回った。11月末時点でも前年同期を約7%上回っていた。",
-      "read": "季節雇用の募集が前年を上回ったという短期指標。派遣・採用事業者は、求人掲載の増加が充足・稼働・売上へつながったかを確認する必要がある。",
-      "action": "年末季節求人について、応募数・充足率・勤務開始後の定着率を前年同期と比較する。",
-      "source": "Indeed（Staffing Wireによる報道）",
-      "url": "https://thestaffingwire.com/archive/2026-12/"
-    },
-    {
-      "tabs": [
-        "hr",
-        "market"
-      ],
-      "tier": "IMPORTANT",
-      "score": 74,
-      "cat": "HR",
-      "title": "パーソルテンプスタッフ、再生医療の細胞製造人材を育成し就業支援",
-      "fact": "パーソルテンプスタッフは12月15日、iPSポータルと連携し、再生・細胞医療、遺伝子治療分野の細胞製造人材育成・就業支援を開始した。約8週間の専門研修後、メーカーやCDMOなどへの就業につなげ、就業後のフォローも行う。",
-      "read": "研修提供にとどまらず、専門人材の育成から配置・定着までを一体化した事例。成長産業の人材不足に対し、採用企業と人材会社が共同で供給パイプラインを作るモデルとして注目。",
-      "action": "他の専門人材領域でも、顧客企業と共同設計する短期研修と就業後支援の事業性を検討する。",
-      "source": "パーソルテンプスタッフ",
-      "url": "https://www.tempstaff.co.jp/corporate/release/2026/release/"
+      "title": "kubell、BPaaS子会社kubellパートナーを2027年に吸収合併へ",
+      "fact": "kubellは12月18日、完全子会社kubellパートナーを2027年10月1日付で吸収合併する方針を発表。人員・機能面で一体運営してきた両社を法人上も統合し、BPaaS推進と管理機能の集約を図る。サービス・取引条件は従来どおり継続予定。([kubell.com](https://www.kubell.com/news/2026/12/kubell-kubellpartner.html?utm_source=openai))",
+      "read": "mog買収発表と同日に、既存の労務・バックオフィスBPO基盤も法人統合へ。採用支援を含むBPaaSの拡張に向け、事業運営・管理の一体化を進める動きと読める。",
+      "action": "合併後の採用代行・労務BPOのサービス設計、顧客窓口、運営人員の配置を確認。",
+      "source": "kubell公式発表",
+      "url": "https://www.kubell.com/news/2026/12/kubell-kubellpartner.html"
     },
     {
       "tabs": [
         "ai",
-        "policy",
         "hr"
       ],
-      "tier": "IMPORTANT",
-      "score": 72,
-      "cat": "POLICY",
-      "title": "厚労省の労働政策基本部会、AI導入時の仕事の質・学びへの影響を議論",
-      "fact": "厚労省の労働政策基本部会で公開された12月4日付意見書は、AIにより定型業務が代替される一方、複雑な業務が人に集中し労働強度が高まる可能性を指摘。非正規雇用者や小規模事業所の労働者が学習機会を得にくい課題も挙げた。",
-      "read": "AI導入の評価を業務削減や生産性だけで行うと、残る業務の負荷や訓練機会の偏りを見落とすおそれがある。日本のHR・AI導入企業には、業務再設計と人材育成を同時に見る余地がある。",
-      "action": "AI導入後の業務負荷、職務内容、賃金・処遇、研修機会を職種・雇用形態別に点検する。",
-      "source": "厚生労働省・第43回労働政策基本部会意見書",
-      "url": "https://www.mhlw.go.jp/content/12602000/001776199.pdf"
+      "tier": "MUST READ",
+      "score": 82,
+      "cat": "AI",
+      "title": "パーソル、仕事紹介AIを全国展開へ—社内試算で調整工数30%以上減",
+      "fact": "パーソルのFY2026第2四半期資料によると、仕事紹介AIは2026年10月にリリースされ、夜間・休日を含む24時間365日の仕事紹介に対応。FY2026中に全国の全オフィスへ展開予定で、コーディネーター工数30%以上削減、仕事紹介数最大10%増は社内試算として示された。([persol-group.co.jp](https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf?utm_source=openai#page=11))",
+      "read": "派遣マッチングの接点を営業時間外へ広げる実運用例。数値は社内試算であり、実績値とは区別して評価すべき。",
+      "action": "実績化後の応募・就業決定率、候補者満足度、有人対応への引継ぎ率を確認。",
+      "source": "PERSOL Holdings FY2026 Q2説明資料",
+      "url": "https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf#page=11"
     },
     {
       "tabs": [
-        "today",
         "policy",
+        "ai",
         "hr"
       ],
       "tier": "WATCH",
-      "score": 59,
-      "cat": "TODAY",
-      "title": "年末の派遣運営確認：厚労省は許可・更新を含む派遣事業手続きを案内",
-      "fact": "厚生労働省の派遣事業案内では、労働者派遣事業を行うには厚生労働大臣の許可が必要で、許可には有効期間があり、継続には更新が必要とされている。",
-      "read": "人材派遣の許可・更新は新規事業者だけでなく、買収や組織再編後の運営確認にも関わる基本事項。海外市場の規制動向と、日本国内の許認可要件は混同しないこと。",
-      "action": "年末の事業・拠点・資本変更を踏まえ、許可状況と更新期限、必要な届出を法務・労務部門で確認する。",
-      "source": "厚生労働省",
-      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/roudoushahakennjigyou.html"
+      "score": 60,
+      "cat": "POLICY",
+      "title": "労政審提出意見、AI導入後の高難度業務集中と処遇を論点に",
+      "fact": "12月4日の労働政策審議会労働政策基本部会に提出された情報産業労働組合連合会の意見書は、AIが定型業務を代替すると例外処理や難しい案件が人に集中し、負担が高まる可能性を指摘。負担増には賃金・手当・人員体制で対応すべきとの意見を示した。これは提出者の意見であり、政府決定ではない。([mhlw.go.jp](https://www.mhlw.go.jp/content/12602000/001776199.pdf?utm_source=openai#page=1))",
+      "read": "採用・人事AIの効率化効果だけでなく、残る業務の難度・負荷・処遇を測る論点が政策審議の場に出ている。",
+      "action": "AI導入前後で業務構成、例外処理件数、負荷指標、処遇を記録し、労使説明に備える。",
+      "source": "厚生労働省・労働政策基本部会提出資料",
+      "url": "https://www.mhlw.go.jp/content/12602000/001776199.pdf"
     }
   ]
 }
