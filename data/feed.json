@@ -1,198 +1,162 @@
 {
-  "generated_at": "2026-12-21T09:02:36.665284+09:00",
+  "generated_at": "2026-12-22T11:29:39.401689+09:00",
   "model": "gpt-6-luna",
   "items": [
     {
       "tabs": [
         "today",
+        "policy",
+        "hr"
+      ],
+      "tier": "MUST READ",
+      "score": 88,
+      "cat": "POLICY",
+      "title": "厚労省審議会、スキル情報を労働市場インフラとして整備する建議",
+      "fact": "厚生労働省は2026年12月21日、スキルの可視化・標準化から訓練開発までの一貫支援、中小企業向け人材開発支援、公的職業訓練と地域・産業界の連携を柱とする建議を公表。中高年齢層にもOJT・Off-JT併用訓練の大臣認定を拡大する方向を示し、必要な法整備などを検討するとした。",
+      "read": "スキル標準・キャリアラダーと訓練成果を結ぶ政策設計が進む。人材紹介、HR SaaS、研修事業では、職務・スキルデータを採用・配置・育成に横断利用できるかが差別化要因になり得る。建議段階であり、制度化の時期や要件は未確定。",
+      "action": "顧客企業・自治体向けに、スキル定義、育成プログラム、訓練効果測定を一体化した提案余地を確認する。今後の法改正・予算措置を追跡。",
+      "source": "厚生労働省（建議・概要）",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78110.html"
+    },
+    {
+      "tabs": [
+        "market",
+        "hr",
+        "ai"
+      ],
+      "tier": "MUST READ",
+      "score": 89,
+      "cat": "MARKET",
+      "title": "Airswift、NES Fircroft買収で技術人材ソリューションを統合へ",
+      "fact": "Airswiftは2026年12月2日、親会社Gemspring Capitalの支援下で、AEA InvestorsからNES Fircroftを買収する最終契約を締結したと発表。NES Fircroftは約80拠点・約2万6,000人の契約人材を抱え、エネルギー、インフラ、ライフサイエンス、鉱業、技術分野で人材派遣、紹介、MSP、グローバルモビリティを提供。両社は規制当局の承認後、段階的に統合する計画で、金額は非公表。",
+      "read": "買収対象から得るのは、技術・エンジニア人材の顧客基盤、約80拠点の供給網、契約人材プール、MSP・モビリティ機能。グローバル案件の供給力を束ねる大型再編で、日本のエネルギー・インフラ企業にも海外要員調達や複数国一括運用の競争が波及し得る。",
+      "action": "技術系人材の海外調達・MSP案件で、統合後の地域カバレッジ、契約継続、供給人材プールの扱いを確認する。",
+      "source": "Gemspring Capital／NES Fircroft（発表・債券保有者向け告知）",
+      "url": "https://www.prnewswire.com/news-releases/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift-302954812.html"
+    },
+    {
+      "tabs": [
         "market",
         "hr"
       ],
       "tier": "IMPORTANT",
-      "score": 77,
+      "score": 78,
       "cat": "MARKET",
-      "title": "パーソル、再生医療の細胞製造人材を育成し就業支援へ",
-      "fact": "パーソルテンプスタッフは12月15日、iPSポータルと連携し、細胞製造人材の育成・就業支援を開始したと発表。約8週間の専門研修後、再生医療等製品メーカーやCDMOなどでの就業につなげる。",
-      "read": "人材派遣大手が、研修から就業までを束ねて専門人材不足の強い成長分野へ展開する事例。日本の再生・細胞医療産業の人材供給モデルとして、他の高度専門職への横展開可能性を注視。",
-      "action": "研修・資格・就業先を束ねる垂直型人材事業について、医療・製造などの重点分野で提携候補と収益モデルを検討。",
-      "source": "パーソルテンプスタッフ（発表）",
-      "url": "https://prtimes.jp/main/html/rd/p/000000540.000071141.html"
+      "title": "Interact、Haiilo買収に合意——従業員体験・社内コミュニケーションを拡張",
+      "fact": "Interact Softwareは2026年12月17日、ドイツの従業員コミュニケーション・イントラネット企業Haiiloの買収契約を発表。Haiiloの600超の顧客と、従業員コミュニケーション、従業員アドボカシー、従業員の声・分析機能を取り込む。統合後は38以上の国・地域で2,000超の組織、従業員400万人超にサービスを提供する見込み。競争当局の承認が条件で、完了見込みは2027年第1四半期。",
+      "read": "買収の狙いは、社内ポータルを情報発信にとどめず、従業員の声や分析を含む体験基盤へ広げること。日本企業にも、分散拠点・現場従業員のエンゲージメントや社内情報流通の統合需要がある。",
+      "action": "従業員体験・社内コミュニケーションSaaSの調達では、統合後の製品ロードマップ、データ移行、国内サポート体制を確認する。",
+      "source": "Haiilo（企業発表）",
+      "url": "https://haiilo.com/news/interact-software-agrees-to-acquire-haiilo"
     },
     {
       "tabs": [
-        "today",
+        "market",
+        "hr",
+        "ai"
+      ],
+      "tier": "MUST READ",
+      "score": 87,
+      "cat": "MARKET",
+      "title": "jinjer、HRクラウドを完全子会社化し採用から入社後管理までを接続",
+      "fact": "jinjerは2026年11月30日付で、採用管理システム「採用一括かんりくん」を提供するHRクラウドの全株式を取得したと12月1日に公表。jinjerは2026年3月にTalentioもグループ化しており、今回の取得で「ジンジャー」「Talentio」「採用一括かんりくん」を採用領域にそろえた。会社は各サービスのデータ連携とAI活用による人事データ分析の高度化を掲げる。",
+      "read": "取得したのはATS機能、応募者情報の媒体横断取り込み、候補者コミュニケーション機能と顧客基盤。採用データと入社後の労務・人事データを同一ベンダー内でつなぐ国内HR SaaSの集約が進む。",
+      "action": "既存顧客には製品間連携、重複機能、データ移行・権限管理の統合計画を確認し、採用から人事労務までの競合提案を更新する。",
+      "source": "jinjer（企業発表）",
+      "url": "https://jinjer.co.jp/news/post-14943/"
+    },
+    {
+      "tabs": [
         "market",
         "ai",
         "hr"
       ],
-      "tier": "IMPORTANT",
-      "score": 79,
+      "tier": "MUST READ",
+      "score": 86,
       "cat": "MARKET",
-      "title": "イオレ、AIと専門人材を組み合わせた「AIスカウトBPO」開始",
-      "fact": "イオレは12月17日、AIを活用したダイレクトリクルーティング支援サービスの提供開始を発表。採用条件整理、候補者選定、スカウト文面作成・送信、効果分析などを支援する。",
-      "read": "採用AIをツール販売にとどめず、運用人材を含むBPOとして提供する動き。RPO各社にとって、スカウト運用の省力化とサービス差別化の両面で競合圧力となる。",
-      "action": "AIのみの利用料と運用込みBPOの費用・成果指標を比較し、候補者選定や文面品質の人手レビュー基準を定義する。",
-      "source": "株式会社イオレ（発表）",
-      "url": "https://www.eole.co.jp/news/release/2026/news_post917/"
+      "title": "Recruit系Indeed Recruit Technologies、HR AI企業BAKUTANを買収",
+      "fact": "Indeed Recruit Technologiesは2026年12月1日、企業の人事業務を支援するAIプラットフォームを開発するBAKUTANの全株式を取得し、子会社化したと発表。Recruitは、BAKUTANのAI技術・知見を活用し、人材配置・組織開発など社内人事と採用を含むHR業務を包括的に支援する方針を示した。業績への影響は軽微と説明。",
+      "read": "取得したのは人事領域のAI技術・専門知見。求人・採用の外部労働市場データを持つRecruitが、社内人材・組織データに接続する戦略と読める。日本発のHR AIがグローバル採用サービスに組み込まれる可能性がある一方、財務寄与は会社発表上、軽微見込み。",
+      "action": "競合調査では求人マッチングに加え、配置・登用・育成など社内人材領域への製品拡張と、顧客データの接続方式を追う。",
+      "source": "Indeed Recruit Technologies（企業発表）",
+      "url": "https://www.indeedrecruit-technologies.com/en/newsroom/pressrelease/2026/1201_337/"
     },
     {
       "tabs": [
-        "today",
-        "market",
-        "ai",
-        "hr"
-      ],
-      "tier": "IMPORTANT",
-      "score": 73,
-      "cat": "MARKET",
-      "title": "イオレ、新卒向けAIリクルーター「Meguriku」を提供開始",
-      "fact": "イオレは12月16日、学生ごとにAIリクルーターが付き、学生との出会いから面談設定までをつなぐ新卒採用支援サービス「Meguriku」の提供開始を発表した。",
-      "read": "新卒採用の初期接点・面談化をAIで支援する国内サービスの追加。既存求人広告や採用管理との連携、学生体験、面談化率が導入判断の焦点となる。",
-      "action": "新卒採用顧客に、候補者接点の自動化ニーズと既存ATS・求人媒体との併用意向を確認する。",
-      "source": "株式会社イオレ（発表）",
-      "url": "https://www.eole.co.jp/news/release/2026/news_post915/"
-    },
-    {
-      "tabs": [
-        "today",
         "market",
         "hr"
       ],
       "tier": "IMPORTANT",
       "score": 75,
       "cat": "MARKET",
-      "title": "ビズリーチ調査：2027年度も即戦力採用意欲、AI職種は採用難が顕著",
-      "fact": "ビズリーチが12月16日に公表した調査では、企業の約7割がAI関連の新ポジションの採用に難しさを感じ、約半数がAI人材を初めて採用すると回答した。",
-      "read": "AI人材需要の拡大と、採用要件・評価方法を社内に持たない企業の多さを示す調査結果。人材紹介、採用支援、AI人材の定義・アセスメント支援に商機がある一方、調査対象・設問の範囲は確認が必要。",
-      "action": "顧客のAI職種要件を職務・スキル単位で棚卸しし、初回採用企業向けの要件設計・評価支援を提案する。",
-      "source": "ビズリーチ（調査発表）",
-      "url": "https://www.bizreach.co.jp/pressroom/pressrelease/2026/"
+      "title": "北欧HR SaaSのTalentech、Jobylon買収で大企業向け採用機能を拡充",
+      "fact": "Talentechは2026年12月4日、複数ブランド・国をまたぐ採用向けプラットフォームJobylonの買収を発表。Jobylonは北欧の大企業を中心に、複雑な採用プロセスと候補者体験を支援する製品を提供し、Benelux地域を成長市場としている。発表では取引金額は公表されていない。",
+      "read": "買収対象は多国籍・複数ブランド採用の製品機能、顧客接点、地域ノウハウ。HRプラットフォーム事業者が採用領域を取り込み、顧客の従業員ライフサイクルを広げる動きは、日本のHR SaaSにも示唆がある。",
+      "action": "海外採用SaaSの比較では、ATS単体機能だけでなく、多言語・多拠点運用、分析、既存HRIS連携を比較軸にする。",
+      "source": "Talentech（企業発表）",
+      "url": "https://talentech.com/da/presse/talentech-koeber-jobylon/"
     },
     {
       "tabs": [
-        "today",
-        "market"
-      ],
-      "tier": "MUST READ",
-      "score": 82,
-      "cat": "MARKET",
-      "title": "米国人材派遣市場、2026年第3四半期は売上8.3％増・就業者2.6％増",
-      "fact": "米国人材派遣協会（ASA）の集計として、2026年第3四半期の派遣就業者数は前年同期比2.6％増、派遣売上高は同8.3％増と12月17日に報じられた。",
-      "read": "米国では売上伸長が就業者数の伸びを上回った。報道元は賃金・請求単価の影響も示唆しているが、業種別内訳は未公表。日本企業にとっては、海外派遣市場の回復度合いと単価交渉の参考材料。",
-      "action": "米国事業・競合の業種構成と売上総利益率を照合し、採用人数だけでなく単価・稼働時間を含めて需要を評価する。",
-      "source": "The Staffing Wire（ASAデータを報道）",
-      "url": "https://thestaffingwire.com/newsletter/2026-12-18/"
-    },
-    {
-      "tabs": [
-        "today",
-        "market"
-      ],
-      "tier": "IMPORTANT",
-      "score": 86,
-      "cat": "MARKET",
-      "title": "Airswift、技術系人材大手NES Fircroftの買収契約",
-      "fact": "Airswiftの親会社Gemspring Capitalは12月2日、AirswiftがNES Fircroftを買収する契約を締結したと発表。NES Fircroftは80超の拠点、約26,000人の契約人材を持ち、エネルギー、インフラ、ライフサイエンス、鉱業、技術分野で人材派遣、採用、マネージドサービス、グローバルモビリティを提供する。取引は規制承認などを条件とし、金額は非公表。",
-      "read": "買収対象が加えるのは、技術系人材の供給能力、世界80超の拠点、約26,000人の契約人材基盤、専門産業の顧客接点。統合後はエネルギー・インフラ等でのグローバル人材調達力が強まる。日本でも再エネ・インフラ・製造の専門人材獲得競争に影響し得る。",
-      "action": "クロスボーダー技術者派遣・グローバルモビリティの競合として、対象産業の日本顧客と拠点網を確認する。",
-      "source": "Gemspring Capital（買収契約発表）",
-      "url": "https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/"
-    },
-    {
-      "tabs": [
-        "today",
-        "market"
-      ],
-      "tier": "IMPORTANT",
-      "score": 72,
-      "cat": "MARKET",
-      "title": "米国派遣M&A、2026年は77件・PE関連が78％と業界集計",
-      "fact": "Mergrのデータを引用した12月19日の業界集計では、2026年の人材派遣関連M&Aは77件。うちPE投資家関連が78％で、52件が米国案件、追加買収が最多の52件だった。",
-      "read": "大型統合だけでなく、PE傘下プラットフォームによるボルトオン買収が市場構造を形づくる。日本企業にとっても、専門領域・地域拠点・顧客基盤を買収で補完する競争相手の増加に注意。集計はデータベースに基づく二次情報。",
-      "action": "買収候補を単なる売上規模でなく、専門人材プール、顧客継続性、地域網、RPO/MSP等の隣接機能で評価する。",
-      "source": "The Staffing Wire（Mergrデータを引用）",
-      "url": "https://thestaffingwire.com/ma/2026-12-19-staffing-m-a-reaches-77-deals-in-2026-as-private-equity-drives-78-of-volume/"
-    },
-    {
-      "tabs": [
-        "today",
         "market",
-        "ai"
-      ],
-      "tier": "IMPORTANT",
-      "score": 68,
-      "cat": "MARKET",
-      "title": "インドのAI採用企業Kello、シードで370万ドル調達",
-      "fact": "複数の報道によると、ベンガルールのKelloはPeak XV Partners主導で370万ドルを調達。公開情報から候補者を探索するAI採用プラットフォームを展開し、資金を海外展開、製品開発、採用に充てるとしている。",
-      "read": "履歴書・職名に限らず、公開された職務実績や成果物を候補者探索に使うモデルへの資金流入。日本の採用市場への直接展開は確認できていないが、専門人材の探索・リサーチ業務の自動化競争を示す。",
-      "action": "公開情報を使う人材探索サービスについて、データ利用条件、候補者への説明、誤判定・更新頻度の管理を含めて比較する。",
-      "source": "Indian Startup News（調達報道）",
-      "url": "https://indianstartupnews.com/funding/kello-raises-371-million-from-peak-xv-kunal-shah-to-expand-its-people-search-engine-globally-12927863"
-    },
-    {
-      "tabs": [
-        "today",
-        "market",
-        "ai"
-      ],
-      "tier": "WATCH",
-      "score": 65,
-      "cat": "MARKET",
-      "title": "Fusemachines、採用AIエージェントの利用状況を可視化する分析機能",
-      "fact": "Fusemachinesは12月18日、企業向け採用AIプラットフォームHireFoundry.aiにTalent Acquisition Analyticsを追加したと発表。候補者選定や面接支援などにおけるAIエージェントの利用状況を追跡する機能としている。",
-      "read": "採用AIの導入競争が、機能提供から利用率・ROI・研修需要の測定へ広がる動き。日本の人事部門でも、導入後の利用定着と選考品質を説明する指標が購買判断に影響する可能性がある。",
-      "action": "採用AI導入案件で、利用率だけでなく選考時間、候補者体験、採用成果、人的レビューの指標を設計する。",
-      "source": "Fusemachines（製品発表）",
-      "url": "https://ir.fusemachines.com/news-and-events/press-release/fusemachines-expands-hirefoundryai-with-ai-adoption-and-usage-intelligence-across-the-recruiting-lifecycle"
-    },
-    {
-      "tabs": [
-        "today",
-        "market"
-      ],
-      "tier": "IMPORTANT",
-      "score": 82,
-      "cat": "MARKET",
-      "title": "Vensure、2026年12件目・累計115件目の買収を完了",
-      "fact": "Vensure Employer Solutionsは12月17日、累計115件目の買収完了を発表。2026年の12件で、給与計算、HCM、フランチャイズ、グローバルIT調達、PEO・人材関連サービスを拡充し、合計で10万人超の就業者基盤が加わったとしている。直近の買収先の社名は公表していない。",
-      "read": "買収対象の個別社名は未公表だが、同社発表では買収群がHCMの専門性、CPA紹介網、フランチャイズ網、グローバルIT機能を追加。日本のBPO・給与・人事SaaS事業者にも、地域密着顧客と周辺機能を束ねるロールアップ戦略の示唆がある。",
-      "action": "人事BPO・PEO・給与事業の買収戦略を検討する際、顧客基盤だけでなく紹介チャネル、拠点網、IT調達機能の相互送客効果を評価する。",
-      "source": "Vensure Employer Solutions（発表）",
-      "url": "https://vensure.com/resources/press-release/vensure-completes-115th-acquisition/"
-    },
-    {
-      "tabs": [
-        "today",
-        "policy",
-        "ai",
-        "hr"
-      ],
-      "tier": "IMPORTANT",
-      "score": 77,
-      "cat": "POLICY",
-      "title": "厚労省、AI採用代行の職業紹介該当性を整理する方針",
-      "fact": "2026年7月21日閣議決定の規制改革実施計画は、AIによるスカウト作成・送配信、AI面接、問い合わせ対応などについて、職業紹介に該当するか、許可が必要かを厚生労働省が検討し、結論後に具体例を示すとしている。",
-      "read": "現時点で新たな判断が確定したという発表ではなく、制度整理の検討方針。AI採用代行・RPOの提供範囲や業務設計に関わるため、日本の事業者は募集情報提供と職業紹介の境界を注視すべき。",
-      "action": "候補者への推薦・選別・雇用成立への関与を機能ごとに棚卸しし、許可要否の判断と当局の今後の公表に備える。",
-      "source": "厚生労働省（規制改革実施計画）",
-      "url": "https://www.mhlw.go.jp/content/12602000/001753782.pdf"
-    },
-    {
-      "tabs": [
-        "today",
         "hr",
-        "policy",
-        "market"
+        "ai"
+      ],
+      "tier": "IMPORTANT",
+      "score": 67,
+      "cat": "MARKET",
+      "title": "【WILD CARD】豪AQYR、HCIMの人員・リソース計画SaaS資産を取得へ",
+      "fact": "AQYRは2026年12月10日、HCIMの事業資産、知的財産、顧客契約を取得する拘束力ある契約を発表。HCIMは人員・リソース計画、稼働状況、プロジェクト配員、将来需要の可視化を支援するSaaSで、発表時のARRは約14万2,000豪ドル。資産取得の対価は最大50万豪ドルで、現金5万豪ドルに加え、ARR達成条件に連動する株式等を含む。",
+      "read": "AQYRが得るのは、採用前段階の要員計画機能、顧客契約、IP。資源・エネルギー・インフラ業界向けに、労働市場情報から社内配置、採用・RPOまでをつなぐ小規模な統合モデル。日本の建設・プラント・プロジェクト型人員計画にも関連するが、HCIMの現行ARRは小さい。",
+      "action": "同社の今後のARR達成状況と既存顧客へのクロスセル実績を確認し、プロジェクト要員計画SaaSの投資・提携候補を見直す。",
+      "source": "AQYR（ASX発表）",
+      "url": "https://www.marketindex.com.au/asx/aq1/announcements/aqyr-to-accelerate-workforce-intelligence-strategy-6A1359828"
+    },
+    {
+      "tabs": [
+        "market",
+        "hr",
+        "ai"
+      ],
+      "tier": "IMPORTANT",
+      "score": 73,
+      "cat": "MARKET",
+      "title": "Thoma Bravo、シフト型人員向けHR・給与SaaS Tandaへの成長投資を完了",
+      "fact": "Thoma Bravoは2026年12月11日、豪州発のシフト型労働者向け人員管理・給与・HRプラットフォームTandaへの成長投資完了を発表。投資額は非公表。会社は資金を製品開発、AIロードマップ、市場拡大に活用する方針で、創業者は引き続き主要株主として経営を担う。",
+      "read": "投資対象の中心は、時間給・シフト勤務者向けの人員管理、給与・HR機能と顧客基盤。日本でも小売、外食、物流などのシフト管理と勤怠・給与連携需要に隣接し、PE資本が垂直型HR SaaSの拡張を支える事例。",
+      "action": "シフト型ワークフォース管理の競合マップにTandaを加え、AI機能、海外展開先、既存給与・勤怠システム連携の進展を追う。",
+      "source": "Thoma Bravo（投資完了発表、PR Newswire掲載）",
+      "url": "https://www.fidelity.com/news/article/technology/202612110638PR_NEWS_USPR_____NY17289"
+    },
+    {
+      "tabs": [
+        "market",
+        "ai"
       ],
       "tier": "WATCH",
-      "score": 62,
+      "score": 60,
       "cat": "MARKET",
-      "title": "【WILD CARD】米国看護師のスト計画、AI利用をめぐる労使協議が争点に",
-      "fact": "米国カリフォルニア州のKaiser Permanente施設で、看護師ら約25,000人を代表する労組は、12月21日から23日にストを計画。労組側は、AI利用に関する契約条項や人員配置を交渉課題に挙げている。",
-      "read": "AI導入が効率化だけでなく、専門職の裁量・患者安全・人員配置をめぐる労使交渉に直結する事例。日本の医療・介護事業者でも、AI導入時に職務変更や人員体制を労働者とどう協議するかが重要になる。",
-      "action": "AI導入計画に、労使協議、職務・責任範囲、例外時の人間判断、業務負荷の測定を組み込む。",
-      "source": "The Staffing Wire（労組発表等を報道）",
-      "url": "https://thestaffingwire.com/newsletter/2026-12-18/"
+      "title": "インドのAI採用スタートアップKello、Peak XV主導で370万ドルのシード調達と報道",
+      "fact": "インドの報道機関Entrackrは2026年12月16日、AI採用スタートアップKelloがPeak XV主導のシードラウンドで371万ドルを調達したと報道。投資家にはKunal ShahとDay Zero Venturesが参加したとされる。",
+      "read": "報道によれば、Kelloは履歴書・職名中心ではなく、候補者のスキルや公開情報から人材を探索する。採用AIの初期資金は継続しているが、一次発表での照合は確認できず、調達条件・利用状況の評価には追加確認が必要。",
+      "action": "資金調達の一次発表と導入企業・候補者データの取得方法を確認できるまで、競合・投資判断はウォッチに留める。",
+      "source": "Entrackr（報道）",
+      "url": "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511"
+    },
+    {
+      "tabs": [
+        "market",
+        "ai"
+      ],
+      "tier": "IMPORTANT",
+      "score": 81,
+      "cat": "MARKET",
+      "title": "Randstad、第3四半期は増収回復とAI・デジタル採用運用の拡大を報告",
+      "fact": "Randstadは2026年10月21日発表の第3四半期決算で、売上高61億1,500万ユーロ、オーガニック売上成長率3.9%、調整後EBITA 2億1,100万ユーロを報告。決算説明では、AIエージェントを主要市場で展開し、米国のデジタルマーケットプレイスで採用充足までの日数が26日から12日に短縮したと説明した。",
+      "read": "グローバル大手の人材サービス事業では、AI導入を採用速度・充足率・コスト構造に結び付ける説明が強まる。日本の派遣・紹介・RPO事業者も、AI利用件数だけでなく、充足日数や一人当たり生産性など運用KPIで効果を示す必要がある。",
+      "action": "自社のAI採用支援・RPO提案で、導入前後の充足日数、候補者満足度、担当者あたり処理量を測るKPI設計を点検する。",
+      "source": "Randstad（Q3 2026決算・説明会資料）",
+      "url": "https://www.randstad.com/press/2026/q3-2026-continued-top-line-momentum-drives-double-digit-profit-growth/"
     }
   ]
 }
