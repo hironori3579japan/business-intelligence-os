@@ -1,6 +1,189 @@
 {
   "days": [
     {
+      "date": "2026-12-23",
+      "generated_at": "2026-12-23T09:53:39.402001+09:00",
+      "items": [
+        {
+          "tabs": [
+            "today",
+            "policy",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 91,
+          "cat": "POLICY",
+          "title": "【12/25施行】こども性暴力防止法、確認システムの暫定運用方針を公表",
+          "fact": "こども家庭庁は12月22日、関連システムを当面運用しない場合の代替方策を公表。義務対象事業の新規従事者には特例を適用し、施行時の現職者の確認は原則システム運用開始後に分散申請を始める一方、それまでの間もランダム確認を行う方針。法の施行日は2026年12月25日。",
+          "read": "教育・保育等の対象事業者では、施行直前に採用・配置手続の運用変更が生じる。確認申請の開始時期と紙書類の情報管理方針は、現場の採用・配置計画に影響する可能性がある。",
+          "action": "対象事業・従事者の範囲、採用・配置フロー、研修、記録・個人情報管理を確認し、所管官庁の続報に沿って手順を更新する。",
+          "source": "こども家庭庁（2026年12月22日時点の代替方策）",
+          "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/9e3f624d/20261222_policies_child-safety_efforts_koseibouhou_system_31.pdf"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 89,
+          "cat": "MARKET",
+          "title": "kubell、採用支援・RPOのmogを子会社化へ—女性会員約3.7万人の基盤を獲得",
+          "fact": "kubellは12月18日、mogの全株式を取得し、2027年1月1日付で子会社化する方針を決議。mogは育児と仕事の両立を目指す女性向け人材紹介「mog career」、HR事業者向けカスタマーサクセス受託、RPO、研修を展開し、2026年11月末時点で約3.7万人の会員を有する。取得価額は非公表。",
+          "read": "kubellの中小企業顧客接点・BPaaSと、mogの採用実務、人材、候補者基盤を組み合わせる動き。日本の中小企業向け採用代行市場で、業務SaaSから採用支援までの一体提供を強める可能性がある。",
+          "action": "顧客基盤の送客、RPOの提供体制、会員データの利用目的・同意、BPaaS業務への人材配置の具体化を追う。",
+          "source": "kubell適時開示（TDnet掲載・英訳）",
+          "url": "https://financedetour.stockweather.co.jp/contents/dispPDF.aspx?disclosure=20261217598783#page=1"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 87,
+          "cat": "MARKET",
+          "title": "エスプール、障害福祉のミチルワを約62.4億円で買収へ",
+          "fact": "エスプールは12月18日、ミチルワグループの全株式・新株予約権を取得し完全子会社化する契約を締結。取得対価等の概算合計は約62億4,200万円。ミチルワは児童発達支援、放課後等デイサービス、就労移行・定着支援などを展開し、2026年11月末時点で278拠点。株式譲渡実行日は2027年1月20日予定。",
+          "read": "エスプールの企業顧客基盤・障害者雇用支援に、ミチルワの療育、就労アセスメント、能力開発、定着支援の機能を加える案件。採用紹介だけでなく、就労前から定着までを含むインクルージョン支援の事業範囲が広がる。",
+          "action": "譲渡実行、資金調達・借入条件、両社の顧客紹介や就労支援サービスの統合方針、取得後の業績見通しを確認する。",
+          "source": "エスプール適時開示（TDnet掲載資料）",
+          "url": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261218599395/140120261218599395.pdf#page=1"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 79,
+          "cat": "MARKET",
+          "title": "Airswift、技術系人材大手NES Fircroftの買収に合意",
+          "fact": "Airswiftは12月2日、AEA Investors傘下のNES Fircroftを買収する契約に合意。NES Fircroftは80超の拠点と約2万6,000人の契約人材を持ち、エネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー等で人材サービスを提供する。金額は非公表で、規制当局の承認が条件。完了後、両社は統合を進める予定。",
+          "read": "技術・エンジニア人材の契約派遣、紹介、MSP等を含むグローバル供給力の大型再編。日本企業にも、エネルギー転換・インフラ案件などで候補者供給網やグローバルモビリティを一体運用する競争が波及し得る。",
+          "action": "取引完了時期、国・業界別の重複拠点整理、既存顧客契約と日本を含むアジア供給体制への影響を追う。",
+          "source": "Gemspring Capital（買収合意発表）",
+          "url": "https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "MARKET",
+          "title": "リクルート、HR業務支援AIのBAKUTANを子会社化",
+          "fact": "Indeed Recruit Technologiesは12月1日、企業の人事業務を支援するAIプラットフォームを開発するBAKUTANの全株式を取得し、子会社化したと発表。リクルートは採用に加え、人材配置や組織開発を含むHR業務全般への支援を掲げている。",
+          "read": "採用サービス企業が、社内人事業務のAI技術・知見も取り込む案件。求人・採用の外部データと社内配置・組織開発をつなぐ製品開発が進めば、国内HR SaaS・人事コンサルの競争領域にも影響する可能性がある。",
+          "action": "BAKUTANの技術・人材の統合状況、Indeed／リクルート各サービスへの実装範囲、顧客データの連携方針を確認する。",
+          "source": "Indeed Recruit Technologies（買収完了発表）",
+          "url": "https://www.indeedrecruit-technologies.com/en/newsroom/pressrelease/2026/1201_337/"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 76,
+          "cat": "MARKET",
+          "title": "House of HR、採用AIエージェント技術をグループに取り込み",
+          "fact": "House of HRは12月2日、採用業務向けAIエージェントを開発するHiringAgentsの技術をグループのイノベーション活動に取り込むと発表。両社は約2年間の関係を築いていた。発表では、初期スクリーニングや面接日程調整などの反復業務への活用を説明した。買収条件は公表されていない。",
+          "read": "大手人材サービス企業が採用AIを外部提供にとどめず、自社の採用業務に取り込む例。日本のRPO・人材紹介会社でも、AI導入の焦点が単体ツール販売から、業務設計と運用成果へ移る可能性がある。",
+          "action": "導入対象業務、AIによる候補者評価の範囲、人による判断・監督、現場の生産性や候補者体験の公表データを追う。",
+          "source": "House of HR（発表）",
+          "url": "https://houseofhr.com/news/hiringagents-joins-house-of-hr/"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 74,
+          "cat": "MARKET",
+          "title": "北欧HRテックTalentech、複数国採用プラットフォームJobylonを買収",
+          "fact": "Talentechは12月4日、複数ブランド・複数国での採用を支援するJobylonを買収したと発表。Jobylonは北欧の大企業向け採用プラットフォームで、分析機能も提供。Jobylon共同創業者兼CEOはTalentechの最高売上責任者に就任する。",
+          "read": "企業向け採用管理と多国籍採用の機能を、北欧の販売・サポート網に統合する動き。日本のグローバル企業にとっても、複数国の採用プロセス標準化や候補者体験を扱うHRテックの競争動向として参考になる。",
+          "action": "統合製品の提供地域、既存顧客契約・連携の維持、AIによる採用業務支援の実装計画を確認する。",
+          "source": "Talentech（買収発表）",
+          "url": "https://talentech.com/press/talentech-acquires-jobylon/"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 72,
+          "cat": "MARKET",
+          "title": "Vensure、累計115件目の買収を公表—2026年の12件で就業者10万人超を追加",
+          "fact": "米Vensure Employer Solutionsは12月17日、累計115件目の買収完了を発表。2026年は12件の買収を実施し、追加された就業者は合計10万人超と説明した。対象領域は給与計算、HCM、フランチャイズ、グローバルIT調達、PEO、人材サービス関連に及ぶ。今回の買収先の名称・個別条件は発表資料で示されていない。",
+          "read": "給与・HCM・PEO・人材関連サービスを連続買収で束ねるロールアップ戦略。米国の中小企業向けHRアウトソーシング市場では、地域事業者の顧客基盤を統合し、共通基盤を拡大する競争が続いている。",
+          "action": "個別買収先の開示、統合後のサービス・システム共通化、顧客維持と買収資金調達の状況を追う。",
+          "source": "Vensure Employer Solutions（発表）",
+          "url": "https://vensure.com/resources/press-release/vensure-completes-115th-acquisition/"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 71,
+          "cat": "MARKET",
+          "title": "Korn Ferry、AMS買収を完了—採用実行力と長期顧客契約を獲得",
+          "fact": "Korn Ferryは2026年9月1日、英国本拠のAMS買収完了を発表。AMSはテクノロジー活用型の大規模採用支援と長期契約顧客を持ち、買収対価は発表時点で約8億5,000万ポンド（約11億ドル）。統合後は約1万7,000人、130超の拠点を持つ体制となった。",
+          "read": "組織・人材コンサルティングと大規模採用実行（RPO等）を同一グループに置く大型統合。日本企業が海外の採用・組織変革を委託する際、戦略助言から実行までを束ねる競争が強まる可能性がある。",
+          "action": "買収後の統合、長期契約の売上寄与、採用支援とコンサルティングのクロスセル実績を確認する。",
+          "source": "Korn Ferry（買収完了発表）",
+          "url": "https://www.kornferry.com/about-us/press/korn-ferry-completes-acquisition-of-ams"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "WATCH",
+          "score": 62,
+          "cat": "MARKET",
+          "title": "【WILD CARD】医療経営支援のMediBATO、医療人材採用支援B Worksを取得",
+          "fact": "Dealroomの12月21日付報道によると、医療機関の事業承継・M&A・経営支援を手掛けるMediBATOが、医療分野の採用支援会社B Worksを取得。取引条件は非公表。B Worksは採用計画・求人条件の設計、紹介会社との調整、候補者との交渉を支援する。",
+          "read": "医療機関向け経営支援と採用実務を一体化する小規模案件。採用難が続く医療分野では、採用会社単独ではなく、経営・事業承継支援と人材機能を組み合わせる動きとして注目できる。",
+          "action": "一次資料で取得主体・実行日・対象サービスの範囲を確認し、医療機関向け採用支援の追加統合を追う。",
+          "source": "Dealroom（報道。一次資料未確認）",
+          "url": "https://app.dealroom.co/news/note/medibato-buys-medical-recruiter-b-works-extending-clinic-services"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "WATCH",
+          "score": 59,
+          "cat": "MARKET",
+          "title": "2026年の人材・派遣M&A、PE主導の案件形成を示す年次集計",
+          "fact": "The Staffing Wireの年次集計は、2026年に確認した人材・派遣・ワークフォース関連取引を51件とし、別途、9月までの北米人材紹介・派遣M&A件数についてMomentum Advisory Partnersの集計値81件（前年同期86件）を紹介。案件数の定義・対象範囲は各集計で異なる。",
+          "read": "大型案件だけでなく、PEによる追加買収や専門領域の統合が市場構造を形づくっている可能性がある。一方、集計母集団が異なるため、単一の件数から市場全体の増減を断定しない。",
+          "action": "2027年は取引件数だけでなく、買収後のサービス統合、顧客維持、専門人材の定着、資金調達条件を追跡する。",
+          "source": "The Staffing Wire（2026年M&A年次集計）",
+          "url": "https://thestaffingwire.com/recap/2026-staffing-mna/"
+        },
+        {
+          "tabs": [
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 75,
+          "cat": "AI",
+          "title": "JAPAN AI HR、AIが一次面接を行う「AI面接」を提供開始",
+          "fact": "JAPAN AIは11月18日、人事・採用向け「JAPAN AI HR」に、AIが候補者と対話して一次面接を行う機能を追加したと発表。母集団形成、書類選考、一次面接、人による面接の記録・評価支援までを同一プラットフォームで支援するとしている。",
+          "read": "国内で採用AIが書類選考支援から候補者との直接対話へ広がる事例。大量採用の効率化だけでなく、候補者への説明、評価基準の一貫性、AI面接から人の判断への引き継ぎ設計が導入上の論点になる。",
+          "action": "利用対象職種、候補者へのAI利用通知、評価基準・ログ管理、人による再確認の工程を確認して小規模検証する。",
+          "source": "JAPAN AI（サービス発表）",
+          "url": "https://japan-ai.co.jp/news/press/2026/11/261118/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "generated_at": "2026-12-22T11:29:39.401689+09:00",
       "items": [
