@@ -1,6 +1,221 @@
 {
   "days": [
     {
+      "date": "2026-12-24",
+      "generated_at": "2026-12-24T10:01:25.129676+09:00",
+      "items": [
+        {
+          "tabs": [
+            "today",
+            "hr",
+            "policy"
+          ],
+          "tier": "MUST READ",
+          "score": 84,
+          "cat": "POLICY",
+          "title": "厚労省審議会、スキル情報の標準化・可視化と実践的な人材育成を建議",
+          "fact": "労働政策審議会は12月21日、労働市場のスキル情報整備や人材育成に関する報告を厚生労働大臣に建議した。厚労省は、内容を踏まえて法的整備や運用改善を検討するとしている。([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_78110.html?utm_source=openai))",
+          "read": "スキル標準やキャリアラダーが具体化すれば、企業内育成、リスキリング、職業紹介で共通に使える人材情報の整備が論点になる。現時点では制度化の検討段階。",
+          "action": "建議本文を確認し、自社の職種・スキル定義、研修・評価、求人票のスキル要件とのギャップを棚卸しする。",
+          "source": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/newpage_78110.html"
+        },
+        {
+          "tabs": [
+            "today",
+            "hr",
+            "ai",
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 77,
+          "cat": "MARKET",
+          "title": "OpenAI、トロント拠点を開設へ—カナダで採用拡大",
+          "fact": "OpenAIは12月22日、トロントに新オフィスを設け、現地チームを大幅に拡大する方針を明らかにした。会社発表は採用人数を示していない。複数報道では技術・非技術職を含む拠点として報じられている。([thecanadanation.com](https://thecanadanation.com/openai-setting-up-office-in-toronto-planning-hiring-push/?utm_source=openai))",
+          "read": "AI企業による人材獲得競争が北米の主要都市へ広がる動き。日本の採用・人材紹介各社にとっても、AI人材の供給地域、報酬水準、海外拠点人材の採用支援を見直す材料になる。",
+          "action": "AI支援・安全性・リスク関連職種の求人要件を確認し、国内での採用難易度や海外人材紹介の需要を評価する。",
+          "source": "OpenAI／報道各社",
+          "url": "https://openai.com/index/expanding-our-presence-in-canada/"
+        },
+        {
+          "tabs": [
+            "today",
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "MUST READ",
+          "score": 82,
+          "cat": "MARKET",
+          "title": "米24 Seven、IT・AI人材に強いUrsusを買収",
+          "fact": "24 Sevenは12月22日、シリコンバレーのIT・クリエイティブ人材会社Ursusの買収を発表した。Ursusはソフトウェア、データ、AI/ML、サイバーセキュリティ等の採用を手掛け、企業テック・AI企業との顧客関係を持つ。買収額は公表されていない。([ursusinc.com](https://ursusinc.com/news-media/24-seven-acquires-staffing-firm-ursus/?utm_source=openai))",
+          "read": "取得対象はAI・データ・セキュリティ領域の専門人材紹介機能、候補者・顧客ネットワーク、シリコンバレーの事業基盤。24 Sevenの15件目の買収で、専門領域と地域を買収で補う人材会社の動きとして注目。",
+          "action": "国内の専門人材会社は、AI・データ人材の候補者プール、主要顧客との関係、買収後のブランド・営業統合を競争力として点検する。",
+          "source": "Ursus／PR Newswire",
+          "url": "https://ursusinc.com/news-media/24-seven-acquires-staffing-firm-ursus/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 75,
+          "cat": "MARKET",
+          "title": "Vensure、2026年に12件を買収し累計115件に到達",
+          "fact": "Vensure Employer Solutionsは12月17日、累計115件目の買収完了を発表した。同社によれば、2026年の12件の買収は給与計算、HCM、フランチャイズ、グローバルIT調達、PEO、人材サービス関連に及び、合計で10万人超のworksite employeesが加わった。最新の買収先名は発表資料に記載されていない。([vensure.com](https://vensure.com/resources/press-release/vensure-completes-115th-acquisition/?utm_source=openai))",
+          "read": "顧客企業・従業員基盤と、給与・HCM・PEO等の隣接サービスを束ねるロールアップの継続例。日本のBPO・給与計算・人材派遣でも、顧客基盤の統合と周辺サービスのクロスセルが競争軸になり得る。",
+          "action": "買収件数だけでなく、統合後の顧客維持、サービス横断販売、システム統合に注目する。",
+          "source": "Vensure Employer Solutions",
+          "url": "https://vensure.com/resources/press-release/vensure-completes-115th-acquisition/"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 73,
+          "cat": "MARKET",
+          "title": "AI採用スタートアップKello、3.71百万ドルのシード調達",
+          "fact": "インドの採用テック企業Kelloは、Peak XV主導で371万ドルを調達したと報じられた。報道によると、候補者検索技術の開発、海外展開、チーム拡大に充当する。調達額・用途は二次報道ベース。([entrepreneur.economictimes.indiatimes.com](https://entrepreneur.economictimes.indiatimes.com/amp/news/funding/kello-raises-3-7-mn-seed-funding-led-by-peak-xv/136783254?utm_source=openai))",
+          "read": "同社は職歴・公開情報等を用いた候補者探索を掲げる。日本企業においても、履歴書や職種名だけに依存しない候補者発掘の需要は、AI採用支援の競争領域を見極める材料となる。",
+          "action": "候補者データの取得元、精度検証、個人情報・利用条件、候補者への説明方法を確認し、類似サービスを比較する。",
+          "source": "ETEntrepreneur",
+          "url": "https://entrepreneur.economictimes.indiatimes.com/news/funding/kello-raises-3-7-mn-seed-funding-led-by-peak-xv/136783254"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 76,
+          "cat": "MARKET",
+          "title": "Airswift、技術系人材ソリューションのNES Fircroft買収で合意",
+          "fact": "Airswiftの親会社Gemspring Capitalは12月2日、NES Fircroftを買収する最終契約を発表した。NES Fircroftは80超の拠点と約2万6,000人の契約人材を持ち、エネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー等で人材紹介・派遣、MSP等を提供する。取引は規制当局の承認待ち。([gemspring.com](https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/?utm_source=openai))",
+          "read": "取得対象は約2万6,000人の契約人材基盤、技術職採用・マネージドソリューション機能、80超の拠点と顧客関係。エネルギー・インフラ等の専門人材市場で、グローバル供給網の統合を狙う案件。",
+          "action": "統合完了前の顧客・候補者契約、地域ごとの供給力、MSP・グローバルモビリティの提供範囲を追う。",
+          "source": "Gemspring Capital／NES Fircroft",
+          "url": "https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 72,
+          "cat": "MARKET",
+          "title": "北欧HRテックTalentech、複数国採用向けJobylonを買収",
+          "fact": "Talentechは12月4日、複数ブランド・複数国で採用する企業向けプラットフォームJobylonの買収を発表した。JobylonのCEOはTalentechのCROに就任し、エンタープライズ営業を担当する。買収価格は発表資料に記載されていない。([talentech.com](https://talentech.com/press/talentech-acquires-jobylon/?utm_source=openai))",
+          "read": "取得したのは多国籍採用のATS・分析機能、エンタープライズ顧客、営業人材。Talentechは北欧・ベネルクスの販売網を活用し、Jobylonの企業向け製品を拡販する方針。日本のHR SaaSでも海外採用・複数ブランド採用への対応力が差別化要因となる。",
+          "action": "ATS各社の多国籍採用機能、採用分析、CRM・オンボーディング連携と、買収後の製品統合を比較する。",
+          "source": "Talentech",
+          "url": "https://talentech.com/press/talentech-acquires-jobylon/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr",
+            "policy",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 75,
+          "cat": "MARKET",
+          "title": "SHRM、労働力分析・雇用コンプライアンス会社DCI Consultingを買収",
+          "fact": "SHRMは12月1日、労働力分析、雇用コンプライアンス、HRリスク管理を手掛けるDCI Consulting Groupの買収を発表した。DCIの能力には報酬・賃金平等分析、選考妥当性、AIバイアス評価、雇用訴訟支援、規制対応が含まれる。([shrm.org](https://www.shrm.org/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig?utm_source=openai))",
+          "read": "取得したのは分析・コンプライアンスの専門人材、企業顧客、評価・リスク管理の技術と知見。AI採用の広がりで、HRコンサルの差別・公平性監査や採用妥当性検証が商用サービスとして統合される流れを示す。",
+          "action": "AI選考の監査、妥当性検証、説明可能性を、採用コンサル・HRテック提案に含める余地を検討する。",
+          "source": "SHRM",
+          "url": "https://www.shrm.org/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 74,
+          "cat": "MARKET",
+          "title": "パーソル、豪州・NZのProgrammed全株式をService Streamへ譲渡へ",
+          "fact": "パーソルは11月9日、豪州・NZで施設管理と人材サービスを展開するProgrammedの全株式を、豪州Service Streamへ譲渡する契約を発表した。対象は傘下60社、約140拠点で、譲渡実行は2027年3月1日予定、譲渡価額見込みは約1,200億円。([persol-group.co.jp](https://www.persol-group.co.jp/en/news/20261109_01/?utm_source=openai))",
+          "read": "パーソルは海外事業の拡張より、ポートフォリオ最適化と資本効率を優先する方針。取得される事業・顧客基盤は施設管理と人材サービス、豪州・NZの約140拠点。国内人材大手の資本配分・地域戦略の変化として重要。",
+          "action": "譲渡完了後のパーソルの成長投資先と、Service Streamによる人材サービス事業の運営継続・統合方針を追う。",
+          "source": "パーソルホールディングス",
+          "url": "https://www.persol-group.co.jp/en/news/20261109_01/"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 72,
+          "cat": "MARKET",
+          "title": "Job&Talent、AIによる業務再設計で2026年EBITDA倍増を見込む",
+          "fact": "Job&Talentは12月10日、AIを用いた採用・シフト計画・勤怠管理の再設計を背景に、2026年通期EBITDAが前年比2倍超となる見通しを公表した。同社は一部運用で欠勤率が4～5ポイント低下したとも発表している。数値はいずれも同社発表。([jobandtalent.com](https://www.jobandtalent.com/news/jobandtalent-ai-transformation-ebitda-2026?utm_source=openai))",
+          "read": "採用自動化だけでなく、入社後のシフト・勤怠運用までAIを適用し、派遣・人材サービスの利益率改善を狙うモデル。日本の派遣・BPO事業でも、採用単価だけでなく稼働率・欠勤率を含む運用KPIが重要になる。",
+          "action": "AI導入効果を応募処理時間だけで測らず、充足率、欠勤率、稼働継続、顧客粗利まで追える実証設計にする。",
+          "source": "Job&Talent",
+          "url": "https://www.jobandtalent.com/news/jobandtalent-ai-transformation-ebitda-2026"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 70,
+          "cat": "MARKET",
+          "title": "パーソルビジネスプロセスデザイン、AI活用型RPOを提供開始",
+          "fact": "パーソルビジネスプロセスデザインは10月21日、AI・AIエージェントと採用データを活用するRPOサービス「AI RPO by 採用のゼロ化」の提供開始を発表した。([persol-group.co.jp](https://www.persol-group.co.jp/news/service/?utm_source=openai))",
+          "read": "RPOの提供価値を採用業務の代行から、データと自動化を使った採用プロセス設計へ広げる動き。日本の採用代行市場で、AI実装力や採用データ活用が提案差別化に直結する可能性がある。",
+          "action": "RPO提案を業務工数削減だけでなく、採用充足・候補者体験・データ品質の指標で再設計する。",
+          "source": "パーソルグループ",
+          "url": "https://www.persol-group.co.jp/news/service/"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 74,
+          "cat": "MARKET",
+          "title": "Dayforce、会話型AI面接のRibbon買収で合意",
+          "fact": "Dayforceは10月23日、AI採用テック企業Ribbonの買収契約を発表した。Ribbonは音声・動画による会話型AIを使い、候補者の初期スクリーニングや面接を支援する。発表時点では買収合意であり、完了とはされていない。([dayforce.com](https://www.dayforce.com/who-we-are/newsroom/dayforce-to-acquire-ribbon-ai-inc-to-advance-agentic-recruiting?utm_source=openai))",
+          "read": "取得対象は初期選考を自動化する音声・動画AI技術とプロダクトチーム。HCM基盤に採用AIを取り込む動きで、日本市場でもATS・HCMと面接自動化の統合競争が強まる可能性がある。",
+          "action": "自動面接の評価妥当性、アクセシビリティ、候補者同意・データ保存を含め、導入審査項目を整備する。",
+          "source": "Dayforce",
+          "url": "https://www.dayforce.com/who-we-are/newsroom/dayforce-to-acquire-ribbon-ai-inc-to-advance-agentic-recruiting"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 76,
+          "cat": "MARKET",
+          "title": "パーソル、FY2026–FY2028にAIへ累計190億円を投資する計画",
+          "fact": "パーソルは中期経営計画FY2028で、FY2026からFY2028までの3年間にAIへ累計190億円を投資し、テクノロジー・データ基盤・人材への投資を通じたリターン創出を目指すと説明している。([persol-group.co.jp](https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf?utm_source=openai#page=9))",
+          "read": "投資対象が個別AI機能だけでなく、共通基盤・データ・人材に及ぶ点が重要。大手人材会社がAIを業務効率化にとどめず、マッチングや事業モデル変革の基盤として扱う競争を示す。",
+          "action": "自社のAI投資計画を、共通データ基盤・人材育成・現場導入・収益KPIに分けて比較する。",
+          "source": "パーソルホールディングス",
+          "url": "https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "generated_at": "2026-12-23T09:53:39.402001+09:00",
       "items": [
