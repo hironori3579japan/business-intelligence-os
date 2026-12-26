@@ -1,99 +1,21 @@
 {
-  "generated_at": "2026-12-25T09:59:12.400741+09:00",
+  "generated_at": "2026-12-26T09:45:45.471806+09:00",
   "model": "gpt-6-luna",
   "items": [
     {
       "tabs": [
-        "today",
         "market",
-        "hr"
-      ],
-      "tier": "MUST READ",
-      "score": 89,
-      "cat": "MARKET",
-      "title": "【12/25】11月の有効求人倍率は1.20倍、製造・情報通信で新規求人増",
-      "fact": "厚生労働省によると、2026年11月の有効求人倍率は1.20倍（前月比+0.01）、新規求人倍率は2.16倍（同+0.07）。新規求人は前年同月比3.2％増で、製造業+13.2％、情報通信業+12.2％、建設業+7.0％。",
-      "read": "求人需要は産業別に濃淡がある。採用支援・派遣各社は総量より、製造・IT・建設の職種別受注と供給力を見たい。",
-      "action": "2027年1–3月の顧客別採用計画を、製造・IT・建設と減少業種に分けて再点検する。",
-      "source": "厚生労働省「一般職業紹介状況（令和8年11月分）」",
-      "url": "https://www.mhlw.go.jp/stf/newpage_78177.html"
-    },
-    {
-      "tabs": [
-        "today",
-        "market"
+        "today"
       ],
       "tier": "IMPORTANT",
       "score": 77,
       "cat": "MARKET",
-      "title": "doda転職求人倍率、11月は3.09倍に上昇",
-      "fact": "パーソルキャリアのdoda転職求人倍率は2026年11月に3.09倍となり、前月から0.17ポイント上昇。発表は12月24日。",
-      "read": "民間転職サービス上の求人・登録動向を示す指標。厚労省の有効求人倍率とは対象・算出方法が異なるため、同列比較ではなく転職市場の補助指標として使う。",
-      "action": "自社の求人獲得・登録者数と照合し、doda指標との差が大きい職種・地域を特定する。",
-      "source": "パーソルキャリア（doda）",
-      "url": "https://www.persol-career.co.jp/newsroom/news/research/2026/20261224_2399/"
-    },
-    {
-      "tabs": [
-        "today",
-        "market",
-        "hr"
-      ],
-      "tier": "IMPORTANT",
-      "score": 78,
-      "cat": "MARKET",
-      "title": "2026年上半期、入職超過は41.3万人",
-      "fact": "厚生労働省の雇用動向調査では、2026年上半期の入職者数は462.0万人、離職者数は420.8万人で、入職が41.3万人上回った。入職率8.5％、離職率7.7％。",
-      "read": "集計上は入職超過だが、業種・雇用形態ごとの人材需給は異なる。2026年調査は復元方法が変更されており、前年との単純比較には注意が必要。",
-      "action": "採用・定着の提案では全体値だけに依存せず、顧客の業種別・雇用形態別の欠員と離職を確認する。",
-      "source": "厚生労働省「令和8年上半期雇用動向調査」",
-      "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/doukou/27-1/index.html"
-    },
-    {
-      "tabs": [
-        "market",
-        "hr"
-      ],
-      "tier": "IMPORTANT",
-      "score": 77,
-      "cat": "MARKET",
-      "title": "ManpowerGroup調査、2027年1–3月の世界採用意向は改善",
-      "fact": "42カ国・地域の雇用主38,261社を対象とする調査で、2027年1–3月の世界純雇用見通し（NEO）は31％。前四半期比+2ポイント、前年同期比+7ポイント。回答企業の45％が増員、14％が減員を予定。",
-      "read": "AI関連だけでなく、情報、建設・不動産、公益・天然資源でも見通しが改善。日本企業にとっては、海外拠点・競合の採用計画や人材獲得競争を読む参考値となる。",
-      "action": "海外採用案件の見込みを地域・業種別に更新し、Q1の要員計画と候補者供給を顧客に確認する。",
-      "source": "ManpowerGroup Employment Outlook Survey（Q1 2027）",
-      "url": "https://investor.manpowergroup.com/news-releases/news-release-details/global-hiring-optimism-grows-employers-look-ahead-2027"
-    },
-    {
-      "tabs": [
-        "market",
-        "ai",
-        "hr"
-      ],
-      "tier": "IMPORTANT",
-      "score": 76,
-      "cat": "MARKET",
-      "title": "Randstad、米労働省のAI時代の労働データ基盤に参加",
-      "fact": "Randstad USは12月16日、米労働省が立ち上げるSI Workforce Hubの創設パートナーとして参加すると発表。40超の産業パートナーがデータ・調査・労働市場知見を提供する。",
-      "read": "公的統計と民間の労働市場情報を組み合わせ、AI導入に伴う職務・スキル変化を把握する取り組み。日本の人材会社にも、求人・スキルデータを政策や人材開発に接続するモデルとして参考になる。",
-      "action": "自社データで把握できる職種・スキル変化を棚卸しし、顧客向け労働市場分析の更新頻度と提供範囲を検討する。",
-      "source": "Randstad US",
-      "url": "https://www.randstadusa.com/about/press-room/press-releases/randstad-us-department-of-labor-si-workforce-hub-founding-partner/"
-    },
-    {
-      "tabs": [
-        "market",
-        "hr"
-      ],
-      "tier": "MUST READ",
-      "score": 87,
-      "cat": "MARKET",
-      "title": "Korn Ferry、AMS買収後のQ2売上に1.132億ドルを計上",
-      "fact": "Korn Ferryは2026年9月1日にAMS買収を完了。12月公表の2027年度第2四半期資料では、AMSが同四半期に売上1億1,320万ドル、調整後EBITDA2,040万ドルを計上した。",
-      "read": "買収で得たのは、RPO、若手・新卒採用、派遣人材管理、スキル開発の能力と長期契約顧客基盤。組織・人材コンサルティングに大規模採用運用を加え、グローバル企業向けの統合提案を強める動き。日本でも大手RPO・採用コンサル案件の競争に影響しうる。",
-      "action": "大手顧客への提案を、採用戦略・RPO運用・スキル開発まで束ねられるか点検し、自社の不足能力を特定する。",
-      "source": "Korn Ferry（Q2 FY2027決算資料・SEC提出資料）",
-      "url": "https://ir.kornferry.com/sec-filings/all-sec-filings/content/0000056679-26-000045/kfy-20261031.htm"
+      "title": "米国人材派遣：Q3の売上は前年比8.3%増、就業者数は2.6%増",
+      "fact": "American Staffing AssociationのQ3 2026調査では、米国の派遣就業者数は前年比2.6%増、業界売上は8.3%増。発表は12月17日。([thestaffingwire.com](https://thestaffingwire.com/data/2026-12-17-asa-u-s-staffing-employment-rose-2-6-and-revenue-grew-8-3-in-q3-2026/?utm_source=openai))",
+      "read": "売上の伸びが就業者数の伸びを上回った。派遣需要と料金・賃金の動きを分けて確認したい。業種別内訳は公表情報から確認できず、全体値のまま解釈する必要がある。",
+      "action": "米国売上・稼働人数・粗利率を業種別に点検し、2027年計画の前提を更新する。",
+      "source": "American Staffing Association調査／The Staffing Wire要約 ([thestaffingwire.com](https://thestaffingwire.com/data/2026-12-17-asa-u-s-staffing-employment-rose-2-6-and-revenue-grew-8-3-in-q3-2026/?utm_source=openai))",
+      "url": "https://americanstaffing.net/research/asa-data-dashboard/"
     },
     {
       "tabs": [
@@ -103,12 +25,71 @@
       "tier": "IMPORTANT",
       "score": 78,
       "cat": "MARKET",
+      "title": "Job&Talent、AI導入で2026年EBITDA倍増見通しを公表",
+      "fact": "Job&Talentは12月10日、2026年のEBITDAが前年比で2倍超となる見通し、SG&A比率が売上高の11%から4%に低下したと発表。AIを使った面接・シフト計画・勤怠管理などを説明した。数値は同社発表。([jobandtalent.com](https://www.jobandtalent.com/news/jobandtalent-ai-transformation-ebitda-2026?utm_source=openai))",
+      "read": "人材サービスにAIを組み込むと、採用処理だけでなく運営コストや欠勤管理まで収益性に影響し得ることを示す事例。ただし、数値は企業自身の発表であり、独立検証済みの業界比較とは区別する。",
+      "action": "自社の採用・配置・勤怠業務について、AI導入前後のコスト、充足率、定着率を分けて測る。",
+      "source": "Job&Talent発表 ([jobandtalent.com](https://www.jobandtalent.com/news/jobandtalent-ai-transformation-ebitda-2026?utm_source=openai))",
+      "url": "https://www.jobandtalent.com/news/jobandtalent-ai-transformation-ebitda-2026"
+    },
+    {
+      "tabs": [
+        "market",
+        "ai",
+        "today"
+      ],
+      "tier": "IMPORTANT",
+      "score": 82,
+      "cat": "MARKET",
+      "title": "Recruit、HR AI企業BAKUTANを買収し人材データ接続を狙う",
+      "fact": "Dealroomの報道によると、Recruit傘下のIndeed Recruit Technologiesは12月1日、BAKUTANの全株式を取得。BAKUTAN OSは社内人材データを連携し、採用・配置・昇進・育成の意思決定を支援する。買収額は非公表と報じられている。([partners.dealroom.co](https://partners.dealroom.co/news/note/recruit-buys-hr-ai-startup-bakutan-to-link-hiring-and-workforce-data?utm_source=openai))",
+      "read": "社内の人材・組織データと外部採用市場の接続を目指す案件。Recruitが取り込むのは人員規模より、HRデータ統合の技術・顧客導入基盤・チームとみられる。買収後の統合状況は未確認。",
+      "action": "採用SaaS・人材紹介の競争軸を求人流通だけでなく、社内配置・育成データとの連携まで広げて評価する。",
+      "source": "Dealroom等の報道（一次発表の確認なし） ([partners.dealroom.co](https://partners.dealroom.co/news/note/recruit-buys-hr-ai-startup-bakutan-to-link-hiring-and-workforce-data?utm_source=openai))",
+      "url": "https://partners.dealroom.co/news/note/recruit-buys-hr-ai-startup-bakutan-to-link-hiring-and-workforce-data"
+    },
+    {
+      "tabs": [
+        "market",
+        "ai"
+      ],
+      "tier": "IMPORTANT",
+      "score": 76,
+      "cat": "MARKET",
       "title": "House of HR、採用AIエージェント技術をグループに取り込む",
-      "fact": "HiringAgentsは12月2日、House of HRに加わると発表。両社は2年間協業しており、採用の反復業務を担うAIエージェント技術を同社グループのイノベーション活動に取り込む。取引金額は発表資料に記載なし。",
-      "read": "人材会社が外部AIベンダーの利用にとどまらず、採用ワークフロー技術を自社運営に組み込む動き。日本のRPO・人材紹介会社も、候補者・顧客との関係業務に人員を振り向けるための内製／買収判断が課題となる。",
-      "action": "採用業務を候補者探索、連絡、面接調整などに分解し、AI委任可能な範囲と人の確認点を定義する。",
-      "source": "HiringAgents（発表）",
-      "url": "https://www.hiringagents.ai/"
+      "fact": "House of HRは12月2日、HiringAgentsの採用エージェント技術を自社エコシステムに迎えると発表。反復的な採用業務を支援し、リクルーターが候補者・顧客との関係構築に時間を使う構想を示した。金額や取得範囲の詳細は発表に記載されていない。([houseofhr.com](https://houseofhr.com/news/hiringagents-joins-house-of-hr/?utm_source=openai))",
+      "read": "人材サービス大手が、外部ベンダー利用にとどめず採用AI技術をグループ内に取り込む動き。実運用の規模や生産性効果はまだ公表されていない。",
+      "action": "自社開発・買収・外部調達を比較し、候補者接点を含む反復業務の自動化方針を決める。",
+      "source": "House of HR発表 ([houseofhr.com](https://houseofhr.com/news/hiringagents-joins-house-of-hr/?utm_source=openai))",
+      "url": "https://houseofhr.com/news/hiringagents-joins-house-of-hr/"
+    },
+    {
+      "tabs": [
+        "market"
+      ],
+      "tier": "IMPORTANT",
+      "score": 74,
+      "cat": "MARKET",
+      "title": "Talentech、Jobylon買収でエンタープライズ採用と北欧外販を強化",
+      "fact": "Talentechは12月4日、複数ブランド・複数国で採用する企業向けプラットフォームJobylonの買収を発表。Jobylonの創業CEOはTalentechのCROに就任し、同社は営業網を使ったBeneluxなどでの展開を説明した。買収額は非公表。([talentech.com](https://talentech.com/press/talentech-acquires-jobylon/?utm_source=openai))",
+      "read": "獲得対象は大企業向け採用機能、複数国の顧客基盤、経営人材。地域プラットフォームが専門機能を加えて規模を拡大する動きとして注目。",
+      "action": "日本のATS・採用支援事業でも、多拠点・多ブランド運用や候補者体験、導入後サポートを差別化要素として棚卸しする。",
+      "source": "Talentech発表 ([talentech.com](https://talentech.com/press/talentech-acquires-jobylon/?utm_source=openai))",
+      "url": "https://talentech.com/press/talentech-acquires-jobylon/"
+    },
+    {
+      "tabs": [
+        "market"
+      ],
+      "tier": "WATCH",
+      "score": 62,
+      "cat": "MARKET",
+      "title": "Hudson Talent Solutions、Cornerstone RPOを買収",
+      "fact": "Star Equity Holdingsは11月、傘下のHudson Talent Solutionsが米Richmond拠点のRPO事業者Cornerstone RPOを買収したと発表。HTSはRPO、タレントアドバイザリー、エグゼクティブサーチ、雇用主ブランディング、ソーシングなどの能力を掲げ、Cornerstoneの責任者は北米営業を担う。金額は非公表。([starequityholdings.gcs-web.com](https://starequityholdings.gcs-web.com/news-releases/news-release-details/stars-hudson-talent-solutions-business-acquires-cornerstone-rpo?utm_source=openai))",
+      "read": "獲得要素はRPOの顧客・営業基盤と採用戦略・実行の人材。HTSの既存サービス群と合わせ、北米のエンタープライズ顧客開拓を補完する狙いが明示されている。",
+      "action": "RPO事業の買収候補を、顧客契約だけでなく営業人材・案件遂行能力・既存サービスとのクロスセルで評価する。",
+      "source": "Star Equity Holdings発表 ([starequityholdings.gcs-web.com](https://starequityholdings.gcs-web.com/news-releases/news-release-details/stars-hudson-talent-solutions-business-acquires-cornerstone-rpo?utm_source=openai))",
+      "url": "https://starequityholdings.gcs-web.com/news-releases/news-release-details/stars-hudson-talent-solutions-business-acquires-cornerstone-rpo"
     },
     {
       "tabs": [
@@ -116,92 +97,90 @@
         "ai"
       ],
       "tier": "WATCH",
-      "score": 67,
+      "score": 61,
       "cat": "MARKET",
-      "title": "AI採用スタートアップKello、371万ドルのシード調達",
-      "fact": "インド・ベンガルールのKelloは、Peak XV主導で371万ドルを調達。Kunal Shah、Day Zero Venturesも参加し、同社は海外展開、検索技術開発、採用を使途として挙げた。",
-      "read": "公開情報を横断する人材検索を軸に、候補者発掘から初期接触・面接設定までを支援するサービス。日本市場への展開が発表されたわけではないが、候補者探索AIの資金調達と国際化は採用SaaS・サーチ業務の競争材料。",
-      "action": "候補者データの出所・更新性・利用条件を確認し、AIサーチ製品の比較基準に加える。",
-      "source": "ETEntrepreneur",
+      "title": "インドのKello、AI人材検索基盤拡大へ370万ドルのシード調達",
+      "fact": "Economic Times系媒体の12月16日報道によると、BengaluruのKelloはPeak XV主導で371万ドルを調達。世界の専門職を検索するAI採用プラットフォームの開発、海外展開、チーム拡大に充てるとしている。([entrepreneur.economictimes.indiatimes.com](https://entrepreneur.economictimes.indiatimes.com/amp/news/funding/kello-raises-3-7-mn-seed-funding-led-by-peak-xv/136783254?utm_source=openai))",
+      "read": "投資対象は求人広告より候補者発見・検索技術。候補者データの網羅性や精度の優位性は企業側の説明を含むため、独立評価とは分けて見る。",
+      "action": "採用ソーシング製品の評価では、検索精度だけでなくデータの出所・更新頻度・利用権限を確認する。",
+      "source": "Economic Times系媒体の報道 ([entrepreneur.economictimes.indiatimes.com](https://entrepreneur.economictimes.indiatimes.com/amp/news/funding/kello-raises-3-7-mn-seed-funding-led-by-peak-xv/136783254?utm_source=openai))",
       "url": "https://entrepreneur.economictimes.indiatimes.com/amp/news/funding/kello-raises-3-7-mn-seed-funding-led-by-peak-xv/136783254"
     },
     {
       "tabs": [
         "market",
-        "hr",
         "ai"
       ],
-      "tier": "IMPORTANT",
-      "score": 75,
+      "tier": "WATCH",
+      "score": 63,
       "cat": "MARKET",
-      "title": "Adecco調査：AI活用の成果は業務再設計・教育と連動",
-      "fact": "Adecco Groupが36カ国・地域の労働者40,500人を調査。業務再設計に参加した労働者の96％が環境変化への適応意欲を示し、参加していない層では29％。AI研修参加率は2025年77％から2026年67％に低下した。",
-      "read": "企業のAI導入支援ではツール導入だけでなく、現場参加・教育・職務再設計を含む提案が重要になる可能性がある。調査はAdeccoによる労働者調査であり、日本全体の代表値ではない。",
-      "action": "AI・人事変革案件の提案書に、業務再設計、現場参加、研修、効果測定の項目を明示する。",
-      "source": "The Adecco Group「Global Workforce of the Future 2026」",
-      "url": "https://www.adeccogroup.com/en/our-group/media/press-releases/global-workforce-of-the-future-study-2026"
+      "title": "PrismHR、HR・給与領域向け独自AIエンジンを発表",
+      "fact": "PrismHRは12月15日、給与、HR管理、コンプライアンス、勤怠などの製品知識を活用する複数モデル型AIエンジン「Prism Intelligence Models」を発表。アクセス管理、監査可能性、ガバナンス機能を挙げた。([prismhr.com](https://www.prismhr.com/press-releases/prism-intelligence-models-multi-model-announcement/?utm_source=openai))",
+      "read": "汎用AIをHR業務へ接続するだけでなく、業界特化知識とモデル振り分けを製品化する競争が進む。実際の顧客効果や性能比較は発表時点で確認できない。",
+      "action": "HR領域のAI導入では、回答品質に加え権限・監査ログ・個人情報の取り扱いを調達要件に含める。",
+      "source": "PrismHR発表 ([prismhr.com](https://www.prismhr.com/press-releases/prism-intelligence-models-multi-model-announcement/?utm_source=openai))",
+      "url": "https://www.prismhr.com/press-releases/prism-intelligence-models-multi-model-announcement/"
     },
     {
       "tabs": [
         "market",
-        "hr"
+        "ai"
+      ],
+      "tier": "IMPORTANT",
+      "score": 72,
+      "cat": "MARKET",
+      "title": "Dayforce、会話型面接AIのRibbon AI買収を発表",
+      "fact": "Dayforceは2026年10月、Ribbon AIを買収する契約を発表。取得予定の能力は、候補者への音声・動画による会話型AI面接で、採用面接を大規模に実施する機能。発表時点で買収完了日は示されていない。([dayforce.com](https://www.dayforce.com/who-we-are/newsroom/dayforce-to-acquire-ribbon-ai-inc-to-advance-agentic-recruiting?utm_source=openai))",
+      "read": "HCMプラットフォームが採用AIを内製機能として取り込み、既存の人事・給与・タレント基盤と接続する方向。日本企業にとっては、面接自動化の導入時に候補者体験・評価妥当性・人の判断範囲が論点となる。",
+      "action": "音声・動画面接AIのPoCでは、評価根拠、候補者への説明、例外時の人手対応を必須の検証項目にする。",
+      "source": "Dayforce発表 ([dayforce.com](https://www.dayforce.com/who-we-are/newsroom/dayforce-to-acquire-ribbon-ai-inc-to-advance-agentic-recruiting?utm_source=openai))",
+      "url": "https://www.dayforce.com/who-we-are/newsroom/dayforce-to-acquire-ribbon-ai-inc-to-advance-agentic-recruiting"
+    },
+    {
+      "tabs": [
+        "market",
+        "ai"
       ],
       "tier": "WATCH",
-      "score": 64,
+      "score": 59,
       "cat": "MARKET",
-      "title": "【WILD CARD】パーソルテンプスタッフ、細胞製造人材を研修から就業まで支援",
-      "fact": "パーソルテンプスタッフは12月15日、iPSポータルと再生・細胞医療、遺伝子治療分野の人材育成・就業支援を開始。研究・技術人材向けに約8週間の専門研修を行い、修了後はメーカーやCDMO等への就業につなげる。",
-      "read": "専門教育と人材紹介・派遣を連結し、経験者不足の領域で人材供給を作るモデル。市場規模は発表資料から確認できないが、医療・バイオの周辺人材サービスを広げる事例として注目。",
-      "action": "自社の専門職領域で、短期研修・資格支援と配属先開拓を組み合わせられる分野を洗い出す。",
-      "source": "パーソルテンプスタッフ",
-      "url": "https://www.tempstaff.co.jp/corporate/release/2026/20261215-12990.html"
+      "title": "SAP、企業計画プラットフォームPigment買収でAI計画機能を拡張へ",
+      "fact": "12月22日付の報道によると、SAPはフランスの企業計画プラットフォームPigmentの買収に合意。買収後は財務、サプライチェーン、人事などを含む計画機能をSAPのAI基盤に統合する構想で、完了予定は2027年上半期と報じられた。([itpro.com](https://www.itpro.com/business/acquisition/sap-to-acquire-ai-planning-platform-pigment?utm_source=openai))",
+      "read": "人事計画を採用・勤怠データだけでなく、全社の事業計画や要員需要予測へ接続する動きとして注目。HR専門製品の買収ではないため、HR市場への直接影響は今後の統合範囲次第。",
+      "action": "【WILD CARD】要員計画・スキル需要予測を、財務・事業計画システムとどう連携するか検討する。",
+      "source": "SAP案件に関する報道 ([itpro.com](https://www.itpro.com/business/acquisition/sap-to-acquire-ai-planning-platform-pigment?utm_source=openai))",
+      "url": "https://www.axios.com/2026/12/22/sap-pigment-erp"
     },
     {
       "tabs": [
         "policy",
-        "hr",
-        "today"
-      ],
-      "tier": "MUST READ",
-      "score": 85,
-      "cat": "POLICY",
-      "title": "厚労省審議会、労働市場のスキル情報整備と実践的人材育成を建議",
-      "fact": "労働政策審議会は12月21日、労働市場のインフラとなるスキル情報整備と実践的な人材育成の加速に関する報告を厚生労働大臣に建議。厚労省は内容を踏まえ、必要な法的整備や運用改善を検討するとした。",
-      "read": "現時点では建議であり、法改正・制度化が決定したものではない。具体化すれば、スキル可視化、職業訓練、求人・人材マッチングに関わる事業者のデータ整備が重要になる可能性がある。",
-      "action": "報告書の施策案を確認し、求人票・研修・人材データで扱うスキル項目と証明方法を棚卸しする。",
-      "source": "厚生労働省",
-      "url": "https://www.mhlw.go.jp/stf/newpage_78110.html"
-    },
-    {
-      "tabs": [
-        "ai",
-        "hr",
-        "today"
+        "hr"
       ],
       "tier": "IMPORTANT",
-      "score": 78,
-      "cat": "AI",
-      "title": "dodaチャレンジ、生成AIで推薦状作成を開始—配慮情報はAIに入力せず",
-      "fact": "パーソルダイバースは12月23日、障害者向け就職・転職サービス「dodaチャレンジ」で、本人との面談で確認した経験・強み・キャリア志向を生成AIで整理し、推薦状として企業に提供する取り組みを開始。障害に関する配慮事項は生成AIを介さず、本人が事前確認する。",
-      "read": "候補者への説明・本人確認とセンシティブ情報の分離を組み込んだ採用AIの実装例。採用支援各社は、効率化だけでなく情報の取り扱いと本人同意を設計に含める必要がある。",
-      "action": "生成AIを使う推薦・選考文書について、入力情報の区分、本人確認、修正・削除手順を定める。",
-      "source": "パーソルダイバース",
-      "url": "https://prtimes.com/a/?c=82189&f=d82189-139-2c2ca9c876dbaba361d3dfddc2c1288c.pdf&r=139"
+      "score": 75,
+      "cat": "POLICY",
+      "title": "厚労省の人材開発分科会、報告案などを12月21日に審議",
+      "fact": "厚生労働省は12月21日、第63回労働政策審議会人材開発分科会を開催し、人材開発分科会報告案、求職者支援訓練の特例措置の効果分析、新卒就職・採用活動ガイドラインの公表を議題・資料として掲載した。([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_78208.html?utm_source=openai))",
+      "read": "人材育成施策と採用活動ルールの確認材料。掲載情報だけでは、各議題の最終決定内容や企業への新たな義務を確定できない。",
+      "action": "議事資料と今後の公表内容を確認し、訓練事業・新卒採用支援の運用変更があるか追跡する。",
+      "source": "厚生労働省・審議会資料 ([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_78208.html?utm_source=openai))",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78208.html"
     },
     {
       "tabs": [
-        "hr",
-        "ai"
+        "policy",
+        "ai",
+        "hr"
       ],
-      "tier": "WATCH",
-      "score": 62,
-      "cat": "HR",
-      "title": "パーソル総研、2026–2027年の人事トレンドにAIによる育成阻害などを提示",
-      "fact": "パーソル総合研究所は12月1日発刊の機関誌で、企業人事へのアンケート・ヒアリングを基に「AIによる育成阻害」「働き方改革の再考」「黒字リストラの拡大」を人事トレンドとして取り上げた。",
-      "read": "研究所が提示した論点であり、全企業に共通する実証済みの発生傾向ではない。AIで若手の経験機会が減る懸念や人員再配置を、人材育成・組織設計と合わせて検討する材料になる。",
-      "action": "若手育成でAIに置き換えるタスクと、経験獲得のため人が担うタスクを区分する。",
-      "source": "パーソル総合研究所「HITO vol.26」",
-      "url": "https://rc.persol-group.co.jp/thinktank/hito/hito26/"
+      "tier": "IMPORTANT",
+      "score": 73,
+      "cat": "POLICY",
+      "title": "AI採用代行サービスの職業紹介該当性、厚労省に区分明確化の検討計画",
+      "fact": "厚生労働省が公開した2026年7月21日閣議決定の規制改革実施計画には、AI採用代行について、スカウト送信・AI面接・問い合わせ対応などの機能が職業紹介に該当するかを検討し、区分例の追記などを行う方針が記載されている。([mhlw.go.jp](https://www.mhlw.go.jp/content/12602000/001753782.pdf?utm_source=openai#page=38))",
+      "read": "採用AIの機能設計や提供形態によって、職業紹介事業の許可・運用要件との関係が問題になり得る。これは計画記載であり、個別サービスへの適用結論や最終的な区分明確化とは別。",
+      "action": "AI採用サービスの機能ごとに、求人情報提供・候補者推薦・選考実施・求職者対応の責任主体を整理し、最新の厚労省ガイダンスを確認する。",
+      "source": "厚生労働省・規制改革実施計画 ([mhlw.go.jp](https://www.mhlw.go.jp/content/12602000/001753782.pdf?utm_source=openai#page=38))",
+      "url": "https://www.mhlw.go.jp/content/12602000/001753782.pdf#page=38"
     }
   ]
 }
