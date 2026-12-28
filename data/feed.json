@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-27T09:16:00.594708+09:00",
+  "generated_at": "2026-12-28T09:26:14.692312+09:00",
   "model": "gpt-6-luna",
   "items": [
     {
       "tabs": [
-        "market",
-        "hr",
-        "ai"
+        "today",
+        "policy",
+        "hr"
       ],
       "tier": "MUST READ",
-      "score": 86,
-      "cat": "MARKET",
-      "title": "リクルート、HR AIのBAKUTANを完全子会社化",
-      "fact": "Indeed Recruit Technologiesは2026年12月1日、企業の人事業務を支援するAIプラットフォームを開発するBAKUTANの全株式を取得し、子会社化した。取得額は発表されていない。([indeedrecruit-technologies.com](https://www.indeedrecruit-technologies.com/en/newsroom/pressrelease/2026/1201_337/?utm_source=openai))",
-      "read": "採用市場の外部データに強いリクルートが、配置・登用・育成など社内人材領域のAI技術を取り込む動き。日本企業向けHRテックで、採用と社内人材活用の連携競争が強まる可能性がある。",
-      "action": "採用・タレントマネジメント製品のロードマップで、社内人材データと外部採用データの連携機能を比較する。",
-      "source": "Indeed Recruit Technologies公式発表（2026-12-01） ([indeedrecruit-technologies.com](https://www.indeedrecruit-technologies.com/en/newsroom/pressrelease/2026/1201_337/?utm_source=openai))",
-      "url": "https://www.indeedrecruit-technologies.com/en/newsroom/pressrelease/2026/1201_337/"
+      "score": 88,
+      "cat": "POLICY",
+      "title": "【12/25】雇用保険見直しの部会報告、早期再就職手当と離職票手続きの変更方向を提示",
+      "fact": "厚生労働省の雇用保険部会は12月25日、見直し報告書を公表。基本手当の給付水準は現時点で維持する一方、早期再就職時の手当を増やす方向や、賃金日額計算に使う賃金月を「最終月を除く直近3か月」とする方向を示した。雇止め離職者特例・地域延長給付は継続し、令和11年度末までとする方向。これは部会報告であり、法改正の成立・施行を意味しない。",
+      "read": "早期再就職支援と離職手続きの簡素化が制度化されれば、人材紹介・職業訓練・再就職支援の連携設計に影響し得る。施行時期や最終的な給付要件は、法案・省令の確定後に確認する。",
+      "action": "顧客向け説明や再就職支援サービスの制度前提を更新し、法案提出・成立と施行日を追跡する。",
+      "source": "厚生労働省・雇用保険部会報告 ([mhlw.go.jp](https://www.mhlw.go.jp/content/11601000/001786066.pdf?utm_source=openai#page=1))",
+      "url": "https://www.mhlw.go.jp/content/11601000/001786066.pdf"
     },
     {
       "tabs": [
@@ -25,13 +25,13 @@
       ],
       "tier": "MUST READ",
       "score": 84,
-      "cat": "MARKET",
-      "title": "kubell、採用代行・女性キャリア支援のmogを子会社化",
-      "fact": "kubellは2026年12月18日、女性向けキャリア支援「mog career」やRPOなどを手がけるmogの全株式取得を決定した。mogの会員基盤、採用支援のノウハウ、人材を、kubellのBPaaS・顧客接点と組み合わせる方針。株式譲渡は2027年1月1日予定。([prtimes.com](https://prtimes.com/main/html/rd/p/000000390.000013602.html?utm_source=openai))",
-      "read": "中小企業の業務代行基盤に、採用運用と女性人材の紹介ネットワークを加える日本国内の隣接領域M&A。RPOの提供力と、子育てと仕事を両立する人材の就業機会を一体で広げられるかが焦点。",
-      "action": "BPaaS顧客への採用支援クロスセル、mog会員の就業機会、RPOの供給体制を分けて統合KPIを設定する。",
-      "source": "kubell公式発表（2026-12-18） ([prtimes.com](https://prtimes.com/main/html/rd/p/000000390.000013602.html?utm_source=openai))",
-      "url": "https://prtimes.com/main/html/rd/p/000000390.000013602.html"
+      "cat": "M&A",
+      "title": "Airswift、NES Fircroft買収に合意—技術系人材ソリューションを統合へ",
+      "fact": "Gemspring Capitalは12月2日、傘下AirswiftがAEA InvestorsからNES Fircroftを買収する最終契約を締結したと発表。NES Fircroftはエネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー向けに、契約・正社員採用、マネージドソリューション、グローバルモビリティを提供し、約26,000人の契約人材と80超の拠点を持つ。金額非開示、規制当局の承認待ちで、完了までは別会社として運営する。",
+      "read": "技術系人材の供給網、顧客関係、専門領域、拠点を組み合わせる大型案件。日本企業にとっても、エネルギー・インフラ等の海外案件で、統合後の供給力やサービス範囲が調達先選定に影響する可能性がある。",
+      "action": "規制承認と統合後のブランド・拠点・契約人材供給体制を確認し、技術系人材の競合・提携候補リストを更新する。",
+      "source": "Gemspring Capital発表（PR Newswire） ([prnewswire.com](https://www.prnewswire.com/news-releases/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift-302954812.html?utm_source=openai))",
+      "url": "https://www.prnewswire.com/news-releases/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift-302954812.html"
     },
     {
       "tabs": [
@@ -40,43 +40,29 @@
       ],
       "tier": "MUST READ",
       "score": 82,
-      "cat": "MARKET",
-      "title": "Airswift、エンジニア人材大手NES Fircroftの買収に合意",
-      "fact": "NES Fircroftは2026年12月2日、Airswift側との株式譲渡契約を発表した。NES Fircroftはエネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー分野などの技術人材サービスを展開し、両社は取引完了後に統合される予定。規制当局の承認が必要で、完了時期は今後12か月以内の見込み。([nesfircroft.com](https://www.nesfircroft.com/investor-relations/?utm_source=openai))",
-      "read": "買収対象の技術人材供給力、顧客基盤、複数業界・地域の事業網をAirswiftに加える大型統合。日本でもエネルギー転換・インフラ案件の専門人材調達で、グローバル供給網を持つ競合の存在感が増す可能性がある。",
-      "action": "日本のエネルギー・インフラ顧客について、両社の既存契約、専門人材プール、地域別供給力への影響を確認する。",
-      "source": "NES Fircroft公式IR、Akastor開示（2026-12-02） ([nesfircroft.com](https://www.nesfircroft.com/investor-relations/?utm_source=openai))",
-      "url": "https://www.nesfircroft.com/investor-relations/"
+      "cat": "市場動向",
+      "title": "リクルートHD上期、HRテクノロジー売上がドル建て24.2%増—通期見通しも上振れ想定",
+      "fact": "リクルートHDの2026年度上期（2026年4〜9月）HRテクノロジー事業売上は、米ドル建てで前年同期比24.2%増の59.34億ドル。日本の売上は円建てで9.8%増の1,914億円。会社は上期実績を受け、HRテクノロジー事業の通期実績が8月公表の見通しを上回る想定とした一方、連結通期予想は据え置いた。",
+      "read": "日本国内の伸びと米国主導のグローバル成長を分けて見る必要がある。求人広告・採用支援事業者は、求人数だけでなく顧客単価や高付加価値サービスの浸透が競争指標となる。",
+      "action": "次回決算で日本事業の売上・顧客動向と、HRテクノロジーの通期修正有無を確認する。",
+      "source": "リクルートHD 2026年度第2四半期決算 ([recruit-holdings.com](https://recruit-holdings.com/en/ir/library/upload/recruit_202703Q2_summary_en/?utm_source=openai))",
+      "url": "https://recruit-holdings.com/en/ir/library/upload/recruit_202703Q2_summary_en/"
     },
     {
       "tabs": [
         "market",
+        "ai",
         "hr"
       ],
       "tier": "IMPORTANT",
-      "score": 79,
-      "cat": "MARKET",
-      "title": "パーソル、障害者向け推薦状の作成に生成AIを導入",
-      "fact": "パーソルダイバースは2026年12月23日、「dodaチャレンジ」で、本人とのキャリアカウンセリングをもとに、生成AIを使って経験・強み・スキル・志向性を推薦状に整理し企業へ提供する取り組みを開始した。推薦状は本人が事前確認する。([prtimes.com](https://prtimes.com/main/html/rd/p/000000139.000082189.html?utm_source=openai))",
-      "read": "専門性と個別配慮が必要な紹介業務で、文書化をAIが補助し、アドバイザーが対話に注力する設計。機微情報を扱う人材サービスで、本人確認を組み込んだAI運用が差別化要素になり得る。",
-      "action": "AI生成物の確認責任、本人の確認・同意、配慮事項の取扱いを含む運用手順を自社の採用支援業務と照合する。",
-      "source": "パーソルダイバース発表（2026-12-23） ([prtimes.com](https://prtimes.com/main/html/rd/p/000000139.000082189.html?utm_source=openai))",
-      "url": "https://prtimes.com/main/html/rd/p/000000139.000082189.html"
-    },
-    {
-      "tabs": [
-        "market",
-        "ai"
-      ],
-      "tier": "IMPORTANT",
       "score": 78,
-      "cat": "MARKET",
-      "title": "SAP、AI業務計画基盤Pigmentの買収に向け独占交渉",
-      "fact": "SAPとPigmentは2026年12月22日、SAPによるPigment買収に向けた独占交渉入りを発表した。計画では、財務・サプライチェーン・人事・調達・営業の計画領域をAIネイティブな基盤に統合する。取引条件は非公表で、規制承認などを条件に2027年前半の完了を見込む。([news.sap.com](https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/?utm_source=openai))",
-      "read": "買収が完了すれば、SAPは人員計画を含む全社計画機能とAIエージェントを自社業務基盤に取り込む。日本企業の人員計画・スキル計画SaaSやHRIS連携にも競争圧力となる可能性がある。",
-      "action": "人員計画の導入・刷新案件で、既存SAP環境との連携、シナリオ分析、データ統制要件を顧客に確認する。",
-      "source": "SAP公式発表（2026-12-22） ([news.sap.com](https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/?utm_source=openai))",
-      "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+      "cat": "AI・事業戦略",
+      "title": "パーソル、3年間でAIに190億円投資—マッチング進化と社内業務変革を重点化",
+      "fact": "パーソルHDはFY2026〜FY2028の3年間で累計190億円をAIに投資し、テクノロジー・データ基盤・人材への投資を通じて、累計330〜430億円のリターン創出を目指すと公表。重点施策にAIによるマッチング、AIソリューション外販、グループ横断のデータ基盤、社内AIエージェントの量産を挙げた。",
+      "read": "人材サービスの中核業務にAIを組み込み、社内効率化と外販の双方を狙う投資計画。目標値は会社計画であり、実現済みの効果ではない。",
+      "action": "投資額だけでなく、外販売上・マッチング生産性・人員配置への効果を今後の開示で追う。",
+      "source": "パーソルHD FY2026第2四半期説明資料 ([persol-group.co.jp](https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf?utm_source=openai#page=9))",
+      "url": "https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf"
     },
     {
       "tabs": [
@@ -85,28 +71,44 @@
       ],
       "tier": "IMPORTANT",
       "score": 78,
-      "cat": "MARKET",
-      "title": "24 Seven、シリコンバレーのIT・AI人材会社Ursusを買収",
-      "fact": "24 Sevenは2026年12月22日、IT・クリエイティブ人材会社Ursusの買収を発表した。Ursusはソフトウェア開発、データ、AI/ML、サイバーセキュリティなどの専門人材を扱い、エンタープライズ技術・AI企業を顧客とする。24 Sevenにとって15件目の買収。([prnewswire.com](https://www.prnewswire.com/news-releases/24-seven-acquires-staffing-firm-ursus-302972155.html?utm_source=openai))",
-      "read": "買収対象は西海岸の顧客接点と、技術・AI領域の候補者供給力。専門人材会社の連続買収により、複数職種を横断して採用支援を提供する競争が強まる可能性がある。",
-      "action": "日本のIT・AI人材紹介やRPOで、専門領域別の候補者プールと企業アカウントを拡大する提携・買収候補を棚卸しする。",
-      "source": "24 Seven発表（PR Newswire、2026-12-22） ([prnewswire.com](https://www.prnewswire.com/news-releases/24-seven-acquires-staffing-firm-ursus-302972155.html?utm_source=openai))",
-      "url": "https://www.prnewswire.com/news-releases/24-seven-acquires-staffing-firm-ursus-302972155.html"
+      "cat": "M&A",
+      "title": "パーソル、豪州ProgrammedをService Streamに譲渡へ—人材・施設管理事業を売却",
+      "fact": "パーソルHDは11月9日、豪州・NZで施設管理と人材サービスを行うProgrammedの全株式を、豪州Service Stream傘下へ譲渡する契約を締結。対象は傘下60社と約140拠点で、譲渡実行予定日は2027年3月1日、企業価値を基準とした譲渡価額見込みは9.75億豪ドル。",
+      "read": "豪州・NZの人材サービス顧客・拠点・運営能力を手放し、パーソルが事業ポートフォリオを再編する案件。国内顧客は、同社の海外事業構成や投資資源の振り向け先を見極めたい。",
+      "action": "クロージング後の連結範囲と、パーソルの国内人材・AI領域への資源配分を確認する。",
+      "source": "パーソルHD開示 ([persol-group.co.jp](https://www.persol-group.co.jp/en/ir/upload_file/m009-/20261109_release_SubsidiaryTransferEN.pdf?utm_source=openai#page=1))",
+      "url": "https://www.persol-group.co.jp/en/ir/upload_file/m009-/20261109_release_SubsidiaryTransferEN.pdf"
     },
     {
       "tabs": [
         "market",
+        "hr"
+      ],
+      "tier": "IMPORTANT",
+      "score": 77,
+      "cat": "M&A",
+      "title": "Upwork傘下Lifted、WorkMotionを約1.297億ドルで買収—30超の国のEOR機能を内製化",
+      "fact": "Upworkの開示によると、子会社Liftedは10月30日、ドイツの雇用代行（EOR）事業者WorkMotionの全株式を約1億2,970万ドルの現金で取得した。WorkMotionは30超の国で人材を直接雇用できる機能を持ち、Upworkは企業向けサービス強化と第三者EORへの依存低減を買収目的としている。",
+      "read": "人材マーケットプレイスがEOR機能を取り込み、越境人材の採用から雇用・労務までを束ねる動き。日本企業の海外採用でも、現地法人を持たない雇用手段の選択肢・価格競争に影響し得る。",
+      "action": "海外採用案件では、EORの対象国、雇用主体、料金、労務責任の分担を各社比較する。",
+      "source": "Upwork 2026年第3四半期決算・10-Q ([investors.upwork.com](https://investors.upwork.com/news-releases/news-release-details/upwork-reports-third-quarter-2026-financial-results?utm_source=openai))",
+      "url": "https://investors.upwork.com/news-releases/news-release-details/upwork-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "tabs": [
+        "market",
+        "ai",
         "hr"
       ],
       "tier": "IMPORTANT",
       "score": 75,
-      "cat": "MARKET",
-      "title": "【WILD CARD】エスプール、障害福祉・就労支援のミチルワを子会社化へ",
-      "fact": "エスプールは2026年12月18日、療育、就労支援、就労定着支援などを全国278拠点で展開するミチルワグループの全株式取得を決議した。エスプールの障害者雇用支援の企業ネットワークと、ミチルワの地域ネットワーク・福祉専門性を組み合わせる計画で、譲渡実行は2027年1月20日予定。([spool.co.jp](https://www.spool.co.jp/news/9-df6h7fo7fo/?utm_source=openai))",
-      "read": "人材紹介・派遣の直接競合ではないが、就労支援から企業雇用・定着までの接続を強化する隣接市場の統合。障害者雇用の支援需要や雇用後の定着支援を広げる動きとして注目。",
-      "action": "障害者雇用の顧客企業に、採用後の職場設計・定着支援まで含む協業余地を確認する。",
-      "source": "エスプール公式発表（2026-12-18） ([spool.co.jp](https://www.spool.co.jp/news/9-df6h7fo7fo/?utm_source=openai))",
-      "url": "https://www.spool.co.jp/news/9-df6h7fo7fo/"
+      "cat": "人材市場",
+      "title": "SThree FY26、純手数料収入4%減も契約新規受注は3四半期連続増—AI業務基盤を展開",
+      "fact": "SThreeの2026年度（11月30日終了）取引アップデートでは、グループ純手数料収入が前年比4%減。契約新規受注は通期で前年を上回り、3四半期連続で増加、契約人材の受注残は3%増の1億4,300万ポンド。人間主導のAI業務基盤は英国で稼働し、米国で展開を開始した。",
+      "read": "専門人材市場では売上回復に先行して新規受注が改善する兆候がある一方、純手数料収入はなお前年割れ。AI基盤の導入は、専門人材コンサルティングの生産性向上策として注視対象。",
+      "action": "2027年1月26日の通期決算で地域別収入、受注残の売上転換、AI導入効果の開示を確認する。",
+      "source": "SThree FY26取引アップデート ([sthree.com](https://www.sthree.com/en-gb/press/2026/positive-new-business-momentum-ai-operating-system-marks-next-stage-of-transformation/?utm_source=openai))",
+      "url": "https://www.sthree.com/en-gb/press/2026/positive-new-business-momentum-ai-operating-system-marks-next-stage-of-transformation/"
     },
     {
       "tabs": [
@@ -114,90 +116,91 @@
         "hr"
       ],
       "tier": "IMPORTANT",
-      "score": 74,
-      "cat": "MARKET",
-      "title": "SHRM、労働力分析・雇用コンプライアンスのDCI Consultingを買収",
-      "fact": "SHRMは2026年12月、DCI Consulting Groupの買収を発表した。DCIが持つ労働力分析、雇用コンプライアンス、HRリスク管理の機能と、選考妥当性・報酬公平性・AIバイアス評価などの専門性をSHRMに加える。([shrm.org](https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig?utm_source=openai))",
-      "read": "人事団体が知識提供に加え、分析・法令対応・AI評価の専門サービスを取り込む動き。日本のHRコンサルでも、人的資本データ支援とAI採用のリスク評価を一体で提供する競争につながる可能性がある。",
-      "action": "AI採用や人的資本開示の提案に、バイアス検証・選考妥当性・雇用法令対応を組み込めるか検討する。",
-      "source": "SHRM公式発表（2026-12-01） ([shrm.org](https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig?utm_source=openai))",
-      "url": "https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig"
-    },
-    {
-      "tabs": [
-        "market",
-        "hr",
-        "ai"
-      ],
-      "tier": "IMPORTANT",
-      "score": 72,
-      "cat": "MARKET",
-      "title": "Talentech、複数国・複数ブランド採用のJobylonを買収",
-      "fact": "北欧HRテック企業Talentechは2026年12月4日、企業向け採用プラットフォームJobylonの買収を発表した。Jobylonの複数ブランド・複数国での採用管理機能とエンタープライズ顧客基盤を加え、北欧・ベネルクス地域での展開を強化する。JobylonのCEOはTalentechの最高収益責任者に就任する。([prnewswire.com](https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html?utm_source=openai))",
-      "read": "中堅・大企業向けATS/HCMの地域統合と、複雑な多国籍採用への対応力強化。海外拠点を持つ日本企業にとって、候補者体験や採用分析を複数国で統一できる製品の選択肢が広がる可能性がある。",
-      "action": "多国籍採用の顧客に、ATSの国別対応、ブランド管理、採用分析の一元化ニーズを確認する。",
-      "source": "Talentech発表（PR Newswire、2026-12-04） ([prnewswire.com](https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html?utm_source=openai))",
+      "score": 73,
+      "cat": "M&A",
+      "title": "Talentech、Jobylonを買収—多ブランド・多国採用の企業向け機能と顧客基盤を獲得",
+      "fact": "Talentechは12月4日、欧州企業向け採用プラットフォームJobylonの買収を発表。Jobylonは複数ブランド・複数国の採用管理と分析機能を提供し、顧客にはKPMG、Kesko、Scandic Hotelsなどが含まれる。共同創業者兼CEOのAref Abedi氏はTalentechの最高売上責任者に就任する。",
+      "read": "北欧・ベネルクスのHRテック基盤が、エンタープライズ採用と多国運用へ拡張。日本のグローバル採用SaaSでも、地域展開力と大企業向け機能の組み合わせが差別化要因となり得る。",
+      "action": "既存顧客契約・製品継続の扱いと、統合後の多国採用・CRM・学習機能の提供範囲を確認する。",
+      "source": "Talentech発表 ([prnewswire.com](https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html?utm_source=openai))",
       "url": "https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html"
     },
     {
       "tabs": [
         "market",
-        "ai"
-      ],
-      "tier": "IMPORTANT",
-      "score": 68,
-      "cat": "MARKET",
-      "title": "AI採用検索のKello、Peak XV主導で371万ドルのシード調達",
-      "fact": "Economic Times報道によると、インド・ベンガルールのAI採用スタートアップKelloは2026年12月、Peak XV主導で371万ドルを調達した。会社側は、公開情報を使った専門人材検索基盤の拡張、海外展開、採用を資金使途としている。([entrepreneur.economictimes.indiatimes.com](https://entrepreneur.economictimes.indiatimes.com/news/funding/kello-raises-3-7-mn-seed-funding-led-by-peak-xv/136783254?utm_source=openai))",
-      "read": "求人広告経由だけでなく、公開プロフィール等から候補者を探索するAIソーシングへの投資。日本企業が海外・希少職種を採用する際、候補者データの網羅性と情報利用の適法性が比較軸になる。",
-      "action": "海外採用でAIソーシングを試す場合、情報源、更新頻度、候補者への連絡方法、データ利用条件を検証する。",
-      "source": "Economic Times報道（2026-12-16、会社発表に基づく） ([entrepreneur.economictimes.indiatimes.com](https://entrepreneur.economictimes.indiatimes.com/news/funding/kello-raises-3-7-mn-seed-funding-led-by-peak-xv/136783254?utm_source=openai))",
-      "url": "https://entrepreneur.economictimes.indiatimes.com/news/funding/kello-raises-3-7-mn-seed-funding-led-by-peak-xv/136783254"
-    },
-    {
-      "tabs": [
-        "today",
+        "ai",
         "hr"
       ],
       "tier": "IMPORTANT",
-      "score": 70,
-      "cat": "HR",
-      "title": "26卒入社半年調査、勤務先満足度と制度充実・ロールモデルの関連を報告",
-      "fact": "マイナビは2026年12月21日、26年卒入社半年後調査を公表した。回答者は515人。勤務先満足度が高い層と低い層の比較では、フレックスタイム制の充実実感の差が25.2ポイントで最大だった。([career-research.mynavi.jp](https://career-research.mynavi.jp/reserch/20261217_117732/?utm_source=openai))",
-      "read": "調査結果は相関の報告であり、制度が満足度を引き上げた因果を示すものではない。若手の定着施策を処遇だけでなく、柔軟な勤務制度や職場内の成長モデルと併せて評価する材料になる。",
-      "action": "若手社員の満足度・離職意向を、勤務制度の利用実態やロールモデル認知と突き合わせて確認する。",
-      "source": "マイナビ調査、HRプロ報道（2026-12-21発表、12-24掲載） ([career-research.mynavi.jp](https://career-research.mynavi.jp/reserch/20261217_117732/?utm_source=openai))",
-      "url": "https://career-research.mynavi.jp/reserch/20261217_117732/"
+      "score": 72,
+      "cat": "M&A",
+      "title": "House of HR、HiringAgentsのAI採用技術を取得—反復業務を自社採用業務へ組み込み",
+      "fact": "House of HRは12月2日、AI採用技術を持つHiringAgentsがグループに加わったと発表。両社は約2年間協業しており、HiringAgentsのエージェント技術をグループのイノベーション活動に取り込む。取引金額などの詳細は公表していない。",
+      "read": "人材サービス会社が採用AIを外部製品として提供するだけでなく、自社の採用オペレーションに取り込む事例。日本の人材会社でも、AIベンダーとの協業実績を買収・内製化へ進めるかが論点となる。",
+      "action": "導入範囲、採用担当者の業務配分、候補者データの管理方法について追加開示を追う。",
+      "source": "House of HR公式発表 ([houseofhr.com](https://houseofhr.com/news/hiringagents-joins-house-of-hr/?utm_source=openai))",
+      "url": "https://houseofhr.com/news/hiringagents-joins-house-of-hr/"
     },
     {
       "tabs": [
-        "policy",
+        "market",
         "hr"
       ],
-      "tier": "IMPORTANT",
-      "score": 78,
-      "cat": "POLICY",
-      "title": "カリフォルニア州、AI起因の人員削減に関するCal-WARN通知を2027年1月1日から拡充",
-      "fact": "カリフォルニア州労働当局の2027年新法案内は、AIまたは自動化技術が雇用ポジションを置き換えることが主因となる一定の大量解雇・移転・雇用終了について、通知に技術置換に関する情報を追加するSB 951を掲載している。施行日は2027年1月1日。([dir.ca.gov](https://www.dir.ca.gov/DLSE/LCO-Letter-to-Employers-New-Laws-2027.pdf?utm_source=openai#page=3))",
-      "read": "カリフォルニア州で雇用する日本企業や、同州企業の人員計画を支援するRPO・HRコンサルに影響し得る。人員削減の理由と自動化対象業務の記録、通知プロセスを年明け前に確認する必要がある。",
-      "action": "カリフォルニア拠点の顧客に、AI・自動化関連の人員削減判断とCal-WARN通知の社内承認フローを確認する。",
-      "source": "California Department of Industrial Relations公式資料（2026-12-22） ([dir.ca.gov](https://www.dir.ca.gov/DLSE/LCO-Letter-to-Employers-New-Laws-2027.pdf?utm_source=openai#page=3))",
-      "url": "https://www.dir.ca.gov/DLSE/LCO-Letter-to-Employers-New-Laws-2027.pdf"
+      "tier": "WATCH",
+      "score": 64,
+      "cat": "M&A",
+      "title": "Vensure、2026年に12件の買収を完了—累計115件、職場従業員10万人超を追加",
+      "fact": "Vensure Employer Solutionsは12月17日、累計115件目の買収完了を発表。2026年は給与計算、HCM、フランチャイズ、グローバルIT調達、PEO、人材関連サービスなど12件を完了し、これらの買収で職場従業員10万人超を加えたと説明した。個別の対象企業や取引金額は当該発表に記載されていない。",
+      "read": "HR/HCM・BPO領域で買収を重ね、顧客接点と周辺サービスを束ねるロールアップの規模を示す発表。ただし、個別買収の寄与や統合効果はこの開示だけでは判断できない。",
+      "action": "次の個別案件で、買収対象の顧客・サービス・地域と統合後の提供体制を確認する。",
+      "source": "Vensure公式発表 ([vensure.com](https://vensure.com/resources/press-release/vensure-completes-115th-acquisition/?utm_source=openai))",
+      "url": "https://vensure.com/resources/press-release/vensure-completes-115th-acquisition/"
     },
     {
       "tabs": [
-        "policy",
+        "market",
         "hr"
       ],
-      "tier": "IMPORTANT",
-      "score": 75,
-      "cat": "POLICY",
-      "title": "政府、特定技能・育成就労の運用方針を改定",
-      "fact": "出入国在留管理庁によると、政府は2026年12月15日、特定技能および育成就労制度の運用方針の改定を閣議決定した。育成就労に新たな産業分野を設け、空港グランドハンドリングの職種を定めたほか、豪雪地域の除雪作業を関連業務として整理した。([moj.go.jp](https://www.moj.go.jp/isa/applications/ssw/2026.12.15.kakugikettei_00001.html?utm_source=openai))",
-      "read": "外国人材の受入れ可能な職種・業務の見直しは、採用計画や登録支援・人材紹介の対象市場に影響する。日本の人手不足分野を扱う事業者は、制度の正式な運用要件と開始時期を継続確認したい。",
-      "action": "特定技能・育成就労を扱う顧客向けに、改定後の対象分野、職種、受入れ手続きの確認タスクを設定する。",
-      "source": "出入国在留管理庁公式発表（2026-12-15） ([moj.go.jp](https://www.moj.go.jp/isa/applications/ssw/2026.12.15.kakugikettei_00001.html?utm_source=openai))",
-      "url": "https://www.moj.go.jp/isa/applications/ssw/2026.12.15.kakugikettei_00001.html"
+      "tier": "WATCH",
+      "score": 63,
+      "cat": "市場動向",
+      "title": "Randstad Q3、売上61億ユーロ・EBITA2.11億ユーロ—75%の事業が成長圏と説明",
+      "fact": "Randstadは2026年第3四半期売上を61億ユーロ、EBITAを2億1,100万ユーロと公表し、EBITAは前年同期比10%増。会社は「事業の75%が成長している」と説明し、10月初旬の業務量トレンドも改善したとしている。",
+      "read": "世界大手の売上・利益が改善し、成長領域への営業資源配分を強めている。日本の人材企業は、総売上だけでなく専門領域・大口顧客別の回復度や利益率の差を比較したい。",
+      "action": "次回決算で地域別・職種別の伸びと、成長領域の利益寄与を確認する。",
+      "source": "Randstad Q3 2026決算発表・説明会 ([randstad.com](https://www.randstad.com/press/2026/q3-2026-continued-top-line-momentum-drives-double-digit-profit-growth/?utm_source=openai))",
+      "url": "https://www.randstad.com/press/2026/q3-2026-continued-top-line-momentum-drives-double-digit-profit-growth/"
+    },
+    {
+      "tabs": [
+        "market",
+        "ai",
+        "hr"
+      ],
+      "tier": "WATCH",
+      "score": 62,
+      "cat": "市場動向",
+      "title": "Adecco Q3、オーガニック売上3.7%増—エージェント型AI展開と追加コスト削減を計画",
+      "fact": "Adecco Groupは2026年第3四半期のオーガニック売上が前年同期比3.7%増、調整後EBITAが2億1,300万ユーロと発表。組織簡素化により2027年第3四半期までに年率7,500万ユーロの追加コスト削減を目指し、エージェント型AIを大規模展開すると説明した。",
+      "read": "売上成長と同時に組織簡素化・AI導入を進める計画。日本の採用・人材サービス会社にとっても、AI投資の評価では導入数よりも生産性や利益率への反映が重要になる。",
+      "action": "2027年に向けて、計画した削減額の実現状況とAI利用の業務・顧客への適用範囲を追う。",
+      "source": "Adecco Group Q3 2026決算発表 ([adeccogroup.com](https://www.adeccogroup.com/-/media/Project/Adecco-Group/AdeccoGroup/PDF-Files/2026-Nov/Q3-2026-Result.pdf?utm_source=openai#page=1))",
+      "url": "https://www.adeccogroup.com/-/media/Project/Adecco-Group/AdeccoGroup/PDF-Files/2026-Nov/Q3-2026-Result.pdf"
+    },
+    {
+      "tabs": [
+        "market",
+        "hr"
+      ],
+      "tier": "WATCH",
+      "score": 61,
+      "cat": "市場動向",
+      "title": "ManpowerGroup Q3売上4%増、米国Manpowerと北欧が牽引—米国Experisも成長に転換",
+      "fact": "ManpowerGroupの2026年第3四半期売上は48億ドルで、報告ベース前年比4%増。会社は米国Manpowerの強さ、北欧の売上・利益改善、米国Experisの成長転換を挙げた。",
+      "read": "地域・ブランド間で回復度に差があることを示す決算。日本企業が海外人材市場を評価する際も、単一の世界景気指標ではなく、職種・地域別の動きを見る必要がある。",
+      "action": "次回決算でExperisの成長継続と地域別マージン、構造改革コストの進捗を確認する。",
+      "source": "ManpowerGroup公式決算発表 ([manpowergroup.com](https://www.manpowergroup.com/en/news-releases/news/manpowergroup-reports-3rd-quarter-2026-results?utm_source=openai))",
+      "url": "https://www.manpowergroup.com/en/news-releases/news/manpowergroup-reports-3rd-quarter-2026-results"
     }
   ]
 }

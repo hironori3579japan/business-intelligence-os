@@ -1,6 +1,209 @@
 {
   "days": [
     {
+      "date": "2026-12-27",
+      "generated_at": "2026-12-27T09:16:00.594708+09:00",
+      "items": [
+        {
+          "tabs": [
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "MUST READ",
+          "score": 86,
+          "cat": "MARKET",
+          "title": "リクルート、HR AIのBAKUTANを完全子会社化",
+          "fact": "Indeed Recruit Technologiesは2026年12月1日、企業の人事業務を支援するAIプラットフォームを開発するBAKUTANの全株式を取得し、子会社化した。取得額は発表されていない。([indeedrecruit-technologies.com](https://www.indeedrecruit-technologies.com/en/newsroom/pressrelease/2026/1201_337/?utm_source=openai))",
+          "read": "採用市場の外部データに強いリクルートが、配置・登用・育成など社内人材領域のAI技術を取り込む動き。日本企業向けHRテックで、採用と社内人材活用の連携競争が強まる可能性がある。",
+          "action": "採用・タレントマネジメント製品のロードマップで、社内人材データと外部採用データの連携機能を比較する。",
+          "source": "Indeed Recruit Technologies公式発表（2026-12-01） ([indeedrecruit-technologies.com](https://www.indeedrecruit-technologies.com/en/newsroom/pressrelease/2026/1201_337/?utm_source=openai))",
+          "url": "https://www.indeedrecruit-technologies.com/en/newsroom/pressrelease/2026/1201_337/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 84,
+          "cat": "MARKET",
+          "title": "kubell、採用代行・女性キャリア支援のmogを子会社化",
+          "fact": "kubellは2026年12月18日、女性向けキャリア支援「mog career」やRPOなどを手がけるmogの全株式取得を決定した。mogの会員基盤、採用支援のノウハウ、人材を、kubellのBPaaS・顧客接点と組み合わせる方針。株式譲渡は2027年1月1日予定。([prtimes.com](https://prtimes.com/main/html/rd/p/000000390.000013602.html?utm_source=openai))",
+          "read": "中小企業の業務代行基盤に、採用運用と女性人材の紹介ネットワークを加える日本国内の隣接領域M&A。RPOの提供力と、子育てと仕事を両立する人材の就業機会を一体で広げられるかが焦点。",
+          "action": "BPaaS顧客への採用支援クロスセル、mog会員の就業機会、RPOの供給体制を分けて統合KPIを設定する。",
+          "source": "kubell公式発表（2026-12-18） ([prtimes.com](https://prtimes.com/main/html/rd/p/000000390.000013602.html?utm_source=openai))",
+          "url": "https://prtimes.com/main/html/rd/p/000000390.000013602.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 82,
+          "cat": "MARKET",
+          "title": "Airswift、エンジニア人材大手NES Fircroftの買収に合意",
+          "fact": "NES Fircroftは2026年12月2日、Airswift側との株式譲渡契約を発表した。NES Fircroftはエネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー分野などの技術人材サービスを展開し、両社は取引完了後に統合される予定。規制当局の承認が必要で、完了時期は今後12か月以内の見込み。([nesfircroft.com](https://www.nesfircroft.com/investor-relations/?utm_source=openai))",
+          "read": "買収対象の技術人材供給力、顧客基盤、複数業界・地域の事業網をAirswiftに加える大型統合。日本でもエネルギー転換・インフラ案件の専門人材調達で、グローバル供給網を持つ競合の存在感が増す可能性がある。",
+          "action": "日本のエネルギー・インフラ顧客について、両社の既存契約、専門人材プール、地域別供給力への影響を確認する。",
+          "source": "NES Fircroft公式IR、Akastor開示（2026-12-02） ([nesfircroft.com](https://www.nesfircroft.com/investor-relations/?utm_source=openai))",
+          "url": "https://www.nesfircroft.com/investor-relations/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 79,
+          "cat": "MARKET",
+          "title": "パーソル、障害者向け推薦状の作成に生成AIを導入",
+          "fact": "パーソルダイバースは2026年12月23日、「dodaチャレンジ」で、本人とのキャリアカウンセリングをもとに、生成AIを使って経験・強み・スキル・志向性を推薦状に整理し企業へ提供する取り組みを開始した。推薦状は本人が事前確認する。([prtimes.com](https://prtimes.com/main/html/rd/p/000000139.000082189.html?utm_source=openai))",
+          "read": "専門性と個別配慮が必要な紹介業務で、文書化をAIが補助し、アドバイザーが対話に注力する設計。機微情報を扱う人材サービスで、本人確認を組み込んだAI運用が差別化要素になり得る。",
+          "action": "AI生成物の確認責任、本人の確認・同意、配慮事項の取扱いを含む運用手順を自社の採用支援業務と照合する。",
+          "source": "パーソルダイバース発表（2026-12-23） ([prtimes.com](https://prtimes.com/main/html/rd/p/000000139.000082189.html?utm_source=openai))",
+          "url": "https://prtimes.com/main/html/rd/p/000000139.000082189.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "MARKET",
+          "title": "SAP、AI業務計画基盤Pigmentの買収に向け独占交渉",
+          "fact": "SAPとPigmentは2026年12月22日、SAPによるPigment買収に向けた独占交渉入りを発表した。計画では、財務・サプライチェーン・人事・調達・営業の計画領域をAIネイティブな基盤に統合する。取引条件は非公表で、規制承認などを条件に2027年前半の完了を見込む。([news.sap.com](https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/?utm_source=openai))",
+          "read": "買収が完了すれば、SAPは人員計画を含む全社計画機能とAIエージェントを自社業務基盤に取り込む。日本企業の人員計画・スキル計画SaaSやHRIS連携にも競争圧力となる可能性がある。",
+          "action": "人員計画の導入・刷新案件で、既存SAP環境との連携、シナリオ分析、データ統制要件を顧客に確認する。",
+          "source": "SAP公式発表（2026-12-22） ([news.sap.com](https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/?utm_source=openai))",
+          "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "MARKET",
+          "title": "24 Seven、シリコンバレーのIT・AI人材会社Ursusを買収",
+          "fact": "24 Sevenは2026年12月22日、IT・クリエイティブ人材会社Ursusの買収を発表した。Ursusはソフトウェア開発、データ、AI/ML、サイバーセキュリティなどの専門人材を扱い、エンタープライズ技術・AI企業を顧客とする。24 Sevenにとって15件目の買収。([prnewswire.com](https://www.prnewswire.com/news-releases/24-seven-acquires-staffing-firm-ursus-302972155.html?utm_source=openai))",
+          "read": "買収対象は西海岸の顧客接点と、技術・AI領域の候補者供給力。専門人材会社の連続買収により、複数職種を横断して採用支援を提供する競争が強まる可能性がある。",
+          "action": "日本のIT・AI人材紹介やRPOで、専門領域別の候補者プールと企業アカウントを拡大する提携・買収候補を棚卸しする。",
+          "source": "24 Seven発表（PR Newswire、2026-12-22） ([prnewswire.com](https://www.prnewswire.com/news-releases/24-seven-acquires-staffing-firm-ursus-302972155.html?utm_source=openai))",
+          "url": "https://www.prnewswire.com/news-releases/24-seven-acquires-staffing-firm-ursus-302972155.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 75,
+          "cat": "MARKET",
+          "title": "【WILD CARD】エスプール、障害福祉・就労支援のミチルワを子会社化へ",
+          "fact": "エスプールは2026年12月18日、療育、就労支援、就労定着支援などを全国278拠点で展開するミチルワグループの全株式取得を決議した。エスプールの障害者雇用支援の企業ネットワークと、ミチルワの地域ネットワーク・福祉専門性を組み合わせる計画で、譲渡実行は2027年1月20日予定。([spool.co.jp](https://www.spool.co.jp/news/9-df6h7fo7fo/?utm_source=openai))",
+          "read": "人材紹介・派遣の直接競合ではないが、就労支援から企業雇用・定着までの接続を強化する隣接市場の統合。障害者雇用の支援需要や雇用後の定着支援を広げる動きとして注目。",
+          "action": "障害者雇用の顧客企業に、採用後の職場設計・定着支援まで含む協業余地を確認する。",
+          "source": "エスプール公式発表（2026-12-18） ([spool.co.jp](https://www.spool.co.jp/news/9-df6h7fo7fo/?utm_source=openai))",
+          "url": "https://www.spool.co.jp/news/9-df6h7fo7fo/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 74,
+          "cat": "MARKET",
+          "title": "SHRM、労働力分析・雇用コンプライアンスのDCI Consultingを買収",
+          "fact": "SHRMは2026年12月、DCI Consulting Groupの買収を発表した。DCIが持つ労働力分析、雇用コンプライアンス、HRリスク管理の機能と、選考妥当性・報酬公平性・AIバイアス評価などの専門性をSHRMに加える。([shrm.org](https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig?utm_source=openai))",
+          "read": "人事団体が知識提供に加え、分析・法令対応・AI評価の専門サービスを取り込む動き。日本のHRコンサルでも、人的資本データ支援とAI採用のリスク評価を一体で提供する競争につながる可能性がある。",
+          "action": "AI採用や人的資本開示の提案に、バイアス検証・選考妥当性・雇用法令対応を組み込めるか検討する。",
+          "source": "SHRM公式発表（2026-12-01） ([shrm.org](https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig?utm_source=openai))",
+          "url": "https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 72,
+          "cat": "MARKET",
+          "title": "Talentech、複数国・複数ブランド採用のJobylonを買収",
+          "fact": "北欧HRテック企業Talentechは2026年12月4日、企業向け採用プラットフォームJobylonの買収を発表した。Jobylonの複数ブランド・複数国での採用管理機能とエンタープライズ顧客基盤を加え、北欧・ベネルクス地域での展開を強化する。JobylonのCEOはTalentechの最高収益責任者に就任する。([prnewswire.com](https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html?utm_source=openai))",
+          "read": "中堅・大企業向けATS/HCMの地域統合と、複雑な多国籍採用への対応力強化。海外拠点を持つ日本企業にとって、候補者体験や採用分析を複数国で統一できる製品の選択肢が広がる可能性がある。",
+          "action": "多国籍採用の顧客に、ATSの国別対応、ブランド管理、採用分析の一元化ニーズを確認する。",
+          "source": "Talentech発表（PR Newswire、2026-12-04） ([prnewswire.com](https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html?utm_source=openai))",
+          "url": "https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 68,
+          "cat": "MARKET",
+          "title": "AI採用検索のKello、Peak XV主導で371万ドルのシード調達",
+          "fact": "Economic Times報道によると、インド・ベンガルールのAI採用スタートアップKelloは2026年12月、Peak XV主導で371万ドルを調達した。会社側は、公開情報を使った専門人材検索基盤の拡張、海外展開、採用を資金使途としている。([entrepreneur.economictimes.indiatimes.com](https://entrepreneur.economictimes.indiatimes.com/news/funding/kello-raises-3-7-mn-seed-funding-led-by-peak-xv/136783254?utm_source=openai))",
+          "read": "求人広告経由だけでなく、公開プロフィール等から候補者を探索するAIソーシングへの投資。日本企業が海外・希少職種を採用する際、候補者データの網羅性と情報利用の適法性が比較軸になる。",
+          "action": "海外採用でAIソーシングを試す場合、情報源、更新頻度、候補者への連絡方法、データ利用条件を検証する。",
+          "source": "Economic Times報道（2026-12-16、会社発表に基づく） ([entrepreneur.economictimes.indiatimes.com](https://entrepreneur.economictimes.indiatimes.com/news/funding/kello-raises-3-7-mn-seed-funding-led-by-peak-xv/136783254?utm_source=openai))",
+          "url": "https://entrepreneur.economictimes.indiatimes.com/news/funding/kello-raises-3-7-mn-seed-funding-led-by-peak-xv/136783254"
+        },
+        {
+          "tabs": [
+            "today",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 70,
+          "cat": "HR",
+          "title": "26卒入社半年調査、勤務先満足度と制度充実・ロールモデルの関連を報告",
+          "fact": "マイナビは2026年12月21日、26年卒入社半年後調査を公表した。回答者は515人。勤務先満足度が高い層と低い層の比較では、フレックスタイム制の充実実感の差が25.2ポイントで最大だった。([career-research.mynavi.jp](https://career-research.mynavi.jp/reserch/20261217_117732/?utm_source=openai))",
+          "read": "調査結果は相関の報告であり、制度が満足度を引き上げた因果を示すものではない。若手の定着施策を処遇だけでなく、柔軟な勤務制度や職場内の成長モデルと併せて評価する材料になる。",
+          "action": "若手社員の満足度・離職意向を、勤務制度の利用実態やロールモデル認知と突き合わせて確認する。",
+          "source": "マイナビ調査、HRプロ報道（2026-12-21発表、12-24掲載） ([career-research.mynavi.jp](https://career-research.mynavi.jp/reserch/20261217_117732/?utm_source=openai))",
+          "url": "https://career-research.mynavi.jp/reserch/20261217_117732/"
+        },
+        {
+          "tabs": [
+            "policy",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "POLICY",
+          "title": "カリフォルニア州、AI起因の人員削減に関するCal-WARN通知を2027年1月1日から拡充",
+          "fact": "カリフォルニア州労働当局の2027年新法案内は、AIまたは自動化技術が雇用ポジションを置き換えることが主因となる一定の大量解雇・移転・雇用終了について、通知に技術置換に関する情報を追加するSB 951を掲載している。施行日は2027年1月1日。([dir.ca.gov](https://www.dir.ca.gov/DLSE/LCO-Letter-to-Employers-New-Laws-2027.pdf?utm_source=openai#page=3))",
+          "read": "カリフォルニア州で雇用する日本企業や、同州企業の人員計画を支援するRPO・HRコンサルに影響し得る。人員削減の理由と自動化対象業務の記録、通知プロセスを年明け前に確認する必要がある。",
+          "action": "カリフォルニア拠点の顧客に、AI・自動化関連の人員削減判断とCal-WARN通知の社内承認フローを確認する。",
+          "source": "California Department of Industrial Relations公式資料（2026-12-22） ([dir.ca.gov](https://www.dir.ca.gov/DLSE/LCO-Letter-to-Employers-New-Laws-2027.pdf?utm_source=openai#page=3))",
+          "url": "https://www.dir.ca.gov/DLSE/LCO-Letter-to-Employers-New-Laws-2027.pdf"
+        },
+        {
+          "tabs": [
+            "policy",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 75,
+          "cat": "POLICY",
+          "title": "政府、特定技能・育成就労の運用方針を改定",
+          "fact": "出入国在留管理庁によると、政府は2026年12月15日、特定技能および育成就労制度の運用方針の改定を閣議決定した。育成就労に新たな産業分野を設け、空港グランドハンドリングの職種を定めたほか、豪雪地域の除雪作業を関連業務として整理した。([moj.go.jp](https://www.moj.go.jp/isa/applications/ssw/2026.12.15.kakugikettei_00001.html?utm_source=openai))",
+          "read": "外国人材の受入れ可能な職種・業務の見直しは、採用計画や登録支援・人材紹介の対象市場に影響する。日本の人手不足分野を扱う事業者は、制度の正式な運用要件と開始時期を継続確認したい。",
+          "action": "特定技能・育成就労を扱う顧客向けに、改定後の対象分野、職種、受入れ手続きの確認タスクを設定する。",
+          "source": "出入国在留管理庁公式発表（2026-12-15） ([moj.go.jp](https://www.moj.go.jp/isa/applications/ssw/2026.12.15.kakugikettei_00001.html?utm_source=openai))",
+          "url": "https://www.moj.go.jp/isa/applications/ssw/2026.12.15.kakugikettei_00001.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "generated_at": "2026-12-26T09:45:45.471806+09:00",
       "items": [
