@@ -1,6 +1,212 @@
 {
   "days": [
     {
+      "date": "2026-12-28",
+      "generated_at": "2026-12-28T09:26:14.692312+09:00",
+      "items": [
+        {
+          "tabs": [
+            "today",
+            "policy",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 88,
+          "cat": "POLICY",
+          "title": "【12/25】雇用保険見直しの部会報告、早期再就職手当と離職票手続きの変更方向を提示",
+          "fact": "厚生労働省の雇用保険部会は12月25日、見直し報告書を公表。基本手当の給付水準は現時点で維持する一方、早期再就職時の手当を増やす方向や、賃金日額計算に使う賃金月を「最終月を除く直近3か月」とする方向を示した。雇止め離職者特例・地域延長給付は継続し、令和11年度末までとする方向。これは部会報告であり、法改正の成立・施行を意味しない。",
+          "read": "早期再就職支援と離職手続きの簡素化が制度化されれば、人材紹介・職業訓練・再就職支援の連携設計に影響し得る。施行時期や最終的な給付要件は、法案・省令の確定後に確認する。",
+          "action": "顧客向け説明や再就職支援サービスの制度前提を更新し、法案提出・成立と施行日を追跡する。",
+          "source": "厚生労働省・雇用保険部会報告 ([mhlw.go.jp](https://www.mhlw.go.jp/content/11601000/001786066.pdf?utm_source=openai#page=1))",
+          "url": "https://www.mhlw.go.jp/content/11601000/001786066.pdf"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 84,
+          "cat": "M&A",
+          "title": "Airswift、NES Fircroft買収に合意—技術系人材ソリューションを統合へ",
+          "fact": "Gemspring Capitalは12月2日、傘下AirswiftがAEA InvestorsからNES Fircroftを買収する最終契約を締結したと発表。NES Fircroftはエネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー向けに、契約・正社員採用、マネージドソリューション、グローバルモビリティを提供し、約26,000人の契約人材と80超の拠点を持つ。金額非開示、規制当局の承認待ちで、完了までは別会社として運営する。",
+          "read": "技術系人材の供給網、顧客関係、専門領域、拠点を組み合わせる大型案件。日本企業にとっても、エネルギー・インフラ等の海外案件で、統合後の供給力やサービス範囲が調達先選定に影響する可能性がある。",
+          "action": "規制承認と統合後のブランド・拠点・契約人材供給体制を確認し、技術系人材の競合・提携候補リストを更新する。",
+          "source": "Gemspring Capital発表（PR Newswire） ([prnewswire.com](https://www.prnewswire.com/news-releases/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift-302954812.html?utm_source=openai))",
+          "url": "https://www.prnewswire.com/news-releases/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift-302954812.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "MUST READ",
+          "score": 82,
+          "cat": "市場動向",
+          "title": "リクルートHD上期、HRテクノロジー売上がドル建て24.2%増—通期見通しも上振れ想定",
+          "fact": "リクルートHDの2026年度上期（2026年4〜9月）HRテクノロジー事業売上は、米ドル建てで前年同期比24.2%増の59.34億ドル。日本の売上は円建てで9.8%増の1,914億円。会社は上期実績を受け、HRテクノロジー事業の通期実績が8月公表の見通しを上回る想定とした一方、連結通期予想は据え置いた。",
+          "read": "日本国内の伸びと米国主導のグローバル成長を分けて見る必要がある。求人広告・採用支援事業者は、求人数だけでなく顧客単価や高付加価値サービスの浸透が競争指標となる。",
+          "action": "次回決算で日本事業の売上・顧客動向と、HRテクノロジーの通期修正有無を確認する。",
+          "source": "リクルートHD 2026年度第2四半期決算 ([recruit-holdings.com](https://recruit-holdings.com/en/ir/library/upload/recruit_202703Q2_summary_en/?utm_source=openai))",
+          "url": "https://recruit-holdings.com/en/ir/library/upload/recruit_202703Q2_summary_en/"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "AI・事業戦略",
+          "title": "パーソル、3年間でAIに190億円投資—マッチング進化と社内業務変革を重点化",
+          "fact": "パーソルHDはFY2026〜FY2028の3年間で累計190億円をAIに投資し、テクノロジー・データ基盤・人材への投資を通じて、累計330〜430億円のリターン創出を目指すと公表。重点施策にAIによるマッチング、AIソリューション外販、グループ横断のデータ基盤、社内AIエージェントの量産を挙げた。",
+          "read": "人材サービスの中核業務にAIを組み込み、社内効率化と外販の双方を狙う投資計画。目標値は会社計画であり、実現済みの効果ではない。",
+          "action": "投資額だけでなく、外販売上・マッチング生産性・人員配置への効果を今後の開示で追う。",
+          "source": "パーソルHD FY2026第2四半期説明資料 ([persol-group.co.jp](https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf?utm_source=openai#page=9))",
+          "url": "https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2_Presentation.pdf"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "M&A",
+          "title": "パーソル、豪州ProgrammedをService Streamに譲渡へ—人材・施設管理事業を売却",
+          "fact": "パーソルHDは11月9日、豪州・NZで施設管理と人材サービスを行うProgrammedの全株式を、豪州Service Stream傘下へ譲渡する契約を締結。対象は傘下60社と約140拠点で、譲渡実行予定日は2027年3月1日、企業価値を基準とした譲渡価額見込みは9.75億豪ドル。",
+          "read": "豪州・NZの人材サービス顧客・拠点・運営能力を手放し、パーソルが事業ポートフォリオを再編する案件。国内顧客は、同社の海外事業構成や投資資源の振り向け先を見極めたい。",
+          "action": "クロージング後の連結範囲と、パーソルの国内人材・AI領域への資源配分を確認する。",
+          "source": "パーソルHD開示 ([persol-group.co.jp](https://www.persol-group.co.jp/en/ir/upload_file/m009-/20261109_release_SubsidiaryTransferEN.pdf?utm_source=openai#page=1))",
+          "url": "https://www.persol-group.co.jp/en/ir/upload_file/m009-/20261109_release_SubsidiaryTransferEN.pdf"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 77,
+          "cat": "M&A",
+          "title": "Upwork傘下Lifted、WorkMotionを約1.297億ドルで買収—30超の国のEOR機能を内製化",
+          "fact": "Upworkの開示によると、子会社Liftedは10月30日、ドイツの雇用代行（EOR）事業者WorkMotionの全株式を約1億2,970万ドルの現金で取得した。WorkMotionは30超の国で人材を直接雇用できる機能を持ち、Upworkは企業向けサービス強化と第三者EORへの依存低減を買収目的としている。",
+          "read": "人材マーケットプレイスがEOR機能を取り込み、越境人材の採用から雇用・労務までを束ねる動き。日本企業の海外採用でも、現地法人を持たない雇用手段の選択肢・価格競争に影響し得る。",
+          "action": "海外採用案件では、EORの対象国、雇用主体、料金、労務責任の分担を各社比較する。",
+          "source": "Upwork 2026年第3四半期決算・10-Q ([investors.upwork.com](https://investors.upwork.com/news-releases/news-release-details/upwork-reports-third-quarter-2026-financial-results?utm_source=openai))",
+          "url": "https://investors.upwork.com/news-releases/news-release-details/upwork-reports-third-quarter-2026-financial-results"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 75,
+          "cat": "人材市場",
+          "title": "SThree FY26、純手数料収入4%減も契約新規受注は3四半期連続増—AI業務基盤を展開",
+          "fact": "SThreeの2026年度（11月30日終了）取引アップデートでは、グループ純手数料収入が前年比4%減。契約新規受注は通期で前年を上回り、3四半期連続で増加、契約人材の受注残は3%増の1億4,300万ポンド。人間主導のAI業務基盤は英国で稼働し、米国で展開を開始した。",
+          "read": "専門人材市場では売上回復に先行して新規受注が改善する兆候がある一方、純手数料収入はなお前年割れ。AI基盤の導入は、専門人材コンサルティングの生産性向上策として注視対象。",
+          "action": "2027年1月26日の通期決算で地域別収入、受注残の売上転換、AI導入効果の開示を確認する。",
+          "source": "SThree FY26取引アップデート ([sthree.com](https://www.sthree.com/en-gb/press/2026/positive-new-business-momentum-ai-operating-system-marks-next-stage-of-transformation/?utm_source=openai))",
+          "url": "https://www.sthree.com/en-gb/press/2026/positive-new-business-momentum-ai-operating-system-marks-next-stage-of-transformation/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 73,
+          "cat": "M&A",
+          "title": "Talentech、Jobylonを買収—多ブランド・多国採用の企業向け機能と顧客基盤を獲得",
+          "fact": "Talentechは12月4日、欧州企業向け採用プラットフォームJobylonの買収を発表。Jobylonは複数ブランド・複数国の採用管理と分析機能を提供し、顧客にはKPMG、Kesko、Scandic Hotelsなどが含まれる。共同創業者兼CEOのAref Abedi氏はTalentechの最高売上責任者に就任する。",
+          "read": "北欧・ベネルクスのHRテック基盤が、エンタープライズ採用と多国運用へ拡張。日本のグローバル採用SaaSでも、地域展開力と大企業向け機能の組み合わせが差別化要因となり得る。",
+          "action": "既存顧客契約・製品継続の扱いと、統合後の多国採用・CRM・学習機能の提供範囲を確認する。",
+          "source": "Talentech発表 ([prnewswire.com](https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html?utm_source=openai))",
+          "url": "https://www.prnewswire.com/news-releases/talentech-acquires-jobylon-to-strengthen-its-enterprise-offering-and-accelerate-growth-in-the-nordics-and-benelux-302957966.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 72,
+          "cat": "M&A",
+          "title": "House of HR、HiringAgentsのAI採用技術を取得—反復業務を自社採用業務へ組み込み",
+          "fact": "House of HRは12月2日、AI採用技術を持つHiringAgentsがグループに加わったと発表。両社は約2年間協業しており、HiringAgentsのエージェント技術をグループのイノベーション活動に取り込む。取引金額などの詳細は公表していない。",
+          "read": "人材サービス会社が採用AIを外部製品として提供するだけでなく、自社の採用オペレーションに取り込む事例。日本の人材会社でも、AIベンダーとの協業実績を買収・内製化へ進めるかが論点となる。",
+          "action": "導入範囲、採用担当者の業務配分、候補者データの管理方法について追加開示を追う。",
+          "source": "House of HR公式発表 ([houseofhr.com](https://houseofhr.com/news/hiringagents-joins-house-of-hr/?utm_source=openai))",
+          "url": "https://houseofhr.com/news/hiringagents-joins-house-of-hr/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "WATCH",
+          "score": 64,
+          "cat": "M&A",
+          "title": "Vensure、2026年に12件の買収を完了—累計115件、職場従業員10万人超を追加",
+          "fact": "Vensure Employer Solutionsは12月17日、累計115件目の買収完了を発表。2026年は給与計算、HCM、フランチャイズ、グローバルIT調達、PEO、人材関連サービスなど12件を完了し、これらの買収で職場従業員10万人超を加えたと説明した。個別の対象企業や取引金額は当該発表に記載されていない。",
+          "read": "HR/HCM・BPO領域で買収を重ね、顧客接点と周辺サービスを束ねるロールアップの規模を示す発表。ただし、個別買収の寄与や統合効果はこの開示だけでは判断できない。",
+          "action": "次の個別案件で、買収対象の顧客・サービス・地域と統合後の提供体制を確認する。",
+          "source": "Vensure公式発表 ([vensure.com](https://vensure.com/resources/press-release/vensure-completes-115th-acquisition/?utm_source=openai))",
+          "url": "https://vensure.com/resources/press-release/vensure-completes-115th-acquisition/"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "WATCH",
+          "score": 63,
+          "cat": "市場動向",
+          "title": "Randstad Q3、売上61億ユーロ・EBITA2.11億ユーロ—75%の事業が成長圏と説明",
+          "fact": "Randstadは2026年第3四半期売上を61億ユーロ、EBITAを2億1,100万ユーロと公表し、EBITAは前年同期比10%増。会社は「事業の75%が成長している」と説明し、10月初旬の業務量トレンドも改善したとしている。",
+          "read": "世界大手の売上・利益が改善し、成長領域への営業資源配分を強めている。日本の人材企業は、総売上だけでなく専門領域・大口顧客別の回復度や利益率の差を比較したい。",
+          "action": "次回決算で地域別・職種別の伸びと、成長領域の利益寄与を確認する。",
+          "source": "Randstad Q3 2026決算発表・説明会 ([randstad.com](https://www.randstad.com/press/2026/q3-2026-continued-top-line-momentum-drives-double-digit-profit-growth/?utm_source=openai))",
+          "url": "https://www.randstad.com/press/2026/q3-2026-continued-top-line-momentum-drives-double-digit-profit-growth/"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai",
+            "hr"
+          ],
+          "tier": "WATCH",
+          "score": 62,
+          "cat": "市場動向",
+          "title": "Adecco Q3、オーガニック売上3.7%増—エージェント型AI展開と追加コスト削減を計画",
+          "fact": "Adecco Groupは2026年第3四半期のオーガニック売上が前年同期比3.7%増、調整後EBITAが2億1,300万ユーロと発表。組織簡素化により2027年第3四半期までに年率7,500万ユーロの追加コスト削減を目指し、エージェント型AIを大規模展開すると説明した。",
+          "read": "売上成長と同時に組織簡素化・AI導入を進める計画。日本の採用・人材サービス会社にとっても、AI投資の評価では導入数よりも生産性や利益率への反映が重要になる。",
+          "action": "2027年に向けて、計画した削減額の実現状況とAI利用の業務・顧客への適用範囲を追う。",
+          "source": "Adecco Group Q3 2026決算発表 ([adeccogroup.com](https://www.adeccogroup.com/-/media/Project/Adecco-Group/AdeccoGroup/PDF-Files/2026-Nov/Q3-2026-Result.pdf?utm_source=openai#page=1))",
+          "url": "https://www.adeccogroup.com/-/media/Project/Adecco-Group/AdeccoGroup/PDF-Files/2026-Nov/Q3-2026-Result.pdf"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "WATCH",
+          "score": 61,
+          "cat": "市場動向",
+          "title": "ManpowerGroup Q3売上4%増、米国Manpowerと北欧が牽引—米国Experisも成長に転換",
+          "fact": "ManpowerGroupの2026年第3四半期売上は48億ドルで、報告ベース前年比4%増。会社は米国Manpowerの強さ、北欧の売上・利益改善、米国Experisの成長転換を挙げた。",
+          "read": "地域・ブランド間で回復度に差があることを示す決算。日本企業が海外人材市場を評価する際も、単一の世界景気指標ではなく、職種・地域別の動きを見る必要がある。",
+          "action": "次回決算でExperisの成長継続と地域別マージン、構造改革コストの進捗を確認する。",
+          "source": "ManpowerGroup公式決算発表 ([manpowergroup.com](https://www.manpowergroup.com/en/news-releases/news/manpowergroup-reports-3rd-quarter-2026-results?utm_source=openai))",
+          "url": "https://www.manpowergroup.com/en/news-releases/news/manpowergroup-reports-3rd-quarter-2026-results"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "generated_at": "2026-12-27T09:16:00.594708+09:00",
       "items": [
