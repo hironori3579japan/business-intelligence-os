@@ -1,6 +1,218 @@
 {
   "days": [
     {
+      "date": "2026-12-30",
+      "generated_at": "2026-12-30T10:45:34.902769+09:00",
+      "items": [
+        {
+          "tabs": [
+            "today",
+            "policy",
+            "market"
+          ],
+          "tier": "MUST READ",
+          "score": 86,
+          "cat": "POLICY",
+          "title": "米DOL、共同雇用の全国統一基準を最終化（12月28日）",
+          "fact": "米労働省は、FLSA・FMLA・MSPAに適用する共同雇用の最終規則を発表。垂直型の判定要素として、採用・解雇権限、勤務条件の監督、賃金決定、雇用記録の管理を挙げ、発効日は連邦官報掲載の60日後としている。([dol.gov](https://www.dol.gov/agencies/whd/joint-employer-status-under-flsa-fmla-mspa-rulemaking?utm_source=openai))",
+          "read": "米国で派遣・PEO・人材供給や業務委託を行う事業者は、顧客企業との指揮命令・勤務管理・賃金・記録の分担を点検する材料となる。日本企業の米国事業にも関連するが、日本法への直接適用ではない。",
+          "action": "米国案件の契約・運用について、顧客側の勤務管理、賃金決定、雇用記録の責任分界を法務・労務で確認する。",
+          "source": "米国労働省（2026-12-28）公式発表・最終規則案内",
+          "url": "https://www.dol.gov/agencies/whd/joint-employer-status-under-flsa-fmla-mspa-rulemaking"
+        },
+        {
+          "tabs": [
+            "hr",
+            "market"
+          ],
+          "tier": "MUST READ",
+          "score": 84,
+          "cat": "M&A",
+          "title": "jinjer、採用管理SaaS「採用一括かんりくん」のHRクラウドを完全子会社化",
+          "fact": "jinjerはHRクラウドの全株式を取得。HRクラウドはATS「採用一括かんりくん」を提供し、株式取得日は2026年11月30日。jinjerは2026年3月にTalentioもグループ化している。([jinjer.co.jp](https://jinjer.co.jp/news/post-14943/?utm_source=openai))",
+          "read": "取得対象は、採用管理機能・顧客基盤・採用業務データ。人事労務・勤怠・給与などの既存基盤に採用前工程を加える国内HR SaaSの統合事例で、採用から入社後管理までの一体提案が競争軸になり得る。",
+          "action": "ATS各社は単体機能だけでなく、既存HRデータとの連携・移行容易性・採用後の人事活用を含めて差別化を点検する。",
+          "source": "jinjer公式（2026-12-01）",
+          "url": "https://jinjer.co.jp/news/post-14943/"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "MUST READ",
+          "score": 83,
+          "cat": "M&A",
+          "title": "SD Worx、独peopleIX買収でAI人材分析をHR・給与基盤に取り込む",
+          "fact": "SD Worxは、従業員分析・人材インテリジェンスを手掛けるpeopleIXの買収に合意。peopleIXは複数のHR・給与・勤怠・タレント管理システムのデータを統合し、分析や対話型AIを提供する。金額は非開示。([sdworx.com](https://www.sdworx.com/en-en/about-sd-worx/our-company/press/2026-12-23-sd-worx-acquires-peopleix-accelerate-ai-innovation-and-strengthen-workforce?utm_source=openai))",
+          "read": "取得したのはAI分析技術と人材データ統合機能、開発チーム。欧州の給与・HR顧客基盤に人員構成、離職、欠勤、労務費などの分析を組み込む動きで、日本でもHRデータ基盤と分析機能の同時販売が競争要因となる可能性がある。",
+          "action": "自社のHR分析・AI構想について、複数システム間のデータ接続、権限管理、顧客基盤への展開方法を比較する。",
+          "source": "SD Worx公式（2026-12-23）",
+          "url": "https://www.sdworx.com/en-en/about-sd-worx/our-company/press/2026-12-23-sd-worx-acquires-peopleix-accelerate-ai-innovation-and-strengthen-workforce"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 78,
+          "cat": "M&A",
+          "title": "Airswift、技術系人材サービスNES Fircroftの買収に合意",
+          "fact": "Gemspring傘下のAirswiftは、AEA InvestorsからNES Fircroftを取得する契約を締結。NES Fircroftは80超の拠点と約2万6,000人の契約人材を擁し、契約・正社員採用、マネージドサービス、グローバルモビリティを提供。規制当局の承認待ちで、金額は非開示。([gemspring.com](https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/?utm_source=openai))",
+          "read": "取得対象は技術・エンジニア人材の顧客関係、専門領域の採用能力、契約人材供給網と国際拠点。エネルギー、インフラ、ライフサイエンス等の専門人材を横断して提供する規模が拡大する。日本企業の海外プロジェクトでは供給網の選択肢が増える一方、統合後のサービス範囲は要確認。",
+          "action": "海外技術者採用・プロジェクト人員調達の既存契約について、統合後の対応地域、担当体制、サービス継続条件を確認する。",
+          "source": "Gemspring Capital公式発表・NES Fircroft債券開示（2026-12-02）",
+          "url": "https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 75,
+          "cat": "M&A",
+          "title": "ORTEC、ベルギーの勤怠・WFM企業Syntegroを買収",
+          "fact": "ORTECは、勤怠・時間管理とワークフォース管理を提供するSyntegroの買収を発表。Syntegroはベルギー・オランダで700超の組織、約20万人の従業員に利用され、50人超の専門チームを擁する。([ortec.com](https://ortec.com/resources/news/ortec-acquires-syntegro?utm_source=openai))",
+          "read": "取得したのは勤怠・WFMソフト、顧客基盤、労働法制対応の専門性。ORTECの計画最適化機能と組み合わせ、欧州の現場系・規制産業向けで計画から実績管理までの範囲を広げる。日本のシフト・勤怠SaaSにも、最適化と法令対応の一体提供という競争論点がある。",
+          "action": "現場人員管理の提案で、シフト作成だけでなく勤怠実績、法令制約、要員最適化まで一気通貫で扱えるか棚卸しする。",
+          "source": "ORTEC公式（2026-12-15）",
+          "url": "https://ortec.com/resources/news/ortec-acquires-syntegro"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 73,
+          "cat": "M&A",
+          "title": "Vensure、2026年に12件の買収を完了、累計115件に",
+          "fact": "Vensure Employer Solutionsは、累計115件目の買収完了を発表。2026年は給与、HCM、フランチャイズ、グローバルIT調達、PEO、人材関連サービスなど12件を実施し、買収先を通じて10万人超のワークサイト従業員が加わったとしている。個別買収先と金額は公表資料に記載されていない。([vensure.com](https://vensure.com/resources/press-release/vensure-completes-115th-acquisition/?utm_source=openai))",
+          "read": "個別案件の能力・顧客・地域は特定できないが、PEO・給与・HCM・BPOを束ねるロールアップの規模拡大を示す。日本市場にそのまま当てはまるとは限らないものの、サービス統合による顧客単価・提供範囲の拡大は比較対象となる。",
+          "action": "国内のPEO・給与BPO・HR SaaS各社は、買収後の顧客維持、システム統合、サービス横断販売を含む統合実績を注視する。",
+          "source": "Vensure公式（2026-12-17）",
+          "url": "https://vensure.com/resources/press-release/vensure-completes-115th-acquisition/"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "IMPORTANT",
+          "score": 71,
+          "cat": "M&A",
+          "title": "Hudson Talent Solutions、米RPO企業Cornerstoneを買収",
+          "fact": "Star Equity Holdings傘下のHudson Talent Solutionsは、バージニア州拠点のRPO事業者Cornerstone RPOを買収。Cornerstoneの経営者はHTSの北米営業リーダーとして参画し、企業顧客の統合と新規開拓を担う。([starequityholdings.gcs-web.com](https://starequityholdings.gcs-web.com/node/28666/pdf?utm_source=openai#page=1))",
+          "read": "取得対象はRPOの顧客関係・採用戦略と営業実行の専門性。HTSはRPO、タレントアドバイザリー、採用広報、ソーシング、採用テクノロジーなどを掲げ、企業向け総合タレントサービスを補強する。日本のRPO事業者には、運用受託から採用戦略・技術までの拡張が競争論点となる。",
+          "action": "RPO案件の提案を、採用プロセス運用だけでなく採用計画・候補者獲得・採用広報・テクノロジーの範囲で再評価する。",
+          "source": "Star Equity Holdings公式（2026-11-03）",
+          "url": "https://starequityholdings.gcs-web.com/node/28666/pdf"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 70,
+          "cat": "M&A",
+          "title": "SAP、AIワークインテリジェンスのTechWolf買収に合意",
+          "fact": "SAPは、AIワークインテリジェンス基盤を提供するTechWolfの買収契約を発表。SAPの発表では、同社のAIモデル、研究チーム、仕事・スキルに関するコンテキストグラフをSuccessFactorsなどに活用する計画としている。([news.sap.com](https://news.sap.com/2026/10/sap-to-acquire-techwolf-evidence-based-work-age-of-ai/?utm_source=openai))",
+          "read": "取得するのは仕事・スキルのデータモデル、AI技術、研究人材。人員配置・スキル把握・要員計画を基幹HR製品に接続する構想は、日本企業の人材配置やリスキリング支援にも関係するが、実装範囲と提供時期は今後の確認が必要。",
+          "action": "スキル情報を人事マスター、職務、実際の業務データにどう結び付けるか、HRIS導入・タレントマネジメント計画に反映する。",
+          "source": "SAP公式（2026-10）",
+          "url": "https://news.sap.com/2026/10/sap-to-acquire-techwolf-evidence-based-work-age-ai/"
+        },
+        {
+          "tabs": [
+            "market"
+          ],
+          "tier": "WATCH",
+          "score": 62,
+          "cat": "M&A",
+          "title": "AQYR、要員計画SaaSのHCIM資産・顧客契約を取得へ",
+          "fact": "豪AQYRは、ワークフォース・リソース管理SaaSのHCIMについて事業資産、知的財産、顧客契約を取得する拘束力ある契約を締結。発表時のHCIM年間経常収益は約14.2万豪ドルで、資源・エネルギー・インフラ顧客へのクロスセルを見込むとしている。([asx.api.cmfyapp.com](https://asx.api.cmfyapp.com/asx-research/1.0/file/2924-03173037-6A1359828%26v%3Dundefined?utm_source=openai#page=1))",
+          "read": "取得対象は要員計画、リソース配分、プロジェクト動員のソフトウェアと顧客契約。規模は小さいが、人材インテリジェンス企業が計画・配置SaaSを買い足す隣接領域の事例として参照できる。",
+          "action": "人材紹介・採用データ事業者は、顧客の要員計画や配属まで扱う場合のデータ連携・収益モデルを検討する。",
+          "source": "AQYRのASX開示（2026-12-10）",
+          "url": "https://asx.api.cmfyapp.com/asx-research/1.0/file/2924-03173037-6A1359828%26v%3Dundefined"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "IMPORTANT",
+          "score": 72,
+          "cat": "M&A",
+          "title": "Dayforce、会話型AI面接のRibbon AI買収に合意",
+          "fact": "DayforceはRibbon AIの買収契約を発表。Ribbonの会話型音声・動画AI技術を加え、候補者への面接を大規模に実施する採用機能を強化する計画。([dayforce.com](https://www.dayforce.com/who-we-are/newsroom/dayforce-to-acquire-ribbon-ai-inc-to-advance-agentic-recruiting?rel=nofollow&target=blank&utm_source=openai))",
+          "read": "取得対象は音声・動画を用いた候補者対話・面接自動化技術。HCM基盤が採用ワークフローにAIエージェントを内蔵する動きで、日本で導入する際は候補者体験、評価の妥当性、個人情報・人による確認手順が重要になる。",
+          "action": "AI面接の導入評価に、候補者への説明、評価根拠の記録、バイアス検証、人の再確認を含める。",
+          "source": "Dayforce公式",
+          "url": "https://www.dayforce.com/who-we-are/newsroom/dayforce-to-acquire-ribbon-ai-inc-to-advance-agentic-recruiting"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "WATCH",
+          "score": 60,
+          "cat": "M&A",
+          "title": "Workday、AI・BI向けセマンティック層Honeydewの買収意向を発表",
+          "fact": "Workdayは、AI・ビジネスインテリジェンス向けセマンティック層を提供するHoneydewの買収意向を発表。Workday Data Cloudに統合し、AIエージェントが企業データの定義・文脈を参照できるようにする構想で、発表時点では買収完了前。([newsroom.workday.com](https://newsroom.workday.com/2026-11-18-Workday-Announces-Intent-to-Acquire-Honeydew%2C-a-Semantic-Layer-for-AI-and-Business-Intelligence?asPDF=1&utm_source=openai#page=1))",
+          "read": "HRに限らないデータ基盤案件だが、従業員数や人件費などの指標定義を揃えることは人事AIの出力品質にも関わる。国内企業では、人事データの意味定義と権限管理を整えないままAIを接続するリスクを考える材料となる。",
+          "action": "人事・給与・要員データの指標定義とマスター管理を整理し、AIエージェントに渡すデータ範囲を明確化する。",
+          "source": "Workday公式（2026-11-18）",
+          "url": "https://newsroom.workday.com/2026-11-18-Workday-Announces-Intent-to-Acquire-Honeydew%2C-a-Semantic-Layer-for-AI-and-Business-Intelligence"
+        },
+        {
+          "tabs": [
+            "market",
+            "hr"
+          ],
+          "tier": "IMPORTANT",
+          "score": 69,
+          "cat": "市場動向",
+          "title": "ManpowerGroup調査：2027年1Qの世界採用意欲はNEO 31%、APACも上向く",
+          "fact": "ManpowerGroupの調査では、2027年1Qの世界ネット雇用見通し（NEO）は31%。前四半期比2ポイント、前年同期比7ポイント上昇し、アジア太平洋地域は前四半期比4ポイント、前年同期比8ポイント上昇した。調査対象は42か国の雇用主38,261社。([investor.manpowergroup.com](https://investor.manpowergroup.com/news-releases/news-release-details/global-hiring-optimism-grows-employers-look-ahead-2027?trk=public_post_comment-text&utm_source=openai))",
+          "read": "採用意欲の改善は人材需要の底堅さを示す調査結果だが、実採用数の予測ではない。APAC採用・人材紹介・派遣事業者は、業種別・国別の需要差を見ながら要員供給を調整する材料となる。",
+          "action": "日本の顧客について、採用計画の確度と職種別の求人充足状況を確認し、要員・候補者パイプラインを四半期単位で見直す。",
+          "source": "ManpowerGroup公式調査（2026-12）",
+          "url": "https://investor.manpowergroup.com/news-releases/news-release-details/global-hiring-optimism-grows-employers-look-ahead-2027"
+        },
+        {
+          "tabs": [
+            "hr",
+            "policy"
+          ],
+          "tier": "IMPORTANT",
+          "score": 77,
+          "cat": "政策",
+          "title": "厚労省審議会、労働市場のスキル情報整備と実践的人材育成を建議",
+          "fact": "厚生労働省は12月21日、労働政策審議会人材開発分科会が「労働市場のインフラとなるスキル情報を整備し、実践的な人材育成を加速」とする報告を大臣に建議したと公表。厚労省は報告を踏まえ、法的整備や運用改善を検討するとしている。([mhlw.go.jp](https://www.mhlw.go.jp/stf/newpage_78110.html?utm_source=openai))",
+          "read": "建議段階であり、制度改正の確定ではない。スキル情報の標準化や学び直し支援が具体化すれば、人材紹介、研修、スキル可視化SaaS、キャリア支援に影響する可能性がある。",
+          "action": "報告本文の具体策と今後の制度化を確認し、職種・スキル情報の整備や研修サービスとの接続を検討する。",
+          "source": "厚生労働省（2026-12-21）",
+          "url": "https://www.mhlw.go.jp/stf/newpage_78110.html"
+        },
+        {
+          "tabs": [
+            "market",
+            "ai"
+          ],
+          "tier": "WATCH",
+          "score": 58,
+          "cat": "AI・HRテック",
+          "title": "ServiceNow、HR向けProductivity AssistantsにHiring Assistantを追加",
+          "fact": "ServiceNowは、HR Service Delivery向けProductivity Assistantsの一つとしてHiring Assistantを発表し、採用業務を会話型アシスタントで支援すると説明した。([s205.q4cdn.com](https://s205.q4cdn.com/537566246/files/doc_news/ServiceNow-adds-Hiring-Assistant-to-a-suite-of-Productivity-Assistants-for-HR-leaders-and-managers--2026.pdf?utm_source=openai#page=1))",
+          "read": "採用専業ATSだけでなく、企業ワークフロー基盤が採用アシスタント機能を拡張する動き。日本企業では既存の申請・人事サービス管理基盤との統合性が評価軸となるが、採用判断の自動化と同一視せず機能範囲を確認したい。",
+          "action": "既存ワークフロー製品の採用支援機能について、ATSとの重複、連携、候補者データの取り扱いを比較する。",
+          "source": "ServiceNow公式発表",
+          "url": "https://s205.q4cdn.com/537566246/files/doc_news/ServiceNow-adds-Hiring-Assistant-to-a-suite-of-Productivity-Assistants-for-HR-leaders-and-managers--2026.pdf"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "generated_at": "2026-12-29T12:19:44.283016+09:00",
       "items": [
