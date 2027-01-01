@@ -1,36 +1,22 @@
 {
-  "generated_at": "2026-12-31T10:26:58.743669+09:00",
+  "generated_at": "2027-01-01T10:45:17.742141+09:00",
   "model": "gpt-6-luna",
   "items": [
     {
       "tabs": [
         "today",
+        "policy",
         "market"
       ],
-      "tier": "MUST READ",
-      "score": 84,
-      "cat": "TODAY",
-      "title": "【12/1公表】10月の有効求人倍率は1.19倍で横ばい、新規求人は業種間で明暗",
-      "fact": "厚生労働省によると、2026年10月の有効求人倍率は1.19倍、正社員有効求人倍率は1.01倍で前月と同水準。新規求人倍率は2.09倍で前月から0.10ポイント低下。新規求人は前年同月比で情報通信業が15.5％増、製造業が7.7％増、学術研究・専門技術サービス業が7.0％減だった。",
-      "read": "人材需要の一律な強さではなく、産業ごとの需給差が継続。採用支援では業種別の求人動向を前提に、顧客獲得と候補者集客の配分を見直したい。",
-      "action": "営業・求人獲得計画を情報通信、製造などの増加業種と、求人減少業種に分けて確認。",
-      "source": "厚生労働省「一般職業紹介状況（令和8年10月分）」",
-      "url": "https://www.mhlw.go.jp/stf/newpage_77601.html"
-    },
-    {
-      "tabs": [
-        "policy",
-        "hr"
-      ],
-      "tier": "MUST READ",
-      "score": 83,
-      "cat": "POLICY",
-      "title": "雇用保険制度見直しの審議会報告、厚労省が法案要綱の作成へ",
-      "fact": "厚生労働省は12月25日、雇用保険制度見直しに関する部会報告が職業安定分科会で了承されたと公表。報告を踏まえて法律案要綱を作成し、労働政策審議会に諮問する予定としている。",
-      "read": "現時点では審議会報告であり、法改正の確定事項ではない。成立・施行内容次第で、雇用保険関連の事務受託や顧客企業の人事実務に影響する可能性がある。",
-      "action": "報告書と今後の諮問・法案提出を追跡し、確定前の制度変更として顧客向けに断定しない。",
-      "source": "厚生労働省「労働政策審議会職業安定分科会雇用保険部会報告」",
-      "url": "https://www.mhlw.go.jp/stf/houdou/0000107715_00021.html"
+      "tier": "IMPORTANT",
+      "score": 68,
+      "cat": "労働政策・賃金",
+      "title": "【本日施行】愛知県の鉄鋼関連3業種で特定最低賃金を改定",
+      "fact": "2027年1月1日から、愛知県の鉄鋼業・鋼材製造業など対象業種の特定最低賃金が時給1,230円に引き上げられた。地域別最低賃金とは別の業種別基準。([legalagent.co.jp](https://legalagent.co.jp/en/legal-lab/law-changes/?utm_source=openai))",
+      "read": "対象業種では、本日以降の賃金設定・給与システム・派遣料金の確認が必要。適用範囲は対象業種・事業所の要件に沿って個別に確認する。",
+      "action": "対象事業所の雇用契約・賃金テーブル・派遣請求単価を点検する。",
+      "source": "LegalAgent（官報等をもとにした法改正カレンダー）",
+      "url": "https://legalagent.co.jp/en/legal-lab/law-changes/"
     },
     {
       "tabs": [
@@ -38,29 +24,14 @@
         "hr"
       ],
       "tier": "MUST READ",
-      "score": 89,
-      "cat": "MARKET",
-      "title": "Airswift、NES Fircroft買収で合意—技術系人材ソリューションを統合へ",
-      "fact": "Airswiftの親会社Gemspring Capitalは12月2日、AirswiftがAEA InvestorsからNES Fircroftを買収する確定契約を結んだと発表。NES Fircroftは80超の拠点、約2万6,000人の契約人材を持ち、エネルギー、インフラ、ライフサイエンス、鉱業、テクノロジー分野で人材派遣・紹介、マネージドサービス、グローバルモビリティを提供。取引条件は非公表で、規制当局の承認が必要。",
-      "read": "技術・エネルギー領域の顧客基盤と契約人材、地域展開を束ねる大型案件。日本でも専門人材の確保に加え、派遣・紹介・マネージドサービスを組み合わせた提案力が競争軸になり得る。",
-      "action": "クロージング後の統合状況と、エネルギー・インフラ領域での顧客・人材サービスの統合範囲を確認。",
-      "source": "Gemspring Capital（買収合意発表）",
+      "score": 88,
+      "cat": "M&A・専門人材サービス",
+      "title": "Airswift、NES Fircroft買収で技術系人材ソリューションを統合へ",
+      "fact": "Airswiftは2026年12月2日、AEA InvestorsからNES Fircroftを買収する契約を締結したと発表。NES Fircroftはエネルギー、インフラ、ライフサイエンス、鉱業、技術分野で約80拠点・約2万6,000人の契約人材を擁し、契約・正社員採用、MSP、グローバルモビリティを提供する。金額は非開示、規制当局の承認が条件。([gemspring.com](https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/?utm_source=openai))",
+      "read": "買収対象の中核は、専門人材の供給網、顧客関係、業界知見、拠点網。日本企業にも、エネルギー・インフラ等の越境採用や複数地域を束ねる人材調達の選択肢として影響し得る。",
+      "action": "技術者派遣・海外採用・MSPの競合比較で、統合後の提供地域と契約形態を追う。",
+      "source": "Gemspring Capital（発表）",
       "url": "https://www.gemspring.com/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift/"
-    },
-    {
-      "tabs": [
-        "market",
-        "ai"
-      ],
-      "tier": "MUST READ",
-      "score": 86,
-      "cat": "MARKET",
-      "title": "リクルート傘下Indeed Recruit Technologies、HR AI企業BAKUTANを子会社化",
-      "fact": "Indeed Recruit Technologiesは12月1日、企業の人事業務を支援するAIプラットフォームの開発・研究を行うBAKUTANの全株式を取得し、子会社化したと発表。リクルートは、BAKUTANのAI技術・知見を人事業務支援に活用し、採用と社内人事を含むサービスの進化を目指すとしている。",
-      "read": "求人接点だけでなく、配置・組織開発など企業内HR領域への機能拡張を狙う動き。日本のHR事業者は、採用データと人事業務データを横断して活用できるかが競争テーマになる。",
-      "action": "BAKUTANの技術がIndeed Recruit Technologiesのサービスにどう統合されるか、今後の製品発表を追う。",
-      "source": "Indeed Recruit Technologies「BAKUTAN Inc.の株式取得完了」",
-      "url": "https://www.indeedrecruit-technologies.com/en/newsroom/pressrelease/2026/1201_337/"
     },
     {
       "tabs": [
@@ -69,13 +40,29 @@
       ],
       "tier": "IMPORTANT",
       "score": 78,
-      "cat": "MARKET",
-      "title": "ORTEC、ベルギーのSyntegroを買収—勤怠・人員管理の顧客基盤を追加",
-      "fact": "ORTECは12月15日、ベルギーの勤怠・ワークフォースマネジメント企業Syntegroの買収を発表。Syntegroはベルギー・オランダの700超の組織にサービスを提供し、約20万人が利用。ORTECは人員計画・最適化に、勤怠、労働法対応の知見と顧客基盤を加えるとしている。",
-      "read": "人材計画ソフトに勤怠・実績データを重ね、計画から運用までを一体化するM&A。日本のWFM・勤怠・派遣管理SaaSにも、隣接機能の統合や顧客基盤拡大の圧力となり得る。",
-      "action": "買収後の製品統合と、複数国の労働ルール対応を含む提供範囲を注視。",
-      "source": "ORTEC「ORTEC acquires Syntegro」",
-      "url": "https://ortec.com/resources/news/ortec-acquires-syntegro"
+      "cat": "M&A・人材サービス",
+      "title": "PERSOL、豪州・NZのProgrammedを売却へ　約1,200億円見込み",
+      "fact": "PERSOLは2026年11月9日、豪州・NZのProgrammed全株式をService Streamへ譲渡する契約を締結。対象には計60社、約140拠点が含まれ、事業はファシリティマネジメントと人材サービス。譲渡価額は約1,200億円見込み、実行予定日は2027年3月1日。([persol-group.co.jp](https://www.persol-group.co.jp/ir/upload_file/m009-/20261109_release_SubsidiaryTransfer.pdf?utm_source=openai#page=1))",
+      "read": "PERSOLの海外人材サービス事業の一部と、施設管理・保守事業を含む事業ポートフォリオの入れ替え。PERSOLは譲渡理由として、Programmedの成長に適したパートナーへの移管を説明している。",
+      "action": "譲渡完了後のPERSOLの海外事業構成と、国内成長・投資への資本再配分を確認する。",
+      "source": "パーソルホールディングス（適時開示・決算説明資料）",
+      "url": "https://www.persol-group.co.jp/ir/upload_file/m009-/20261109_release_SubsidiaryTransfer.pdf"
+    },
+    {
+      "tabs": [
+        "market",
+        "ai",
+        "hr"
+      ],
+      "tier": "MUST READ",
+      "score": 86,
+      "cat": "M&A・HR SaaS",
+      "title": "jinjer、HRクラウドを完全子会社化　採用から入社後人事まで連携",
+      "fact": "HRクラウドは2026年12月1日、jinjerが11月30日付で全株式を取得したと発表。対象は採用管理SaaS「採用一括かんりくん」のほか、採用代行・AIスカウト関連サービス。jinjerは採用管理サービス群と人事・労務管理をつなぎ、HRデータ連携やAI活用を進めるとしている。([hr-cloud.co.jp](https://hr-cloud.co.jp/archives/news/27549/?utm_source=openai))",
+      "read": "買収対象の機能・顧客接点は、応募者管理、採用代行、AIスカウト。国内HR SaaSで採用前後のデータを統合する動きが進む。",
+      "action": "ATS選定・連携設計では、採用データの人事・労務システムへの接続範囲とAI機能の実装計画を確認する。",
+      "source": "HRクラウド／J-STAR",
+      "url": "https://hr-cloud.co.jp/archives/news/27549/"
     },
     {
       "tabs": [
@@ -83,29 +70,47 @@
         "ai"
       ],
       "tier": "IMPORTANT",
-      "score": 77,
-      "cat": "MARKET",
-      "title": "House of HR、採用AIエージェント技術をグループに取り込み",
-      "fact": "欧州人材サービス企業House of HRは12月2日、採用AI企業HiringAgentsの技術をグループのAI・イノベーション活動に取り込むと発表。HiringAgentsのエージェントは、採用業務の反復作業を担う用途として説明されている。発表では取引金額や株式取得の詳細は示されていない。",
-      "read": "大手人材サービス企業が採用AIを自社の現場・グループ各社に展開する動き。日本の人材会社にとっても、単体ツール販売より自社の採用工程で運用し、業務品質や生産性につなげる力が重要になる。",
-      "action": "実装対象業務、導入範囲、採用担当者の業務分担に関する続報を確認。",
-      "source": "House of HR「HiringAgents joins House of HR」",
+      "score": 76,
+      "cat": "M&A・AI採用",
+      "title": "House of HR、HiringAgentsの採用AIエージェント技術をグループに導入",
+      "fact": "House of HRは2026年12月2日、HiringAgentsの技術をグループのAI・イノベーション活動に取り込むと発表。対象は採用業務向けAIエージェント技術で、初期選考や面接日程調整などの反復業務を支援する構想を示した。取引金額などは公表されていない。([houseofhr.com](https://houseofhr.com/news/hiringagents-joins-house-of-hr/?utm_source=openai))",
+      "read": "発表は「技術の導入」を示すもので、買収対象の範囲や事業統合条件は明示されていない。大規模な人材サービス網でAI採用機能を横展開する動きとして注目。",
+      "action": "自社の採用業務でも、初期選考・日程調整の自動化と人による判断の境界を整理する。",
+      "source": "House of HR（発表）",
       "url": "https://houseofhr.com/news/hiringagents-joins-house-of-hr/"
     },
     {
       "tabs": [
         "market",
+        "ai",
+        "hr"
+      ],
+      "tier": "IMPORTANT",
+      "score": 81,
+      "cat": "M&A・労働市場データ",
+      "title": "Revelio Labs、SourceStack買収で求人データ収集基盤を拡張",
+      "fact": "Revelio Labsは2026年11月17日、求人データ提供企業SourceStackの買収を発表。SourceStackのATS由来求人データ収集技術と創業者の人材を獲得し、求人需要のデータ範囲拡大を図る。買収金額は非開示で、既存顧客へのデータ・API提供は継続するとしている。([reveliolabs.com](https://www.reveliolabs.com/blog/revelio-labs-acquires-sourcestack?utm_source=openai))",
+      "read": "買収対象は求人情報そのものに加え、企業ATSから求人を発見・収集する技術とデータ基盤。採用市場分析や人材需要予測を扱う企業では、データの網羅性・鮮度が競争軸になり得る。",
+      "action": "求人市場分析の調達時は、求人件数だけでなく取得元、更新頻度、国・職種別カバレッジを比較する。",
+      "source": "Revelio Labs（発表）",
+      "url": "https://www.reveliolabs.com/blog/revelio-labs-acquires-sourcestack"
+    },
+    {
+      "tabs": [
+        "market",
+        "hr",
+        "policy",
         "ai"
       ],
       "tier": "IMPORTANT",
-      "score": 77,
-      "cat": "MARKET",
-      "title": "Workday、AI向け意味定義レイヤーHoneydewの買収意向を発表",
-      "fact": "Workdayは11月18日、AI・BI向け意味定義レイヤーを提供するHoneydewを買収する意向を発表。発表では、企業内の指標定義をAIエージェントやBIツールで一貫して扱えるようにし、取引は慣例的な条件を満たすことを前提に2027年度第4四半期中（2027年1月31日まで）の完了を見込むとしている。",
-      "read": "HRデータ活用では、AIモデルそのものだけでなく、従業員数や人件費などの社内定義を統制する基盤の獲得が進む。日本企業の人事AI導入でも、データ定義・権限・監査の整備が実装条件になりやすい。",
-      "action": "買収完了後のWorkday Data Cloudとの統合内容と、HR指標のガバナンス機能を確認。",
-      "source": "Workday「Intent to Acquire Honeydew」",
-      "url": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/Workday-Announces-Intent-to-Acquire-Honeydew-a-Semantic-Layer-for-AI-and-Business-Intelligence/default.aspx"
+      "score": 82,
+      "cat": "M&A・HRコンサルティング",
+      "title": "SHRM、DCI Consulting買収で労働力分析・雇用コンプライアンスを強化",
+      "fact": "SHRMは2026年12月1日、労働力分析、雇用コンプライアンス、HRリスク管理を手がけるDCI Consulting Groupの買収を発表。対象の専門性には採用選考の妥当性検証、賃金格差分析、AIバイアス評価、雇用規制対応が含まれる。金額は公表されていない。([shrm.org](https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig?utm_source=openai))",
+      "read": "獲得したのは専門コンサルティング能力、分析・テクノロジー機能、専門人材と顧客基盤。AI採用ツールの導入支援と、選考妥当性・公平性評価を束ねるサービス展開が焦点。",
+      "action": "採用AIの監査・検証を外部委託する場合、選考妥当性、データ、評価責任の範囲を調達要件に含める。",
+      "source": "SHRM（発表）",
+      "url": "https://www.shrm.org/in/about/press-room/shrm-acquires-dci-consulting-group-to-advance-workforce-intellig"
     },
     {
       "tabs": [
@@ -113,14 +118,14 @@
         "hr"
       ],
       "tier": "IMPORTANT",
-      "score": 76,
-      "cat": "MARKET",
-      "title": "ManpowerGroup調査：2027年1〜3月の世界雇用見通しは改善",
-      "fact": "ManpowerGroupが12月8日に公表した調査では、2027年第1四半期の世界の純雇用見通しは季節調整後31％で、前四半期比2ポイント、前年同期比7ポイント上昇。42カ国・地域の雇用主3万8,261社を対象に、2026年10月22日〜11月13日に調査した結果。",
-      "read": "調査は雇用主の採用意向であり、実際の採用実績ではない。世界案件や日本企業の海外採用を支援する事業者は、国・業種別の需給差を営業計画に反映する材料になる。",
-      "action": "顧客の海外拠点・業種に該当する国別見通しを確認し、実績データと併用する。",
-      "source": "ManpowerGroup「Global Hiring Optimism Grows as Employers Look Ahead to 2027」",
-      "url": "https://investor.manpowergroup.com/news-releases/news-release-details/global-hiring-optimism-grows-employers-look-ahead-2027"
+      "score": 73,
+      "cat": "M&A・RPO",
+      "title": "Hudson Talent Solutions、Cornerstone RPO買収で北米顧客・営業力を追加",
+      "fact": "Star Equity Holdingsは2026年11月3日、傘下のHudson Talent Solutionsが米国のRPO事業者Cornerstone RPOを買収し、11月2日に取引を完了したと発表。Cornerstoneは30社超のアクティブ顧客を持ち、米国・カナダ・メキシコで採用支援を提供。創業者の一人は北米営業責任者として加わった。([starequityholdings.gcs-web.com](https://starequityholdings.gcs-web.com/node/28666/pdf?utm_source=openai#page=1))",
+      "read": "獲得対象はRPO能力だけでなく、エンタープライズ顧客、北米の営業人材、既存案件。RPO・人材アドバイザリー・採用テクノロジーを束ねる同社の提供力を補完する。",
+      "action": "北米RPOの提案・競合調査では、既存顧客数に加えて採用テクノロジーや採用広報の組み合わせを確認する。",
+      "source": "Star Equity Holdings（発表）",
+      "url": "https://starequityholdings.gcs-web.com/node/28666/pdf#page=1"
     },
     {
       "tabs": [
@@ -128,29 +133,14 @@
         "hr"
       ],
       "tier": "IMPORTANT",
-      "score": 75,
-      "cat": "MARKET",
-      "title": "PERSOL中間期、国内派遣・BPOが増収—キャリア事業は減収",
-      "fact": "PERSOLの2026年度中間期（2026年4〜9月）の売上収益は8,424億円、前年同期比11.9％増。国内Staffing SBUは3.0％増で請求単価が2.5％上昇、BPO SBUは4.9％増で労働力不足を背景とするアウトソーシング需要が寄与。一方、Career SBUは3.2％減で、顧客企業の厳選採用傾向などが要因として挙げられた。",
-      "read": "派遣単価とアウトソーシング需要が増収を支える一方、中途採用支援は顧客の採用抑制・選別の影響を受けている。日本市場では、人材紹介依存の収益構造とBPO・派遣の組み合わせが差を生み得る。",
-      "action": "自社・顧客の採用予算と、派遣単価・BPO受注の動きを分けてモニタリング。",
-      "source": "PERSOLホールディングス「2026年度第2四半期 半期報告書」",
-      "url": "https://www.persol-group.co.jp/ir/upload_file/m009-/FY2026Q2Securitiesreport.pdf"
-    },
-    {
-      "tabs": [
-        "market",
-        "hr"
-      ],
-      "tier": "IMPORTANT",
-      "score": 72,
-      "cat": "MARKET",
-      "title": "doda転職求人倍率、11月は3.09倍—前月から上昇",
-      "fact": "PERSOLキャリアは12月24日、2026年11月のdoda転職求人倍率が3.09倍となり、前月から0.17ポイント上昇したと公表。",
-      "read": "dodaサービス上の求人・登録者の需給指標であり、日本全体の求人倍率とは定義が異なる。転職市場の需給変化や、求人企業・候補者の動きを把握する補助指標として使える。",
-      "action": "自社の職種別求人倍率・充足日数と照合し、採用難職種の条件やチャネルを見直す。",
-      "source": "PERSOLキャリア「doda転職求人倍率2026年11月」",
-      "url": "https://www.persol-career.co.jp/）"
+      "score": 74,
+      "cat": "事業再編・人材サービス",
+      "title": "Adecco、2027年1月1日付で3事業ライン体制へ移行",
+      "fact": "Adecco Groupは2026年Q3資料で、2027年1月1日からWorkforce Solutions、Talent Transformation Solutions、Technology Solutionsの3事業ラインに再編すると説明。現在LHHにある専門人材採用・RPOは、派遣、技術者派遣、MSP、アウトソーシングとともにWorkforce Solutionsへ移す。([adeccogroup.com](https://www.adeccogroup.com/-/media/Project/Adecco-Group/AdeccoGroup/PDF-Files/2026-Nov/Q3-2026-Result.pdf?utm_source=openai#page=7))",
+      "read": "人材紹介・RPOを派遣やMSPと同じ事業ラインで扱う組織変更。グローバル顧客への人材サービス横断提案や、各サービスの業績開示の見え方に影響する可能性がある。",
+      "action": "顧客企業は2027年以降の窓口・提案体制・サービス統合方針を担当者に確認する。",
+      "source": "Adecco Group（2026年Q3決算資料）",
+      "url": "https://www.adeccogroup.com/-/media/Project/Adecco-Group/AdeccoGroup/PDF-Files/2026-Nov/Q3-2026-Result.pdf#page=7"
     },
     {
       "tabs": [
@@ -158,44 +148,60 @@
         "hr"
       ],
       "tier": "WATCH",
-      "score": 65,
-      "cat": "MARKET",
-      "title": "PERSOLとiPSポータル、細胞製造人材の育成・就業支援を開始",
-      "fact": "PERSOLグループのニュース一覧によると、パーソルテンプスタッフは12月15日、iPSポータルと細胞製造人材の育成・就業支援を開始した。",
-      "read": "先端バイオ分野の人材育成と就業接続を組み合わせる取り組み。人材会社にとって、専門人材の採用だけでなく、育成・就業支援まで含めた新領域開拓の事例となる。",
-      "action": "対象人材、研修内容、就業先との接続実績が公表された段階で事業性を評価。",
-      "source": "PERSOLグループ ニュース一覧",
-      "url": "https://www.persol-group.co.jp/news/"
+      "score": 64,
+      "cat": "市場見通し・人材サービス",
+      "title": "米国人材派遣市場、2027年も2%成長予測　専門領域では濃淡",
+      "fact": "GEE Groupの2026年度年次開示は、Staffing Industry Analystsの2026年9月予測として、米国人材派遣市場が2026年に2%、2027年にも2%成長し、2027年の市場規模が1,870億ドルに達する見通しを記載。セグメント別の2027年予測はIT 2%、エンジニアリング3%、財務・会計1%。([ir.geegroup.com](https://ir.geegroup.com/all-sec-filings/content/0001477932-26-007796/job_10k.htm?TB_iframe=true&height=auto&preload=false&width=auto&utm_source=openai))",
+      "read": "これはSIA予測を引用した企業開示であり、実績値ではない。米国市場全体の緩やかな回復と、専門職種ごとの成長差を前提に事業計画を置く材料となる。",
+      "action": "海外人材サービスの計画では、総市場成長率だけでなく職種別需要・単価・稼働率の前提を分けて検証する。",
+      "source": "GEE Group（年次開示、SIA予測を引用）",
+      "url": "https://ir.geegroup.com/all-sec-filings/content/0001477932-26-007796/job_10k.htm?TB_iframe=true&height=auto&preload=false&width=auto"
     },
     {
       "tabs": [
-        "ai",
-        "policy"
+        "market",
+        "hr"
       ],
-      "tier": "IMPORTANT",
-      "score": 74,
-      "cat": "AI",
-      "title": "厚労省の労働政策基本部会に、AI導入時の労働負荷・処遇に関する労組意見",
-      "fact": "12月4日付の労働政策基本部会向け意見書で、情報産業労働組合連合会は、AIが定型業務を代替する一方、例外対応など難度の高い仕事が人に集中し、労働強度が高まる可能性を指摘。負担増には賃金・手当・人員体制で対応すべきとの意見を示した。これは労組の意見書であり、厚労省が決定した政策ではない。",
-      "read": "AI導入を工数削減だけで評価すると、残る業務の負荷増や処遇問題を見落とすおそれがある。AI導入支援・業務設計では、業務量と難度の変化を測定する視点が必要。",
-      "action": "AI導入案件で、例外処理の量・担当者負荷・処遇への影響を事前に評価項目へ加える。",
-      "source": "厚生労働省「第43回労働政策基本部会への意見書」",
-      "url": "https://www.mhlw.go.jp/content/12602000/001776199.pdf"
+      "tier": "WATCH",
+      "score": 62,
+      "cat": "市場動向・HRテックM&A",
+      "title": "2026年Q3のHCM買収88件、採用領域は21件から33件に増加との集計",
+      "fact": "Harbor View Advisorsの集計では、2026年Q3のHCM関連買収は88件で前年同期比横ばい。Talent Acquisition領域はQ2の21件から33件に増え、資金調達額は前年同期比10%増の10億ドル強、案件数は56%減と報告した。([harborviewadvisors.com](https://www.harborviewadvisors.com/articles/hcm-outlook-steady-volume-bigger-bets?utm_source=openai))",
+      "read": "民間アドバイザーによる集計であり、市場全体の公式統計ではない。示された範囲では、採用領域のM&A増加と、資金調達が少数案件に集中する傾向が見える。",
+      "action": "M&A・投資動向の評価では、同社集計の定義と一次発表を照合し、案件数と資金額を分けて追う。",
+      "source": "Harbor View Advisors",
+      "url": "https://www.harborviewadvisors.com/articles/hcm-outlook-steady-volume-bigger-bets"
     },
     {
       "tabs": [
         "hr",
-        "market"
+        "ai"
       ],
-      "tier": "WATCH",
-      "score": 63,
-      "cat": "HR",
-      "title": "PERSOLの障害者転職支援、生成AIを使った推薦状を導入",
-      "fact": "PERSOLグループのニュース一覧によると、パーソルダイバースは12月23日、dodaチャレンジで生成AIを活用した推薦状を導入し、障害者雇用マッチングの質向上を目指すと発表。",
-      "read": "候補者情報の要約・推薦文作成に生成AIを使う採用実務の国内事例。採用支援での有用性とともに、本人情報の正確性、本人同意、偏りや説明可能性を確認する必要がある。",
-      "action": "対象業務、本人確認・編集プロセス、マッチング品質の評価方法を確認。",
-      "source": "PERSOLグループ ニュース一覧",
-      "url": "https://www.persol-group.co.jp/news/"
+      "tier": "IMPORTANT",
+      "score": 77,
+      "cat": "AI・人材育成",
+      "title": "【WILD CARD】パーソル総研、人事トレンドに「AIによる若手育成機会の阻害」",
+      "fact": "パーソル総合研究所は2026年12月1日、2026～2027年の人事トレンドとして「AIによる育成阻害」を提示。定型業務のAI代替で若手が経験を積む機会を失う懸念を紹介し、同研究所の調査では正規雇用者の生成AI業務利用率が2025年10月の41.9%から2026年5月に54.3%へ上昇したとしている。([rc.persol-group.co.jp](https://rc.persol-group.co.jp/thinktank/thinktank-column/trendword2027/?utm_source=openai))",
+      "read": "採用・HRサービスの論点を業務効率化だけでなく、初級者の経験設計や能力形成へ広げる材料。利用率は調査時点の数値で、将来の能力低下を直接示すものではない。",
+      "action": "AI導入後の新人業務について、本人が考える・顧客と接する・成果を説明する経験が残るかを点検する。",
+      "source": "パーソル総合研究所",
+      "url": "https://rc.persol-group.co.jp/thinktank/thinktank-column/trendword2027/"
+    },
+    {
+      "tabs": [
+        "hr",
+        "ai",
+        "policy"
+      ],
+      "tier": "IMPORTANT",
+      "score": 72,
+      "cat": "AI・労働政策",
+      "title": "厚労省資料、AI導入で高度業務の負荷が集中する可能性を指摘",
+      "fact": "厚生労働省の2026年12月4日付資料は、AIで定型的で容易な業務が代替される一方、高度で複雑な業務が人間に集中し、労働強度が高まる傾向が示唆されると記載。負担増には賃金・手当・人員体制での処遇が必要との論点も示した。([mhlw.go.jp](https://www.mhlw.go.jp/content/12602000/001776199.pdf?utm_source=openai#page=1))",
+      "read": "資料は政策上の論点提示であり、個別企業での影響を確定するものではない。AI導入による人員削減だけでなく、残る業務の負荷・処遇・要員配置も労使・人事の検討対象となる。",
+      "action": "AI導入効果の評価指標に、工数削減だけでなく残存業務の負荷、職務内容、処遇・要員配置を加える。",
+      "source": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/content/12602000/001776199.pdf#page=1"
     }
   ]
 }
